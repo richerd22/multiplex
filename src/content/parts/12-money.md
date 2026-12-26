@@ -1,0 +1,36 @@
+## Where your ticket goes
+
+**The short version:** Roughly half of a ticket goes to the studio. The theater keeps the rest and then makes about the same again, or more, from snacks. A film can take in hundreds of millions of dollars and still, on paper, never turn a profit.
+
+### How much of the ticket does the theater keep?
+
+About half, and it depends on the film. The studio's share is called film rental. A guide from The Gotham, the filmmakers' group, put it at 48 to 63 percent depending on how well the film does nationally, averaging 53 percent for a major studio and about 45 for art-house films.[^mov-gotham]
+
+The old deal was more dramatic. The theater took out its fixed overhead, known as the house nut, and then the studio took 90 percent of what was left in the opening weeks. After that it slid to 70, 60 and 50.[^mov-litwak] So a theater wanted a film to last, while the studio earned the most at the start. Versions of the sliding scale survive.[^mov-fgrental]
+
+### Why is popcorn so expensive?
+
+Because it is the part they keep. Here is what one average visit was worth to two chains in 2025.
+
+| In 2025, per person | AMC, US | Cinemark, US |
+| --- | --- | --- |
+| Average ticket | $12.79 | $10.52 |
+| Kept after paying for the film | about $6.24 | about $4.42 |
+| Spent on food and drink | $8.57 | $8.30 |
+| Kept after paying for the food | about $7.02 | about $6.73[^mov-fgmoney][^mov-revboom] |
+
+That is before wages, rent and electricity. Food cost AMC about 18 cents for every dollar it sold.[^mov-fgmoney] In the first half of 2026, food and drink were 35 percent of the company's revenue.[^mov-ts2]
+
+### What is it with the popcorn buckets?
+
+They need no seat. AMC estimated about $100 million from collectible buckets in 2026, close to double 2023. The ones for *The Odyssey* sold for $50 and $70.[^mov-bucket] A $70 horse brings in more than three average customers.
+
+### How long are the previews, really?
+
+AMC tells buyers that the movie starts 25 to 30 minutes after the time on the ticket.[^mov-cnnads] That block has two parts. Studios supply the trailers. National CineMedia sells ads, and its filings describe up to five minutes after showtime at AMC and up to 10 at Regal, plus a "Platinum Spot" just before the last trailers.[^mov-blogprev][^mov-cnnads] In August 2025 AMC's chief executive said the company would trim the whole thing by four or five minutes.[^mov-yahtrim]
+
+### How can a hit movie make no profit?
+
+By contract. In 1990 the humorist Art Buchwald won a case establishing that *Coming to America* was based on his treatment, which entitled him to a share of net profits. Paramount said there were none, on a film that had taken in $288 million.[^mov-cardozo] The trial judge found the studio's formula unconscionable.[^mov-buchwald] It never became a precedent. The two sides settled in 1995 and the judgment was vacated.[^mov-buchwald]
+
+"Net profit" in these contracts is a defined term. It counts only what is left after distribution fees, overhead, interest, the costs of the film and any shares of the gross paid to stars. A Columbia law paper on the subject notes that the film's star had 15 points of the gross, which came out first.[^mov-columbia] The lesson that agents took from it is short: ask for gross.

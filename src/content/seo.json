@@ -1,0 +1,74 @@
+{
+ "title": "The Multiplex: how movies get written, shot, shipped and shown",
+ "description": "An independent, cited guide to how movies work: scripts and credits, film sets, novelizations and comics, 35mm and IMAX prints, digital servers and keys, where ticket money goes, and AMC A-List.",
+ "paths": [
+  {
+   "who": "Has a subscription",
+   "title": "The regular",
+   "blurb": "Where the ticket money goes, and why you're allowed to do this.",
+   "slugs": [
+    "alist",
+    "money",
+    "megaplex",
+    "odd"
+   ]
+  },
+  {
+   "who": "Always wanted to be on set",
+   "title": "The set",
+   "blurb": "How a script turns into a schedule and a very long day.",
+   "slugs": [
+    "prep",
+    "set",
+    "sound",
+    "changes"
+   ]
+  },
+  {
+   "who": "Reads the book first",
+   "title": "The page",
+   "blurb": "Scripts, credits, novelizations and comics.",
+   "slugs": [
+    "script",
+    "novelization",
+    "books"
+   ]
+  },
+  {
+   "who": "Looks up at the booth",
+   "title": "The booth",
+   "blurb": "Cans, platters, 600-pound prints and encrypted keys.",
+   "slugs": [
+    "prints",
+    "large",
+    "digital"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why is the novelization different from the movie?",
+   "a": "It was usually written months earlier from a draft of the script, before the film was finished."
+  },
+  {
+   "q": "What are the dots in the corner of old movies?",
+   "a": "Cue marks. The first told the projectionist to start the second projector and the second told them to switch."
+  },
+  {
+   "q": "How many theaters can show IMAX 70mm film?",
+   "a": "41 worldwide showed The Odyssey that way in 2026, 30 of them in North America."
+  },
+  {
+   "q": "How do movies get to theaters now?",
+   "a": "As encrypted files, by satellite, broadband or hard drive. A separate key unlocks each one for a given screen and set of dates."
+  },
+  {
+   "q": "How much of a movie ticket goes to the studio?",
+   "a": "About half. One guide gives a range of 48 to 63 percent, depending on how big the film is."
+  },
+  {
+   "q": "When did movie ticket sales peak?",
+   "a": "In 2002, at about 1.57 billion in the US and Canada. In 2025 it was about 769 million."
+  }
+ ]
+}

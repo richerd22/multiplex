@@ -1,0 +1,82 @@
+[
+ {
+  "q": "Why are movie scripts in Courier?",
+  "a": "Because every letter is the same width, a page always holds about the same amount, so one page can stand for about one minute of film.",
+  "section": "script"
+ },
+ {
+  "q": "What does & mean in a screenplay credit?",
+  "a": "The writers worked as a team. The word \"and\" means they worked separately.",
+  "section": "credit"
+ },
+ {
+  "q": "Why are movies filmed out of order?",
+  "a": "To finish with each location and actor in one go. Scenes are grouped by place, light and who is available.",
+  "section": "prep"
+ },
+ {
+  "q": "What is the martini shot?",
+  "a": "The last shot of the day. The one before it is the Abby Singer.",
+  "section": "set"
+ },
+ {
+  "q": "Why is the novelization different from the movie?",
+  "a": "It was usually written months earlier from a draft of the script, before the film was finished.",
+  "section": "novelization"
+ },
+ {
+  "q": "Who really wrote the Star Wars novel?",
+  "a": "Alan Dean Foster. The cover credited George Lucas.",
+  "section": "novelization"
+ },
+ {
+  "q": "What are the dots in the corner of old movies?",
+  "a": "Cue marks. The first told the projectionist to start the second projector and the second told them to switch.",
+  "section": "prints"
+ },
+ {
+  "q": "What happened to old film prints?",
+  "a": "Most went back to a depot and were destroyed or recycled once the run was over.",
+  "section": "prints"
+ },
+ {
+  "q": "How many theaters can show IMAX 70mm film?",
+  "a": "41 worldwide showed The Odyssey that way in 2026, 30 of them in North America.",
+  "section": "large"
+ },
+ {
+  "q": "How do movies get to theaters now?",
+  "a": "As encrypted files, by satellite, broadband or hard drive. A separate key unlocks each one for a given screen and set of dates.",
+  "section": "digital"
+ },
+ {
+  "q": "How much of a movie ticket goes to the studio?",
+  "a": "About half. One guide gives a range of 48 to 63 percent, depending on how big the film is.",
+  "section": "money"
+ },
+ {
+  "q": "When did movie ticket sales peak?",
+  "a": "In 2002, at about 1.57 billion in the US and Canada. In 2025 it was about 769 million.",
+  "section": "megaplex"
+ },
+ {
+  "q": "How does AMC make money on A-List?",
+  "a": "It owns the theater, so it owes the studio a share but never pays itself full price, and members buy snacks and bring friends.",
+  "section": "alist"
+ },
+ {
+  "q": "What is the Wilhelm scream?",
+  "a": "A yell recorded for a 1951 western and reused in more than 400 films since.",
+  "section": "sound"
+ },
+ {
+  "q": "Why did 1990s movie theaters have crazy carpets?",
+  "a": "To hide spilled soda and popcorn, and to make the lobby feel like an event.",
+  "section": "odd"
+ },
+ {
+  "q": "Why do movie phone numbers start with 555?",
+  "a": "So nobody real gets the calls. Only 555-0100 to 555-0199 are now reserved for fiction.",
+  "section": "odd"
+ }
+]

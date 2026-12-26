@@ -1,0 +1,76 @@
+# The Multiplex: how movies get written, shot, shipped and shown
+
+> An independent, cited guide to how movies work: scripts and credits, film sets, novelizations and comics, 35mm and IMAX prints, digital servers and keys, where ticket money goes, and AMC A-List.
+
+Independent cited field guide, 9,828 words, 192 sources, updated December 2026. Independent. Not affiliated with any studio, theater chain, guild or film. General information. Contract terms and prices vary and change.
+
+## Sections
+- [The script](https://multiplex.cold.fyi/script/): A screenplay is typed in a fixed format so that one page plays as about one minute. Most scripts are read by somebody paid to say no, and most of the ones people love never get made. Once a film is in production, every change comes out on a new color of paper.
+- [Who wrote it](https://multiplex.cold.fyi/credit/): The names on screen are decided by the Writers Guild under a rulebook. An ampersand means two people wrote together, and the word "and" means one came after the other. Plenty of people who worked on the script are not named at all.
+- [Before the shoot](https://multiplex.cold.fyi/prep/): The first assistant director takes the script apart scene by scene, measures it in eighths of a page and rebuilds it as a schedule. Films are shot out of order because it is cheaper to finish with a location than to come back to it.
+- [On the set](https://multiplex.cold.fyi/set/): A film set is a construction site with a clock running. The assistant director runs the clock, the gaffer runs the light, the grips hold everything up, and the union rules decide when lunch is. Nobody agrees where half the job titles come from.
+- [The script and the film](https://multiplex.cold.fyi/changes/): A film gets written three times: on the page, on the set and in the cutting room. The first cut is usually far too long. Then strangers in a mall watch it and the ending changes.
+- [The noise](https://multiplex.cold.fyi/sound/): Most of what you hear in a movie was made afterward. The bones are celery, the snow is cornstarch, the crowd in the restaurant was mouthing nothing at all, and a man who was bitten by an alligator in 1951 is still screaming.
+- [The book of the film](https://multiplex.cold.fyi/novelization/): A novelization is a novel made from a movie, usually written fast, for a flat fee, from an early draft of the script, by somebody who has not seen the film because it does not exist yet. That is why the book has scenes the movie doesn't.
+- [The film of the book, and the comic](https://multiplex.cold.fyi/books/): Some authors adapt their own books and some watch from a distance. Comics run in both directions: films made from comics, and comics made from scripts, which were often printed before anyone had seen the film. In the second kind, the comic is a fossil of an earlier draft.
+- [Film prints and the truck](https://multiplex.cold.fyi/prints/): A 35mm feature came as about six reels in metal cans, cost a studio around $1,500 to print and ship, and had to be spliced together by hand before Friday. When the run ended, the print was destroyed.
+- [70mm, IMAX and the big stuff](https://multiplex.cold.fyi/large/): An IMAX film print of a three-hour movie is about 11 miles long and weighs around 600 pounds. Only 41 theaters in the world could show one in 2026. Most rooms with the IMAX name on the door have never held any film.
+- [Servers, satellites and keys](https://multiplex.cold.fyi/digital/): A modern movie is a folder of encrypted files. It reaches the theater by satellite, broadband or a hard drive in a case. It will not play without a second, tiny file that names one projector, one movie and a set of dates.
+- [Where your ticket goes](https://multiplex.cold.fyi/money/): Roughly half of a ticket goes to the studio. The theater keeps the rest and then makes about the same again, or more, from snacks. A film can take in hundreds of millions of dollars and still, on paper, never turn a profit.
+- [The megaplex, then and now](https://multiplex.cold.fyi/megaplex/): In 2002 Americans and Canadians bought about 1.57 billion movie tickets. In 2025 they bought about 769 million. The theaters of the 2000s were built for volume. The ones today sell fewer, better and much more expensive seats.
+- [A-List and the subscribers](https://multiplex.cold.fyi/alist/): MoviePass sold a movie a day for $9.95 a month, paid theaters full price for the tickets, and collapsed. AMC copied the idea with one advantage: it owns the theaters. By late 2026 A-List had more than a million members and made up about a fifth of AMC's US attendance.
+- [The odd stuff](https://multiplex.cold.fyi/odd/): The carpet was designed to hide soda, and tested with it. The worst director in Hollywood never existed. There are exactly 100 phone numbers set aside for fictional people. And yes, the movie often plays to nobody.
+
+## Tools and data
+- Script, film, book, comic: what changed between versions: https://multiplex.cold.fyi/versions/ (data https://multiplex.cold.fyi/versions.json)
+- Movies in numbers: scripts, sets, prints, theaters and money: https://multiplex.cold.fyi/numbers/ (data https://multiplex.cold.fyi/numbers.json)
+- https://multiplex.cold.fyi/sections.json, https://multiplex.cold.fyi/sources.json, https://multiplex.cold.fyi/timeline.json
+- Everything on one page: https://multiplex.cold.fyi/all/
+
+## Sister guides
+- https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
+- https://animatronic.cold.fyi/ - The Animatronic: how animatronics work
+- https://mirrorball.cold.fyi/ - The Mirror Ball: how mirror balls work
+- https://organ.cold.fyi/ - The Organ: who plays the music at a ballgame
+- https://ghostlight.cold.fyi/ - The Ghost Light: why theaters are afraid of the dark
+- https://announcer.cold.fyi/ - The Announcer: the voices of trains, airports and clocks
+- https://ringtone.cold.fyi/ - The Ringtone: how phones learned to sing
+- https://click.cold.fyi/ - The Click: who keeps the time
+- https://horn.cold.fyi/ - The Horn: who honks, and what it means
+- https://banned.cold.fyi/ - Banned in Boston: strange Massachusetts laws, checked
+- https://laugh.cold.fyi/ - The Laugh: how laugh tracks and audiences work
+- https://countdown.cold.fyi/ - The Countdown: why we count backward
+- https://jingle.cold.fyi/ - The Jingle: how radio jingles work
+- https://truck.cold.fyi/ - The Truck: how ice cream truck music works
+- https://testcard.cold.fyi/ - The Test Card: what TV showed when nothing was on
+- https://chime.cold.fyi/ - The Chime: how short sounds work
+- https://library.cold.fyi/ - The Library: how library music works
+- https://hold.cold.fyi/ - The Hold: how hold music works
+- https://mic.cold.fyi/ - The Mic: how microphones work
+- https://fog.cold.fyi/ - The Fog: how stage fog and haze work
+- https://alarm.cold.fyi/ - The Alarm: how cities raise the alarm
+- https://rider.cold.fyi/ - The Rider: what's really in an artist rider
+- https://screen.cold.fyi/ - The Screen: how screens and show visuals work
+- https://tape.cold.fyi/ - The Tape: how magnetic tape works
+- https://neon.cold.fyi/ - The Neon: how signs light up the world
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

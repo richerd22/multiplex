@@ -1,0 +1,278 @@
+[
+ {
+  "term": "Coverage",
+  "definition": "A reader's report on a script: plot, opinion and verdict.",
+  "section": "script",
+  "source_url": "https://www.studiobinder.com/blog/script-coverage-complete-guide/"
+ },
+ {
+  "term": "Spec script",
+  "definition": "A script written with nobody paying for it yet.",
+  "section": "script",
+  "source_url": "https://gointothestory.blcklst.com/the-definitive-spec-script-sales-list-1991-2012-1999-dc55587c5be7/"
+ },
+ {
+  "term": "Colored pages",
+  "definition": "Revised script pages, each round printed on a new color.",
+  "section": "script",
+  "source_url": "https://www.screenplayology.com/content-sections/screenplay-style-use/1-2/"
+ },
+ {
+  "term": "Slug line",
+  "definition": "The line that opens a scene and says inside or outside, where, and day or night.",
+  "section": "script",
+  "source_url": "https://screenwriting.io/wp-content/uploads/100_FAQ_About_Screenwriting.v1.2.pdf"
+ },
+ {
+  "term": "Arbitration",
+  "definition": "A Writers Guild panel that decides whose name goes on the script.",
+  "section": "credit",
+  "source_url": "https://www.wga.org/uploadedfiles/credits/manuals/screenscredits_manual18.pdf"
+ },
+ {
+  "term": "Ampersand",
+  "definition": "In a writing credit, it joins people who wrote as a team.",
+  "section": "credit",
+  "source_url": "https://www.wga.org/uploadedfiles/credits/manuals/screenscredits_manual18.pdf"
+ },
+ {
+  "term": "Breakdown",
+  "definition": "A list of everything each scene needs.",
+  "section": "prep",
+  "source_url": "https://vinc.ai/blog/film-terms-on-set-and-production"
+ },
+ {
+  "term": "Eighth",
+  "definition": "One eighth of a script page, the unit scenes are measured in.",
+  "section": "prep",
+  "source_url": "https://www.screenweaver.ai/blog/script-breakdown-complete-process"
+ },
+ {
+  "term": "Stripboard",
+  "definition": "The shooting schedule as a row of strips, one for each scene.",
+  "section": "prep",
+  "source_url": "https://www.dfirentals.com/news/what-does-a-first-ad-do-on-a-film-set"
+ },
+ {
+  "term": "Day out of days",
+  "definition": "A grid of which actors work on which days.",
+  "section": "prep",
+  "source_url": "https://vinc.ai/blog/film-terms-on-set-and-production"
+ },
+ {
+  "term": "First AD",
+  "definition": "The first assistant director, who makes the schedule and runs the set.",
+  "section": "prep",
+  "source_url": "https://www.dfirentals.com/news/what-does-a-first-ad-do-on-a-film-set"
+ },
+ {
+  "term": "Gaffer",
+  "definition": "The chief lighting technician.",
+  "section": "set",
+  "source_url": "https://stillslab.com/news/who-does-what-on-set-the-camera-and-lighting-crew-roles-explained"
+ },
+ {
+  "term": "Key grip",
+  "definition": "Head of the crew who shape light without electricity and move the camera.",
+  "section": "set",
+  "source_url": "https://stillslab.com/news/who-does-what-on-set-the-camera-and-lighting-crew-roles-explained"
+ },
+ {
+  "term": "Best boy",
+  "definition": "Second in command to the gaffer or the key grip.",
+  "section": "set",
+  "source_url": "https://stillslab.com/news/who-does-what-on-set-the-camera-and-lighting-crew-roles-explained"
+ },
+ {
+  "term": "Abby Singer",
+  "definition": "The second-to-last shot of the day.",
+  "section": "set",
+  "source_url": "https://howtofilmschool.com/dictionary/abby-singer-shot-in-film-and-television/"
+ },
+ {
+  "term": "Martini",
+  "definition": "The last shot of the day.",
+  "section": "set",
+  "source_url": "https://www.toolsforfilm.com/glossary/martini-shot"
+ },
+ {
+  "term": "Hot set",
+  "definition": "A set nobody may touch, because the next shot has to match.",
+  "section": "set",
+  "source_url": "https://beonair.com/blog/the-giant-list-of-film-set-terms-words-you-should-know/"
+ },
+ {
+  "term": "French hours",
+  "definition": "A shorter day with no lunch break and food all day.",
+  "section": "set",
+  "source_url": "https://en.wikipedia.org/wiki/French_hours"
+ },
+ {
+  "term": "Turnaround",
+  "definition": "The rest owed between one day and the next.",
+  "section": "set",
+  "source_url": "https://storiara.com/blog/scheduling-night-shoots"
+ },
+ {
+  "term": "Hero prop",
+  "definition": "The best copy of a prop, the one for close-ups.",
+  "section": "set",
+  "source_url": "https://cinemastreets.com/props-production-magic/"
+ },
+ {
+  "term": "Assembly",
+  "definition": "The first full cut, with every scene in script order.",
+  "section": "changes",
+  "source_url": "https://www.dfirentals.com/news/how-long-does-it-take-to-edit-a-movie"
+ },
+ {
+  "term": "Picture lock",
+  "definition": "The point where the edit stops changing.",
+  "section": "changes",
+  "source_url": "https://www.toolsforfilm.com/blog/post-production-timeline"
+ },
+ {
+  "term": "Novelization",
+  "definition": "A novel made from a film, usually from an early script.",
+  "section": "novelization",
+  "source_url": "https://online.ucpress.edu/fq/article/78/4/27/212048/The-Art-and-History-of-Movie-Novelizations"
+ },
+ {
+  "term": "Work for hire",
+  "definition": "Work owned by the company that paid for it, as with most superheroes.",
+  "section": "books",
+  "source_url": "https://www.filmbuffonline.com/FBOLNewsreel/wordpress/2021/07/28/giving-credit-where-it-is-due-comic-creators-in-the-age-of-the-comic-book-film/"
+ },
+ {
+  "term": "Changeover",
+  "definition": "Switching from one projector to the other at the end of a reel.",
+  "section": "prints",
+  "source_url": "https://filmmechanics.xyz/inside-the-cinema-projection-booth-intermittent-sprockets-geneva-drives-and-xenon-lamps/"
+ },
+ {
+  "term": "Cue mark",
+  "definition": "A dot in the top right corner that tells the projectionist a reel is ending.",
+  "section": "prints",
+  "source_url": "https://www.npr.org/transcripts/1162390608"
+ },
+ {
+  "term": "Platter",
+  "definition": "A flat turntable that holds a whole film as one long strip.",
+  "section": "prints",
+  "source_url": "https://www.artsalliancemedia.com/article?id=35"
+ },
+ {
+  "term": "Release print",
+  "definition": "One of the copies made for theaters.",
+  "section": "prints",
+  "source_url": "https://cinematography.com/index.php?%2Fforums%2Ftopic%2F60644-what-happens-to-35mm-release-prints-after-release%2F="
+ },
+ {
+  "term": "Virtual print fee",
+  "definition": "A payment from the studio for a print it did not have to send.",
+  "section": "prints",
+  "source_url": "http://www.ucira.ucsb.edu/movie-studios-are-forcing-hollywood-to-abandon-35mm-film-but-the-consequences-of-going-digital-are-vast-and-troubling/"
+ },
+ {
+  "term": "15/70",
+  "definition": "IMAX film: 70mm wide, 15 holes to a frame, running sideways.",
+  "section": "large",
+  "source_url": "https://tvintelligentsia.com/reviews/the-odyssey-imax/"
+ },
+ {
+  "term": "LieMAX",
+  "definition": "What fans call the smaller digital IMAX rooms.",
+  "section": "large",
+  "source_url": "https://excelleddisplay.com/digital-imax-vs-laser-imax/"
+ },
+ {
+  "term": "DCP",
+  "definition": "Digital cinema package, the files that make up a movie.",
+  "section": "digital",
+  "source_url": "https://www.visualdatamedia.com/resources/faqs-digital-cinema-mastering/"
+ },
+ {
+  "term": "KDM",
+  "definition": "Key delivery message, the small file that unlocks a movie for one screen and set dates.",
+  "section": "digital",
+  "source_url": "https://trishastudios.com/knowledge/how-dcp-delivery-works"
+ },
+ {
+  "term": "Ingest",
+  "definition": "Copying a movie onto the theater's server.",
+  "section": "digital",
+  "source_url": "https://www.visualdatamedia.com/resources/faqs-digital-cinema-mastering/"
+ },
+ {
+  "term": "Media block",
+  "definition": "The sealed unit that unlocks, decodes and watermarks the picture.",
+  "section": "digital",
+  "source_url": "https://filmgrail.com/glossary/forensic-watermarking/"
+ },
+ {
+  "term": "Film rental",
+  "definition": "The studio's share of the ticket money.",
+  "section": "money",
+  "source_url": "https://filmgrail.com/glossary/film-rental/"
+ },
+ {
+  "term": "House nut",
+  "definition": "A theater's fixed weekly costs, taken out before the split.",
+  "section": "money",
+  "source_url": "https://www.marklitwak.com/blog/domestic-distribution-part-ii"
+ },
+ {
+  "term": "Platinum Spot",
+  "definition": "The ad sold just before the last trailers.",
+  "section": "money",
+  "source_url": "https://www.cnn.com/2025/07/01/media/amc-theaters-ads-deal"
+ },
+ {
+  "term": "Block booking",
+  "definition": "Making a theater take the weak films to get the strong ones.",
+  "section": "megaplex",
+  "source_url": "https://www.cnbc.com/2020/08/07/us-judge-ends-decades-old-movie-theater-rules-governing-hollywood.html"
+ },
+ {
+  "term": "Clearance",
+  "definition": "A promise that no rival nearby will get the same film.",
+  "section": "megaplex",
+  "source_url": "https://www.justice.gov/atr/page/file/1102541/download"
+ },
+ {
+  "term": "Window",
+  "definition": "How long a film plays only in theaters.",
+  "section": "megaplex",
+  "source_url": "https://theshowbizclinic.com/film/how-the-theatrical-window-works-and-why-hollywood-just-made-it-longer-again/"
+ },
+ {
+  "term": "Foley",
+  "definition": "Performing small sounds to match the picture.",
+  "section": "sound",
+  "source_url": "https://www.npr.org/2007/02/20/7400850/how-hollywood-makes-noise"
+ },
+ {
+  "term": "Loop group",
+  "definition": "Voice actors who supply the background talk.",
+  "section": "sound",
+  "source_url": "https://www.npr.org/transcripts/385237280"
+ },
+ {
+  "term": "Wilhelm scream",
+  "definition": "A yell recorded in 1951 and reused ever since.",
+  "section": "sound",
+  "source_url": "https://www.backstage.com/magazine/article/wilhelm-scream-explained-75982/"
+ },
+ {
+  "term": "Alan Smithee",
+  "definition": "The name directors used when they took their own off a film.",
+  "section": "odd",
+  "source_url": "https://en.wikipedia.org/wiki/Alan_Smithee"
+ },
+ {
+  "term": "Clearance report",
+  "definition": "A check of every name in a script against real people and places.",
+  "section": "odd",
+  "source_url": "https://www.creativescreenwriting.com/cswcms/?p=15711"
+ }
+]

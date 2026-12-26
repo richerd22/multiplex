@@ -1,0 +1,282 @@
+[
+ {
+  "name": "Films credited to Alan Smithee",
+  "year": "1969 to 2000",
+  "kind": "Script",
+  "figure": "About 40",
+  "detail": "Film, television and music videos. He was not a real person.",
+  "source_url": "https://entertainment.howstuffworks.com/alan-smithee.htm"
+ },
+ {
+  "name": "US screens",
+  "year": "1990",
+  "kind": "Theaters",
+  "figure": "23,814",
+  "detail": "",
+  "source_url": "https://web.mit.edu/pjdavis/www/papers/EntryMovies.pdf"
+ },
+ {
+  "name": "Coming to America",
+  "year": "1990",
+  "kind": "Money",
+  "figure": "$288 million in, no net profit",
+  "detail": "By the contract's definition. A court found parts of it unconscionable.",
+  "source_url": "https://cardozojcr.com/s/CAC207_crop.pdf"
+ },
+ {
+  "name": "Prints of Titanic",
+  "year": "1997",
+  "kind": "Film",
+  "figure": "About 3,500",
+  "detail": "A projectionist's figure. Most release prints were destroyed after the run.",
+  "source_url": "https://www.film-tech.com/ubb/f1/t000158.html"
+ },
+ {
+  "name": "US screens",
+  "year": "2000",
+  "kind": "Theaters",
+  "figure": "36,264",
+  "detail": "About 30 percent belonged to chains that went bankrupt.",
+  "source_url": "https://web.mit.edu/pjdavis/www/papers/EntryMovies.pdf"
+ },
+ {
+  "name": "Trailer loudness limit",
+  "year": "2001",
+  "kind": "Theaters",
+  "figure": "85 decibels",
+  "detail": "Down from 86, by a vote of an industry committee.",
+  "source_url": "https://www.film-tech.com/ubb/f1/t002185.html"
+ },
+ {
+  "name": "Tickets sold, US and Canada",
+  "year": "2002",
+  "kind": "Audience",
+  "figure": "1.57 billion",
+  "detail": "The modern peak.",
+  "source_url": "https://filmgrail.com/research/us-movie-theater-attendance/"
+ },
+ {
+  "name": "Virtual print fee",
+  "year": "2008",
+  "kind": "Film",
+  "figure": "About $800 a booking",
+  "detail": "Paid by studios to help theaters buy digital projectors.",
+  "source_url": "https://fresnofilmworks.org/hollywood-whats-wrong-with-digital/"
+ },
+ {
+  "name": "A 35mm print",
+  "year": "2012",
+  "kind": "Film",
+  "figure": "About $1,500",
+  "detail": "To make and ship. A digital copy was about $150.",
+  "source_url": "https://www.theday.com/movies/20120527/the-end-of-an-era-at-the-movies/"
+ },
+ {
+  "name": "Tickets sold, US and Canada",
+  "year": "2020",
+  "kind": "Audience",
+  "figure": "232 million",
+  "detail": "",
+  "source_url": "https://www.aol.com/articles/streaming-apocalypse-netflix-could-kill-151845625.html"
+ },
+ {
+  "name": "Breakaway beer bottle",
+  "year": "2021",
+  "kind": "Set",
+  "figure": "About $16",
+  "detail": "Wine bottles were $30 and pitchers about $40.",
+  "source_url": "https://www.yahoo.com/entertainment/money-drugs-17-behind-scenes-184145103.html"
+ },
+ {
+  "name": "Spec scripts sold",
+  "year": "2023",
+  "kind": "Script",
+  "figure": "11",
+  "detail": "One count. In the 1990s the figure was about 100 a year.",
+  "source_url": "https://www.encast.pro/help/how-to-get-your-script-produced-the-honest-truth"
+ },
+ {
+  "name": "Tickets sold, US and Canada",
+  "year": "2025",
+  "kind": "Audience",
+  "figure": "769 million",
+  "detail": "At an average of $11.31.",
+  "source_url": "https://filmgrail.com/research/us-movie-theater-attendance/"
+ },
+ {
+  "name": "Food and drink per person, AMC US",
+  "year": "2025",
+  "kind": "Money",
+  "figure": "$8.57",
+  "detail": "The food itself cost about 18 percent of that.",
+  "source_url": "https://filmgrail.com/blog/how-do-movie-theaters-make-money/"
+ },
+ {
+  "name": "Average theatrical window",
+  "year": "2025",
+  "kind": "Money",
+  "figure": "37 days",
+  "detail": "Top 100 films, according to the theater owners' group.",
+  "source_url": "https://redorbnews.com/entertainment-news/what-is-a-theatrical-window-and-how-long-do-movies-stay-in-theaters-before-streaming-explained/"
+ },
+ {
+  "name": "First meal penalty",
+  "year": "2026",
+  "kind": "Set",
+  "figure": "$8.50 per person",
+  "detail": "For the first half hour a meal is late. It climbs from there.",
+  "source_url": "https://www.shamelstudio.com/blog/iatse-rates-guide"
+ },
+ {
+  "name": "IMAX print of The Odyssey",
+  "year": "2026",
+  "kind": "Film",
+  "figure": "11 miles, 600 pounds",
+  "detail": "Shipped in three parts.",
+  "source_url": "https://www.rmpbs.org/news/arts-culture/coloradans-experience-the-odyssey-on-70mm-film"
+ },
+ {
+  "name": "Theaters showing it on IMAX film",
+  "year": "2026",
+  "kind": "Film",
+  "figure": "41 worldwide",
+  "detail": "30 of them in North America.",
+  "source_url": "https://www.rmpbs.org/news/arts-culture/coloradans-experience-the-odyssey-on-70mm-film"
+ },
+ {
+  "name": "Theaters on the US delivery network",
+  "year": "2026",
+  "kind": "Theaters",
+  "figure": "3,500 sites, 33,000 screens",
+  "detail": "By satellite and, increasingly, broadband.",
+  "source_url": "https://www.boxofficepro.com/dcdc-expands-nationwide-broadband-network-reaching-1200-theater-installations-in-partnership-with-comcast-business/"
+ },
+ {
+  "name": "Laser projector package",
+  "year": "2026",
+  "kind": "Theaters",
+  "figure": "$50,000 to $90,000",
+  "detail": "Per screen, one estimate.",
+  "source_url": "https://www.crestmontcapital.com/blog/movie-theater-statistics-2026"
+ },
+ {
+  "name": "A-List members",
+  "year": "2026",
+  "kind": "Audience",
+  "figure": "More than 1.1 million",
+  "detail": "About 20 percent of AMC's US attendance.",
+  "source_url": "https://wdctv.news/amcs-a-list-members-now-make-up-20-of-u-s-attendance-its-4-billion-debt-is-the-harder-test/"
+ },
+ {
+  "name": "Popcorn buckets, AMC",
+  "year": "2026",
+  "kind": "Money",
+  "figure": "About $100 million",
+  "detail": "AMC's own estimate for the year.",
+  "source_url": "https://businessmodelanalyst.com/popcorn-bucket-economics-movie-theaters/"
+ },
+ {
+  "name": "One script page",
+  "year": "",
+  "kind": "Script",
+  "figure": "About 1 minute",
+  "detail": "Give or take 20 percent, by one analysis of produced scripts.",
+  "source_url": "https://vinc.ai/blog/screenplay-format-explained"
+ },
+ {
+  "name": "Words in a screenplay",
+  "year": "",
+  "kind": "Script",
+  "figure": "20,000 to 25,000",
+  "detail": "A novelization needs at least 60,000.",
+  "source_url": "https://en.wikipedia.org/wiki/Novelization"
+ },
+ {
+  "name": "Studio shooting pace",
+  "year": "",
+  "kind": "Set",
+  "figure": "1 to 2 pages a day",
+  "detail": "Very low-budget films do 5 to 8 or more.",
+  "source_url": "https://wolfcrow.com/how-to-schedule-a-film-20-ways-to-cut-time-without-losing-the-performance/"
+ },
+ {
+  "name": "A shooting day",
+  "year": "",
+  "kind": "Set",
+  "figure": "About 12 hours, plus lunch",
+  "detail": "",
+  "source_url": "https://www.dfirentals.com/news/what-does-a-first-ad-do-on-a-film-set"
+ },
+ {
+  "name": "Editor's assembly",
+  "year": "",
+  "kind": "Set",
+  "figure": "3 to 4 hours",
+  "detail": "For a film that ends up at 110 minutes.",
+  "source_url": "https://www.dfirentals.com/news/how-long-does-it-take-to-edit-a-movie"
+ },
+ {
+  "name": "Film on one 35mm reel",
+  "year": "",
+  "kind": "Film",
+  "figure": "2,000 feet",
+  "detail": "A two-hour movie takes about six.",
+  "source_url": "https://nitrateville.com/viewtopic.php?t=24141"
+ },
+ {
+  "name": "First cue mark",
+  "year": "",
+  "kind": "Film",
+  "figure": "8 seconds before the end",
+  "detail": "Start the second projector. The other mark comes at 1 second.",
+  "source_url": "https://filmmechanics.xyz/inside-the-cinema-projection-booth-intermittent-sprockets-geneva-drives-and-xenon-lamps/"
+ },
+ {
+  "name": "Grace period on an expired key",
+  "year": "",
+  "kind": "Theaters",
+  "figure": "6 hours",
+  "detail": "A show that starts in time is allowed to finish.",
+  "source_url": "https://documents.dcimovies.com/DCSS/0f7d382dabf6e84847ce7e4413f198f25b81af05/index-diff.html"
+ },
+ {
+  "name": "Studio share of a ticket",
+  "year": "",
+  "kind": "Money",
+  "figure": "48 to 63 percent",
+  "detail": "Averaging 53 percent for a major studio.",
+  "source_url": "https://thegotham.org/resources/domestic-distribution-part-2/"
+ },
+ {
+  "name": "Phone numbers for fictional people",
+  "year": "",
+  "kind": "Script",
+  "figure": "100",
+  "detail": "555-0100 to 555-0199.",
+  "source_url": "https://en.wikipedia.org/wiki/555_(telephone_number)"
+ },
+ {
+  "name": "IMAX systems",
+  "year": "June 30, 2026",
+  "kind": "Theaters",
+  "figure": "1,876",
+  "detail": "In 91 countries and territories.",
+  "source_url": "https://qz.com/imax-vs-dolby-cinema-vs-4dx-premium-movie-formats"
+ },
+ {
+  "name": "Films with the Wilhelm scream",
+  "year": "since 1951",
+  "kind": "Set",
+  "figure": "More than 400",
+  "detail": "Counted by the National Science and Media Museum.",
+  "source_url": "https://www.backstage.com/magazine/article/wilhelm-scream-explained-75982/"
+ },
+ {
+  "name": "Black List scripts that got made",
+  "year": "to 2026",
+  "kind": "Script",
+  "figure": "About 30 percent",
+  "detail": "Of 1,901 listed, by an independent count.",
+  "source_url": "https://scriptlix.com/blog/black-list-scripts"
+ }
+]

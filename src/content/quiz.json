@@ -1,0 +1,146 @@
+[
+ {
+  "q": "A script is 110 pages. About how long is the film?",
+  "options": [
+   "55 minutes",
+   "A little under two hours",
+   "Three hours",
+   "Nobody can say"
+  ],
+  "answer": 1,
+  "why": "A page is about a minute, give or take.",
+  "section": "script"
+ },
+ {
+  "q": "Pages arrive on set printed on pink paper. What does that tell you?",
+  "options": [
+   "It is a romance",
+   "They are the second round of changes",
+   "They are for the actors only",
+   "They are cut scenes"
+  ],
+  "answer": 1,
+  "why": "White, blue, pink, yellow, and on it goes.",
+  "section": "script"
+ },
+ {
+  "q": "A credit reads \"A & B and C.\" Who worked together?",
+  "options": [
+   "All three",
+   "A and B",
+   "B and C",
+   "Nobody"
+  ],
+  "answer": 1,
+  "why": "The ampersand is the team.",
+  "section": "credit"
+ },
+ {
+  "q": "How long is a scene of 2 4/8?",
+  "options": [
+   "2.4 minutes",
+   "Two and a half pages",
+   "Eight shots",
+   "24 seconds"
+  ],
+  "answer": 1,
+  "why": "Scenes are measured in eighths of a page and nobody reduces the fraction.",
+  "section": "prep"
+ },
+ {
+  "q": "The assistant director shouts \"Abby Singer.\" How many shots are left?",
+  "options": [
+   "None",
+   "This one and one more",
+   "Ten",
+   "It is lunch"
+  ],
+  "answer": 1,
+  "why": "The martini comes next.",
+  "section": "set"
+ },
+ {
+  "q": "How much film was the actual author of the Star Wars novel shown?",
+  "options": [
+   "The finished movie",
+   "About 10 minutes of raw footage",
+   "None",
+   "A six-hour cut"
+  ],
+  "answer": 1,
+  "why": "Alan Dean Foster got the script, some pictures and about 10 minutes at the effects house.",
+  "section": "novelization"
+ },
+ {
+  "q": "In the E.T. novelization, how old is E.T.?",
+  "options": [
+   "10",
+   "900",
+   "10 million",
+   "He won't say"
+  ],
+  "answer": 2,
+  "why": "The book has a lot more to say about him than the film does.",
+  "section": "novelization"
+ },
+ {
+  "q": "You see a dot in the top right corner of an old print. How long until the reel runs out?",
+  "options": [
+   "1 minute",
+   "About 8 seconds",
+   "30 seconds",
+   "It already has"
+  ],
+  "answer": 1,
+  "why": "Start the other projector. The next dot means switch.",
+  "section": "prints"
+ },
+ {
+  "q": "About how long is the IMAX print of The Odyssey?",
+  "options": [
+   "1 mile",
+   "4 miles",
+   "11 miles",
+   "26 miles"
+  ],
+  "answer": 2,
+  "why": "And about 600 pounds.",
+  "section": "large"
+ },
+ {
+  "q": "A theater has the movie on its server but the key expired yesterday. What plays?",
+  "options": [
+   "The movie, in black and white",
+   "The movie, with a warning",
+   "Nothing",
+   "The trailer"
+  ],
+  "answer": 2,
+  "why": "The files are locked without a key in date.",
+  "section": "digital"
+ },
+ {
+  "q": "Which year sold more tickets?",
+  "options": [
+   "2002",
+   "2012",
+   "2019",
+   "2025"
+  ],
+  "answer": 0,
+  "why": "About twice as many as 2025.",
+  "section": "megaplex"
+ },
+ {
+  "q": "What did MoviePass pay a theater when a member saw a film?",
+  "options": [
+   "Nothing",
+   "Half price",
+   "The regular ticket price",
+   "A share of popcorn"
+  ],
+  "answer": 2,
+  "why": "On $9.95 a month.",
+  "section": "alist"
+ }
+]
