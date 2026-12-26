@@ -436,5 +436,65 @@
   "definition": "Renting a theater for a flat fee and keeping the ticket money.",
   "section": "independent",
   "source_url": "https://en.wikipedia.org/wiki/Four-wall_distribution"
+ },
+ {
+  "term": "Rear projection",
+  "definition": "Showing a film from behind a screen the light can pass through.",
+  "section": "rear",
+  "source_url": "https://time.com/archive/6746818/cinema-trans-lux/"
+ },
+ {
+  "term": "Lobby card",
+  "definition": "A picture card, 11 by 14 inches, one of a set of eight.",
+  "section": "lobby",
+  "source_url": "https://blogs.loc.gov/now-see-hear/2018/02/inside-the-archival-box-lobby-cards/"
+ },
+ {
+  "term": "One-sheet",
+  "definition": "The standard movie poster.",
+  "section": "lobby",
+  "source_url": "https://emovieposter.com/tips_archive.php?id=738"
+ },
+ {
+  "term": "NSS number",
+  "definition": "The code in the corner of posters from 1940 to the 1980s.",
+  "section": "lobby",
+  "source_url": "https://artofthemovies.co.uk/blogs/original-movie-posters/nss-numbers-the-strange-numbers-at-the-bottom-of-some-u-s-movie-posters"
+ },
+ {
+  "term": "Aperture plate",
+  "definition": "A metal mask in the projector that sets the shape of the picture.",
+  "section": "booth",
+  "source_url": "https://filmmechanics.xyz/inside-the-cinema-projection-booth-intermittent-sprockets-geneva-drives-and-xenon-lamps/"
+ },
+ {
+  "term": "Leader",
+  "definition": "The blank or numbered film at the start and end of a reel.",
+  "section": "booth",
+  "source_url": "http://www.filmonfilm.org/projectionguidev7.htm"
+ },
+ {
+  "term": "Test film",
+  "definition": "A strip of charts or tones for setting up a projector.",
+  "section": "booth",
+  "source_url": "https://sprocketschool.org/wiki/Test_film"
+ },
+ {
+  "term": "Tech",
+  "definition": "A private run of a film before the public one.",
+  "section": "booth",
+  "source_url": "https://burnsfilmcenter.org/cinefiles-the-magic-of-35mm-movies/"
+ },
+ {
+  "term": "Carbon arc",
+  "definition": "The burning-rod light source that came before xenon.",
+  "section": "rare",
+  "source_url": "https://www.asme.org/topics-resources/content/inside-a-projectionists-booth"
+ },
+ {
+  "term": "Cinerama",
+  "definition": "Three projectors showing one very wide picture.",
+  "section": "rare",
+  "source_url": "https://blog.scienceandmediamuseum.org.uk/cinerama-in-the-uk-the-history-of-3-strip-cinema-in-pictureville-cinema"
  }
 ]

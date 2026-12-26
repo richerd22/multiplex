@@ -28,6 +28,38 @@ Many art houses are nonprofits, and live partly on memberships and grants. That 
 
 One owner described screens as shelves. Studio films are the wholesale stock. Films from small distributors are on consignment. Renting the room out is somebody paying for the shelf.[^mov-broke]
 
+### Who owns the little theaters?
+
+Almost every arrangement you can think of.
+
+| Kind | How it works | An example |
+| --- | --- | --- |
+| Family business | One owner, who also sells the popcorn | Most of them, once |
+| Nonprofit | Can take donations and grants, and pays no profit to anyone | The Brattle, in Massachusetts[^mov-wburbrat] |
+| Co-op | Locals buy shares and get one vote each | The Morris Theatre in Minnesota: $250 a share, 251 members in 2013[^mov-morris] |
+| Town-owned | The municipality runs it | Pittsfield, Maine, which bought its theater for $24,000 in 1977[^mov-bangor] |
+| Volunteer-run | Nobody is paid to tear your ticket | Rocky Ford, Colorado, a town of 4,000 that raised $84,000 for a digital projector[^mov-rockyford] |
+| Museum or university | The theater is a small part of something larger | The Dryden, in New York[^mov-dryden] |
+
+A 2024 survey put the number of independent art houses in North America at about 358. The most common size is one screen.[^mov-ahc24]
+
+### Where does a nonprofit theater get its money?
+
+This is how it broke down for 73 art houses that opened their books for 2013.
+
+| Source | Share |
+| --- | --- |
+| Tickets | 50% |
+| Snacks and merchandise | 15% |
+| Donations and grants | 12% |
+| Renting out the room | 7% |
+| Memberships | 6% |
+| Fundraising events | 3% |
+| Advertising on screen | 3% |
+| Everything else | 4%[^mov-ahc13] |
+
+Compare that with AMC, where [food is 35 percent](/money/). A small theater doesn't sell enough popcorn to live on it, so it sells belonging instead. The director of one put it to WBUR this way: they were alive because "awesome people write us $150 checks."[^mov-wburbrat]
+
 ### Can a filmmaker just rent a theater?
 
 Yes. It is called four-walling: you pay a flat fee for the room and keep the ticket money, and the theater keeps the popcorn.[^mov-wikifour] It can get a small film reviewed, or qualify it for an award.[^mov-vmfour] It also makes a decent birthday party.

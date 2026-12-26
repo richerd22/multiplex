@@ -31,7 +31,8 @@
    "slugs": [
     "script",
     "novelization",
-    "books"
+    "books",
+    "lobby"
    ]
   },
   {
@@ -39,10 +40,10 @@
    "title": "The booth",
    "blurb": "Cans, platters, 600-pound prints and encrypted keys.",
    "slugs": [
-    "prints",
-    "large",
-    "digital",
-    "independent"
+    "booth",
+    "rare",
+    "rear",
+    "prints"
    ]
   }
  ],
@@ -68,8 +69,8 @@
    "a": "IMAX is mainly about size and shape. Dolby is about brightness and how dark the black is."
   },
   {
-   "q": "Do movie theaters report ticket sales every day?",
-   "a": "Yes. About 99 percent of US and Canadian screens feed one count."
+   "q": "Why does the Brattle Theatre project from behind the screen?",
+   "a": "The hall had no booth, and putting one in would have cost the balcony and the stage arch. In 1953 the owners installed a rear-projection system from a cruise ship."
   }
  ]
 }

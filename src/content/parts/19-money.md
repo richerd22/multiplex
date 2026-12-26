@@ -33,6 +33,12 @@ The taste is a trick you can buy. It is usually coconut oil and a very fine yell
 
 They need no seat. AMC estimated about $100 million from collectible buckets in 2026, close to double 2023. The ones for *The Odyssey* sold for $50 and $70.[^mov-bucket] A $70 horse brings in more than three average customers.
 
+### What else does a theater sell?
+
+Itself, by the hour. An auditorium on a Tuesday morning is a lecture hall with excellent seats, and the quiet stretch from Monday to Thursday is when owners try to fill it.[^mov-bisnow] One trade report counted about 120 churches meeting in one American chain on Sundays, up from three in 2002, and 15,000 business events in a year.[^mov-bisnow] Video game tournaments and birthdays take up some of the rest.
+
+Then there are the ads before the film, the booking fee on your phone, the bar and the arcade. A ticket is the one thing in the building that somebody else takes half of.
+
 ### How long are the previews, really?
 
 AMC tells buyers that the movie starts 25 to 30 minutes after the time on the ticket.[^mov-cnnads] That block has two parts. Studios supply the trailers. National CineMedia sells ads, and its filings describe up to five minutes after showtime at AMC and up to 10 at Regal, plus a "Platinum Spot" just before the last trailers.[^mov-blogprev][^mov-cnnads] In August 2025 AMC's chief executive said the company would trim the whole thing by four or five minutes.[^mov-yahtrim]

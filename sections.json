@@ -215,11 +215,11 @@
  },
  {
   "n": 10,
-  "slug": "prints",
-  "title": "Film prints and the truck",
-  "short": "A 35mm feature came as about six reels in metal cans, cost a studio around $1,500 to print and ship, and had to be spliced together by hand before Friday. When the run ended, the print was destroyed.",
-  "url": "https://multiplex.cold.fyi/prints/",
-  "words": 866,
+  "slug": "lobby",
+  "title": "Posters and lobby cards",
+  "short": "For most of a century, the trailer was cardboard. Theaters got a set of eight picture cards for the lobby and a folded poster for the front, on loan, and were supposed to send them back. The ones that survive are the ones somebody didn't.",
+  "url": "https://multiplex.cold.fyi/lobby/",
+  "words": 522,
   "sources": [
    122,
    123,
@@ -228,7 +228,17 @@
    126,
    127,
    128,
-   129,
+   129
+  ]
+ },
+ {
+  "n": 11,
+  "slug": "prints",
+  "title": "Film prints and the truck",
+  "short": "A 35mm feature came as about six reels in metal cans, cost a studio around $1,500 to print and ship, and had to be spliced together by hand before Friday. When the run ended, the print was destroyed.",
+  "url": "https://multiplex.cold.fyi/prints/",
+  "words": 866,
+  "sources": [
    130,
    131,
    132,
@@ -242,17 +252,7 @@
    140,
    141,
    142,
-   143
-  ]
- },
- {
-  "n": 11,
-  "slug": "large",
-  "title": "70mm, IMAX and the big stuff",
-  "short": "An IMAX film print of a three-hour movie is about 11 miles long and weighs around 600 pounds. Only 41 theaters in the world could show one in 2026. Most rooms with the IMAX name on the door have never held any film.",
-  "url": "https://multiplex.cold.fyi/large/",
-  "words": 658,
-  "sources": [
+   143,
    144,
    145,
    146,
@@ -260,23 +260,23 @@
    148,
    149,
    150,
-   151,
-   152,
-   153,
-   154,
-   155,
-   156
+   151
   ]
  },
  {
   "n": 12,
-  "slug": "formats",
-  "title": "Every screen there is",
-  "short": "Film comes in widths, digital comes in light sources, and the letters on the ticket are mostly brand names. Three things change what you see: how big the picture is, how bright it is, and how dark the dark parts get. The rest moves your chair.",
-  "url": "https://multiplex.cold.fyi/formats/",
-  "words": 1144,
+  "slug": "booth",
+  "title": "A night in the booth",
+  "short": "Two old films, on two kinds of film, an hour apart. It looks like a miracle from the seats. Most of it was done days earlier, on a table, by somebody running every foot of both films through their fingers.",
+  "url": "https://multiplex.cold.fyi/booth/",
+  "words": 881,
   "sources": [
-   151,
+   133,
+   152,
+   153,
+   154,
+   155,
+   156,
    157,
    158,
    159,
@@ -284,7 +284,17 @@
    161,
    162,
    163,
-   164,
+   164
+  ]
+ },
+ {
+  "n": 13,
+  "slug": "large",
+  "title": "70mm, IMAX and the big stuff",
+  "short": "An IMAX film print of a three-hour movie is about 11 miles long and weighs around 600 pounds. Only 41 theaters in the world could show one in 2026. Most rooms with the IMAX name on the door have never held any film.",
+  "url": "https://multiplex.cold.fyi/large/",
+  "words": 584,
+  "sources": [
    165,
    166,
    167,
@@ -296,20 +306,20 @@
    173,
    174,
    175,
-   176,
-   177,
-   178
+   176
   ]
  },
  {
-  "n": 13,
-  "slug": "digital",
-  "title": "Servers, satellites and keys",
-  "short": "A modern movie is a folder of encrypted files. It reaches the theater by satellite, broadband or a hard drive in a case. It will not play without a second, tiny file that names one projector, one movie and a set of dates.",
-  "url": "https://multiplex.cold.fyi/digital/",
-  "words": 546,
+  "n": 14,
+  "slug": "rare",
+  "title": "The rare ones",
+  "short": "A dead format can be brought back if somebody pays for it and somebody else still remembers how it worked. In 2025 that took museum projectors, an emptied booth and four prints. Other formats hang on in one or two rooms in the world.",
+  "url": "https://multiplex.cold.fyi/rare/",
+  "words": 688,
   "sources": [
-   124,
+   131,
+   177,
+   178,
    179,
    180,
    181,
@@ -318,18 +328,18 @@
    184,
    185,
    186,
-   187,
-   188
+   187
   ]
  },
  {
-  "n": 14,
-  "slug": "nightly",
-  "title": "The nightly number",
-  "short": "Nearly every movie theater in North America reports what each film took, every day. The studios add it up. The figure you read on Sunday includes a guess about Sunday, and on Monday the real one arrives and occasionally changes the winner.",
-  "url": "https://multiplex.cold.fyi/nightly/",
-  "words": 577,
+  "n": 15,
+  "slug": "rear",
+  "title": "From behind the screen",
+  "short": "Almost every movie you have seen came over your head from a booth at the back. A few theaters put the projector behind the screen and shone it through. It was sold to people who wanted the lights on, it saved a balcony in Massachusetts, and it was in the very first Cineplex.",
+  "url": "https://multiplex.cold.fyi/rear/",
+  "words": 1138,
   "sources": [
+   188,
    189,
    190,
    191,
@@ -339,24 +349,25 @@
    195,
    196,
    197,
-   198
-  ]
- },
- {
-  "n": 15,
-  "slug": "money",
-  "title": "Where your ticket goes",
-  "short": "Roughly half of a ticket goes to the studio. The theater keeps the rest and then makes about the same again, or more, from snacks. A film can take in hundreds of millions of dollars and still, on paper, never turn a profit.",
-  "url": "https://multiplex.cold.fyi/money/",
-  "words": 729,
-  "sources": [
+   198,
    199,
    200,
    201,
    202,
    203,
    204,
-   205,
+   205
+  ]
+ },
+ {
+  "n": 16,
+  "slug": "formats",
+  "title": "Every screen there is",
+  "short": "Film comes in widths, digital comes in light sources, and the letters on the ticket are mostly brand names. Three things change what you see: how big the picture is, how bright it is, and how dark the dark parts get. The rest moves your chair.",
+  "url": "https://multiplex.cold.fyi/formats/",
+  "words": 1144,
+  "sources": [
+   172,
    206,
    207,
    208,
@@ -368,37 +379,29 @@
    214,
    215,
    216,
-   217
-  ]
- },
- {
-  "n": 16,
-  "slug": "independent",
-  "title": "The little theater",
-  "short": "An AMC and a single-screen theater on Main Street play the same film under very different conditions. The chain can give a blockbuster six rooms and still have 10 left. The single screen has to give it everything, for weeks, and then try to sell popcorn to a town that has already seen it.",
-  "url": "https://multiplex.cold.fyi/independent/",
-  "words": 579,
-  "sources": [
+   217,
    218,
    219,
    220,
    221,
    222,
    223,
-   224
+   224,
+   225,
+   226,
+   227
   ]
  },
  {
   "n": 17,
-  "slug": "megaplex",
-  "title": "The megaplex, then and now",
-  "short": "In 2002 Americans and Canadians bought about 1.57 billion movie tickets. In 2025 they bought about 769 million. The theaters of the 2000s were built for volume. The ones today sell fewer, better and much more expensive seats.",
-  "url": "https://multiplex.cold.fyi/megaplex/",
-  "words": 777,
+  "slug": "digital",
+  "title": "Servers, satellites and keys",
+  "short": "A modern movie is a folder of encrypted files. It reaches the theater by satellite, broadband or a hard drive in a case. It will not play without a second, tiny file that names one projector, one movie and a set of dates.",
+  "url": "https://multiplex.cold.fyi/digital/",
+  "words": 546,
   "sources": [
-   225,
-   226,
-   227,
+   132,
+   161,
    228,
    229,
    230,
@@ -407,40 +410,39 @@
    233,
    234,
    235,
-   236,
-   237,
-   238,
-   239,
-   240,
-   241
+   236
   ]
  },
  {
   "n": 18,
-  "slug": "events",
-  "title": "Not actually a movie",
-  "short": "Once theaters had satellite dishes and digital projectors, they could show anything. So they show opera, boxing, concerts, anniversaries and live Q&As. The events fill the nights when nobody comes to the movies.",
-  "url": "https://multiplex.cold.fyi/events/",
-  "words": 453,
+  "slug": "nightly",
+  "title": "The nightly number",
+  "short": "Nearly every movie theater in North America reports what each film took, every day. The studios add it up. The figure you read on Sunday includes a guess about Sunday, and on Monday the real one arrives and occasionally changes the winner.",
+  "url": "https://multiplex.cold.fyi/nightly/",
+  "words": 577,
   "sources": [
+   237,
+   238,
+   239,
+   240,
+   241,
    242,
    243,
    244,
    245,
-   246,
-   247,
-   248
+   246
   ]
  },
  {
   "n": 19,
-  "slug": "alist",
-  "title": "A-List and the subscribers",
-  "short": "MoviePass sold a movie a day for $9.95 a month, paid theaters full price for the tickets, and collapsed. AMC copied the idea with one advantage: it owns the theaters. By late 2026 A-List had more than a million members and made up about a fifth of AMC's US attendance.",
-  "url": "https://multiplex.cold.fyi/alist/",
-  "words": 674,
+  "slug": "money",
+  "title": "Where your ticket goes",
+  "short": "Roughly half of a ticket goes to the studio. The theater keeps the rest and then makes about the same again, or more, from snacks. A film can take in hundreds of millions of dollars and still, on paper, never turn a profit.",
+  "url": "https://multiplex.cold.fyi/money/",
+  "words": 841,
   "sources": [
-   202,
+   247,
+   248,
    249,
    250,
    251,
@@ -453,35 +455,27 @@
    258,
    259,
    260,
-   261
-  ]
- },
- {
-  "n": 20,
-  "slug": "after",
-  "title": "Where movies go afterward",
-  "short": "For a while, home video paid for Hollywood and the theater was the advertisement. Then the discs stopped selling. Meanwhile most of the first 30 years of American film no longer exists, and nobody stole it. It was thrown out.",
-  "url": "https://multiplex.cold.fyi/after/",
-  "words": 552,
-  "sources": [
+   261,
    262,
    263,
    264,
    265,
-   266,
-   267,
-   268,
-   269
+   266
   ]
  },
  {
-  "n": 21,
-  "slug": "odd",
-  "title": "The odd stuff",
-  "short": "The carpet was designed to hide soda, and tested with it. The worst director in Hollywood never existed. There are exactly 100 phone numbers set aside for fictional people. And yes, the movie often plays to nobody.",
-  "url": "https://multiplex.cold.fyi/odd/",
-  "words": 784,
+  "n": 20,
+  "slug": "independent",
+  "title": "The little theater",
+  "short": "An AMC and a single-screen theater on Main Street play the same film under very different conditions. The chain can give a blockbuster six rooms and still have 10 left. The single screen has to give it everything, for weeks, and then try to sell popcorn to a town that has already seen it.",
+  "url": "https://multiplex.cold.fyi/independent/",
+  "words": 833,
   "sources": [
+   184,
+   194,
+   267,
+   268,
+   269,
    270,
    271,
    272,
@@ -490,7 +484,17 @@
    275,
    276,
    277,
-   278,
+   278
+  ]
+ },
+ {
+  "n": 21,
+  "slug": "megaplex",
+  "title": "The megaplex, then and now",
+  "short": "In 2002 Americans and Canadians bought about 1.57 billion movie tickets. In 2025 they bought about 769 million. The theaters of the 2000s were built for volume. The ones today sell fewer, better and much more expensive seats.",
+  "url": "https://multiplex.cold.fyi/megaplex/",
+  "words": 777,
+  "sources": [
    279,
    280,
    281,
@@ -500,7 +504,102 @@
    285,
    286,
    287,
-   288
+   288,
+   289,
+   290,
+   291,
+   292,
+   293,
+   294,
+   295
+  ]
+ },
+ {
+  "n": 22,
+  "slug": "events",
+  "title": "Not actually a movie",
+  "short": "Once theaters had satellite dishes and digital projectors, they could show anything. So they show opera, boxing, concerts, anniversaries and live Q&As. The events fill the nights when nobody comes to the movies.",
+  "url": "https://multiplex.cold.fyi/events/",
+  "words": 453,
+  "sources": [
+   296,
+   297,
+   298,
+   299,
+   300,
+   301,
+   302
+  ]
+ },
+ {
+  "n": 23,
+  "slug": "alist",
+  "title": "A-List and the subscribers",
+  "short": "MoviePass sold a movie a day for $9.95 a month, paid theaters full price for the tickets, and collapsed. AMC copied the idea with one advantage: it owns the theaters. By late 2026 A-List had more than a million members and made up about a fifth of AMC's US attendance.",
+  "url": "https://multiplex.cold.fyi/alist/",
+  "words": 674,
+  "sources": [
+   250,
+   303,
+   304,
+   305,
+   306,
+   307,
+   308,
+   309,
+   310,
+   311,
+   312,
+   313,
+   314,
+   315
+  ]
+ },
+ {
+  "n": 24,
+  "slug": "after",
+  "title": "Where movies go afterward",
+  "short": "For a while, home video paid for Hollywood and the theater was the advertisement. Then the discs stopped selling. Meanwhile most of the first 30 years of American film no longer exists, and nobody stole it. It was thrown out.",
+  "url": "https://multiplex.cold.fyi/after/",
+  "words": 552,
+  "sources": [
+   316,
+   317,
+   318,
+   319,
+   320,
+   321,
+   322,
+   323
+  ]
+ },
+ {
+  "n": 25,
+  "slug": "odd",
+  "title": "The odd stuff",
+  "short": "The carpet was designed to hide soda, and tested with it. The worst director in Hollywood never existed. There are exactly 100 phone numbers set aside for fictional people. And yes, the movie often plays to nobody.",
+  "url": "https://multiplex.cold.fyi/odd/",
+  "words": 784,
+  "sources": [
+   324,
+   325,
+   326,
+   327,
+   328,
+   329,
+   330,
+   331,
+   332,
+   333,
+   334,
+   335,
+   336,
+   337,
+   338,
+   339,
+   340,
+   341,
+   342
   ]
  }
 ]

@@ -36,6 +36,12 @@
   "source_url": "https://www.wga.org/uploadedfiles/credits/manuals/screenscredits_manual18.pdf"
  },
  {
+  "term": "Aperture plate",
+  "definition": "A metal mask in the projector that sets the shape of the picture.",
+  "section": "booth",
+  "source_url": "https://filmmechanics.xyz/inside-the-cinema-projection-booth-intermittent-sprockets-geneva-drives-and-xenon-lamps/"
+ },
+ {
   "term": "Arbitration",
   "definition": "A Writers Guild panel that decides whose name goes on the script.",
   "section": "credit",
@@ -72,6 +78,12 @@
   "source_url": "https://vinc.ai/blog/film-terms-on-set-and-production"
  },
  {
+  "term": "Carbon arc",
+  "definition": "The burning-rod light source that came before xenon.",
+  "section": "rare",
+  "source_url": "https://www.asme.org/topics-resources/content/inside-a-projectionists-booth"
+ },
+ {
   "term": "Changeover",
   "definition": "Switching from one projector to the other at the end of a reel.",
   "section": "prints",
@@ -88,6 +100,12 @@
   "definition": "A grade from people who saw the film on its first night.",
   "section": "nightly",
   "source_url": "https://www.cinemascore.com/?p=11"
+ },
+ {
+  "term": "Cinerama",
+  "definition": "Three projectors showing one very wide picture.",
+  "section": "rare",
+  "source_url": "https://blog.scienceandmediamuseum.org.uk/cinerama-in-the-uk-the-history-of-3-strip-cinema-in-pictureville-cinema"
  },
  {
   "term": "Clean run",
@@ -252,10 +270,22 @@
   "source_url": "https://stillslab.com/news/who-does-what-on-set-the-camera-and-lighting-crew-roles-explained"
  },
  {
+  "term": "Leader",
+  "definition": "The blank or numbered film at the start and end of a reel.",
+  "section": "booth",
+  "source_url": "http://www.filmonfilm.org/projectionguidev7.htm"
+ },
+ {
   "term": "LieMAX",
   "definition": "What fans call the smaller digital IMAX rooms.",
   "section": "large",
   "source_url": "https://excelleddisplay.com/digital-imax-vs-laser-imax/"
+ },
+ {
+  "term": "Lobby card",
+  "definition": "A picture card, 11 by 14 inches, one of a set of eight.",
+  "section": "lobby",
+  "source_url": "https://blogs.loc.gov/now-see-hear/2018/02/inside-the-archival-box-lobby-cards/"
  },
  {
   "term": "Loop group",
@@ -312,6 +342,18 @@
   "source_url": "https://online.ucpress.edu/fq/article/78/4/27/212048/The-Art-and-History-of-Movie-Novelizations"
  },
  {
+  "term": "NSS number",
+  "definition": "The code in the corner of posters from 1940 to the 1980s.",
+  "section": "lobby",
+  "source_url": "https://artofthemovies.co.uk/blogs/original-movie-posters/nss-numbers-the-strange-numbers-at-the-bottom-of-some-u-s-movie-posters"
+ },
+ {
+  "term": "One-sheet",
+  "definition": "The standard movie poster.",
+  "section": "lobby",
+  "source_url": "https://emovieposter.com/tips_archive.php?id=738"
+ },
+ {
   "term": "Picture lock",
   "definition": "The point where the edit stops changing.",
   "section": "changes",
@@ -334,6 +376,12 @@
   "definition": "Shows before opening day that are counted as part of it.",
   "section": "nightly",
   "source_url": "https://the-numbers.com/box-office-records/domestic/all-movies/previews/any?hl=en"
+ },
+ {
+  "term": "Rear projection",
+  "definition": "Showing a film from behind a screen the light can pass through.",
+  "section": "rear",
+  "source_url": "https://time.com/archive/6746818/cinema-trans-lux/"
  },
  {
   "term": "Release print",
@@ -384,10 +432,22 @@
   "source_url": "https://www.dfirentals.com/news/what-does-a-first-ad-do-on-a-film-set"
  },
  {
+  "term": "Tech",
+  "definition": "A private run of a film before the public one.",
+  "section": "booth",
+  "source_url": "https://burnsfilmcenter.org/cinefiles-the-magic-of-35mm-movies/"
+ },
+ {
   "term": "Temp love",
   "definition": "Growing attached to the borrowed music in an early cut.",
   "section": "sound",
   "source_url": "https://www.masterclass.com/articles/what-is-temp-music-in-film"
+ },
+ {
+  "term": "Test film",
+  "definition": "A strip of charts or tones for setting up a projector.",
+  "section": "booth",
+  "source_url": "https://sprocketschool.org/wiki/Test_film"
  },
  {
   "term": "Turnaround",

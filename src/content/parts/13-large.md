@@ -37,8 +37,6 @@ More each year. Comscore counted large-format rooms at 9.1 percent of the US and
 
 ### What happened with VistaVision?
 
-It came back from the dead for a few weeks. *One Battle After Another* was projected in VistaVision in Los Angeles, New York, Boston and London in 2025, from four prints.[^mov-iwvista][^mov-cbsvista] No new film had been shown to the public that way since *One-Eyed Jacks* in 1961.[^mov-yahvista] The gap came about because the format was a lot of trouble. Paramount had launched it in 1954 with *White Christmas*.[^mov-wtopvv] The film runs sideways and uses twice as much stock, so most theaters got ordinary prints made from the bigger negative.
+It came back from the dead for a few weeks. *One Battle After Another* was projected that way in Los Angeles, New York, Boston and London in 2025, from four prints.[^mov-iwvista][^mov-cbsvista] No new film had been shown to the public in VistaVision since *One-Eyed Jacks* in 1961.[^mov-yahvista] Paramount had launched it in 1954 with *White Christmas*.[^mov-wtopvv] It uses twice as much film as ordinary 35mm, so even then most theaters got normal prints made from the bigger negative.
 
-The Boston run used projectors borrowed from the George Eastman Museum, which hadn't run for an audience since the 1960s.[^mov-cbsvista]
-
-The people who can rebuild and run these machines are now a small and busy trade. One company, Boston Light & Sound, worked on that run, fits out theaters for 70mm releases such as *Oppenheimer* and *The Odyssey*, and built a new machine for the *Odyssey* prints that plays digital sound alongside the film.[^mov-blsi]
+What it took to do it again is [a story of its own](/rare/).

@@ -1,5 +1,13 @@
 [
  {
+  "name": "Light lost to a prism",
+  "year": "1958",
+  "kind": "Film",
+  "figure": "About 40 percent",
+  "detail": "At the Brattle, before the mirrors.",
+  "source_url": "https://www.thecrimson.com/article/1958/11/25/the-last-bridge-pslap-blop-and/"
+ },
+ {
   "name": "Films credited to Alan Smithee",
   "year": "1969 to 2000",
   "kind": "Script",
@@ -94,6 +102,14 @@
   "figure": "About 70 percent",
   "detail": "Of 10,919 American titles.",
   "source_url": "https://www.cbsnews.com/news/survey-finds-most-of-americas-silent-films-lost-forever"
+ },
+ {
+  "name": "Art house income from tickets",
+  "year": "2013",
+  "kind": "Money",
+  "figure": "50 percent",
+  "detail": "From 73 theaters that answered a survey.",
+  "source_url": "https://www.slideshare.net/arthouseconvergence/ahc-2015-theater-operations-survey"
  },
  {
   "name": "A live opera season",
@@ -256,6 +272,14 @@
   "source_url": "https://reeltally.com/guides/how-box-office-numbers-are-calculated"
  },
  {
+  "name": "Borrowing a 35mm print from TIFF",
+  "year": "2026",
+  "kind": "Film",
+  "figure": "CA$500",
+  "detail": "And no platters.",
+  "source_url": "https://tiff.net/film-loans"
+ },
+ {
   "name": "One script page",
   "year": "",
   "kind": "Script",
@@ -360,6 +384,22 @@
   "source_url": "https://www.mentalfloss.com/culture/jobs/secrets-location-scouts"
  },
  {
+  "name": "Changing a projector from 70mm to 35mm",
+  "year": "",
+  "kind": "Film",
+  "figure": "5 to 10 minutes",
+  "detail": "On a Philips DP70, by a good projectionist.",
+  "source_url": "https://en.wikipedia.org/wiki/Philips_DP70"
+ },
+ {
+  "name": "Cards in a lobby set",
+  "year": "",
+  "kind": "Theaters",
+  "figure": "8",
+  "detail": "One title card and seven scenes.",
+  "source_url": "https://blogs.loc.gov/now-see-hear/2018/02/inside-the-archival-box-lobby-cards/"
+ },
+ {
   "name": "IMAX systems",
   "year": "June 30, 2026",
   "kind": "Theaters",
@@ -382,5 +422,13 @@
   "figure": "About 30 percent",
   "detail": "Of 1,901 listed, by an independent count.",
   "source_url": "https://scriptlix.com/blog/black-list-scripts"
+ },
+ {
+  "name": "Life of a carbon rod",
+  "year": "to the 1960s",
+  "kind": "Film",
+  "figure": "About 20 minutes",
+  "detail": "A xenon bulb lasts about 1,000 hours.",
+  "source_url": "https://www.asme.org/topics-resources/content/inside-a-projectionists-booth"
  }
 ]

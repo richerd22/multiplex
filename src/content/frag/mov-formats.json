@@ -158,5 +158,29 @@
   "picture": "Satellite feed",
   "detail": "Opera, boxing, concerts and Q&As.",
   "source_url": "https://www.fathomentertainment.com/help-center/"
+ },
+ {
+  "name": "Rear projection",
+  "year": "1931 on",
+  "kind": "Extra",
+  "picture": "Projector behind the screen",
+  "detail": "Trans-Lux newsreel theaters, then the Brattle in Massachusetts from 1953.",
+  "source_url": "https://www.wbur.org/news/2021/03/26/20-years-brattle-theatre-film-foundation"
+ },
+ {
+  "name": "Cinerama",
+  "year": "1952 on",
+  "kind": "Film",
+  "picture": "Three projectors, one curved screen",
+  "detail": "One public screen left that can do it, in Bradford, England, by its museum's count.",
+  "source_url": "https://blog.scienceandmediamuseum.org.uk/cinerama-in-the-uk-the-history-of-3-strip-cinema-in-pictureville-cinema"
+ },
+ {
+  "name": "Nitrate 35mm",
+  "year": "1890s to 1950s",
+  "kind": "Film",
+  "picture": "Ordinary 35mm on a very flammable base",
+  "detail": "Four US theaters could show it in 2017.",
+  "source_url": "https://www.eastman.org/nitrate-picture-show-kicks-may-5-george-eastman-museum"
  }
 ]

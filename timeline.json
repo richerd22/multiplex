@@ -7,6 +7,13 @@
   "source_url": "https://en.wikipedia.org/wiki/Trailer_(promotion)"
  },
  {
+  "date": "1922",
+  "label": "A cinema in the woods",
+  "detail": "The Kinema in Lincolnshire opens with its projector behind the screen.",
+  "era": "Film",
+  "source_url": "https://heritage-explorer.lincolnshire.gov.uk/Monument/MLI91955"
+ },
+ {
   "date": "1923",
   "label": "16mm",
   "detail": "Kodak sells movies to amateurs.",
@@ -19,6 +26,13 @@
   "detail": "The first cut ran more than nine hours.",
   "era": "Film",
   "source_url": "https://en.wikipedia.org/wiki/List_of_films_cut_over_the_director%27s_opposition"
+ },
+ {
+  "date": "1931-03",
+  "label": "Movies with the lights on",
+  "detail": "Trans-Lux opens a newsreel theater in New York with the projector behind the screen.",
+  "era": "Film",
+  "source_url": "https://time.com/archive/6746818/cinema-trans-lux/"
  },
  {
   "date": "1933",
@@ -35,6 +49,13 @@
   "source_url": "https://www.filmbuffonline.com/FBOLNewsreel/wordpress/2021/07/28/giving-credit-where-it-is-due-comic-creators-in-the-age-of-the-comic-book-film/"
  },
  {
+  "date": "1940",
+  "label": "One company, every poster",
+  "detail": "National Screen Service takes over.",
+  "era": "Film",
+  "source_url": "https://reelclassics.com/Articles/General/posters-article.htm"
+ },
+ {
   "date": "1948",
   "label": "The Paramount case",
   "detail": "The Supreme Court ruling that led to studios giving up their theaters.",
@@ -47,6 +68,20 @@
   "detail": "A yell is recorded for Distant Drums and filed away.",
   "era": "Film",
   "source_url": "https://www.backstage.com/magazine/article/wilhelm-scream-explained-75982/"
+ },
+ {
+  "date": "1953",
+  "label": "The Brattle shows movies",
+  "detail": "From behind the screen, with equipment off a cruise ship.",
+  "era": "Film",
+  "source_url": "https://www.wbur.org/news/2021/03/26/20-years-brattle-theatre-film-foundation"
+ },
+ {
+  "date": "1958",
+  "label": "Mirrors instead of a prism",
+  "detail": "The Brattle gets its brightness back.",
+  "era": "Film",
+  "source_url": "https://www.thecrimson.com/article/1958/11/25/the-last-bridge-pslap-blop-and/"
  },
  {
   "date": "1959",
@@ -103,6 +138,13 @@
   "detail": "Ed Mintz sees The Cheap Detective and starts CinemaScore.",
   "era": "Film",
   "source_url": "https://www.denofgeek.com/?p=74733"
+ },
+ {
+  "date": "1979-04-19",
+  "label": "The first Cineplex",
+  "detail": "18 screens in a Toronto parking garage, all rear projection.",
+  "era": "Boom",
+  "source_url": "https://www.toronto.ca/city-government/accountability-operations-customer-service/access-city-information-or-records/city-of-toronto-archives/whats-online/web-exhibits/mandel-sprachman-fonds/mandel-sprachman-fonds-the-cineplex-concept"
  },
  {
   "date": "1989",

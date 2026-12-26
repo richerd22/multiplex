@@ -382,5 +382,53 @@
   "figure": "Up to $10,000",
   "detail": "By one location manager's estimate.",
   "source_url": "https://www.mentalfloss.com/culture/jobs/secrets-location-scouts"
+ },
+ {
+  "name": "Light lost to a prism",
+  "year": "1958",
+  "kind": "Film",
+  "figure": "About 40 percent",
+  "detail": "At the Brattle, before the mirrors.",
+  "source_url": "https://www.thecrimson.com/article/1958/11/25/the-last-bridge-pslap-blop-and/"
+ },
+ {
+  "name": "Changing a projector from 70mm to 35mm",
+  "year": "",
+  "kind": "Film",
+  "figure": "5 to 10 minutes",
+  "detail": "On a Philips DP70, by a good projectionist.",
+  "source_url": "https://en.wikipedia.org/wiki/Philips_DP70"
+ },
+ {
+  "name": "Life of a carbon rod",
+  "year": "to the 1960s",
+  "kind": "Film",
+  "figure": "About 20 minutes",
+  "detail": "A xenon bulb lasts about 1,000 hours.",
+  "source_url": "https://www.asme.org/topics-resources/content/inside-a-projectionists-booth"
+ },
+ {
+  "name": "Borrowing a 35mm print from TIFF",
+  "year": "2026",
+  "kind": "Film",
+  "figure": "CA$500",
+  "detail": "And no platters.",
+  "source_url": "https://tiff.net/film-loans"
+ },
+ {
+  "name": "Art house income from tickets",
+  "year": "2013",
+  "kind": "Money",
+  "figure": "50 percent",
+  "detail": "From 73 theaters that answered a survey.",
+  "source_url": "https://www.slideshare.net/arthouseconvergence/ahc-2015-theater-operations-survey"
+ },
+ {
+  "name": "Cards in a lobby set",
+  "year": "",
+  "kind": "Theaters",
+  "figure": "8",
+  "detail": "One title card and seven scenes.",
+  "source_url": "https://blogs.loc.gov/now-see-hear/2018/02/inside-the-archival-box-lobby-cards/"
  }
 ]

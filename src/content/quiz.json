@@ -190,5 +190,29 @@
   "answer": 1,
   "why": "They wanted to look like real theaters.",
   "section": "money"
+ },
+ {
+  "q": "Where did the Brattle's rear-projection system come from?",
+  "options": [
+   "A cruise ship",
+   "A bank",
+   "The army",
+   "A circus"
+  ],
+  "answer": 0,
+  "why": "It was a Trans-Lux system, built for rooms with no space for a booth.",
+  "section": "rear"
+ },
+ {
+  "q": "How many cards were in a normal lobby set?",
+  "options": [
+   "4",
+   "8",
+   "12",
+   "20"
+  ],
+  "answer": 1,
+  "why": "One title card and seven scenes.",
+  "section": "lobby"
  }
 ]

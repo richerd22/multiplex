@@ -123,5 +123,25 @@
   "q": "Did they use milk for the rain in Singin' in the Rain?",
   "a": "No. The rain showed up because it was lit from behind.",
   "section": "set"
+ },
+ {
+  "q": "Why does the Brattle Theatre project from behind the screen?",
+  "a": "The hall had no booth, and putting one in would have cost the balcony and the stage arch. In 1953 the owners installed a rear-projection system from a cruise ship.",
+  "section": "rear"
+ },
+ {
+  "q": "How do theaters change from one 35mm film to another so quickly?",
+  "a": "The next film was inspected, repaired and tested days before. On the night they change the lens and plate, clean the machine and thread the first two reels.",
+  "section": "booth"
+ },
+ {
+  "q": "What size is a lobby card?",
+  "a": "11 by 14 inches, usually in a set of eight.",
+  "section": "lobby"
+ },
+ {
+  "q": "What is the number on the bottom of an old movie poster?",
+  "a": "A National Screen Service code: the year, then the film's number that year.",
+  "section": "lobby"
  }
 ]
