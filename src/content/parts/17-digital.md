@@ -38,6 +38,8 @@ Open captions are the ones on the screen, for everyone. They are up to the theat
 
 Sometimes. NPR visited a modern booth that still had one working film projector, used two or three times a year. Everything else was a playlist of ads, trailers and feature.[^mov-npr] In many multiplexes the job is now done by a manager, a schedule and a screen, and nobody is in the booth at all.
 
+In *The Screen*: [What does a media server programmer do?](https://screen.cold.fyi/content/#what-does-a-media-server-programmer-do)
+
 ### What does a digital projector cost?
 
 One 2026 estimate puts a standard laser projector with its server and sound at $50,000 to $90,000 a screen.[^mov-crest] The film machines they replaced could run for decades. In some theaters, they had.

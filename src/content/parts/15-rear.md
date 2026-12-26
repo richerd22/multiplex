@@ -57,3 +57,5 @@ It was a low garage with no space for booths, so it had the same problem as a sh
 Rear projection is also a special effect, and a much more famous one. It's the road rolling by behind two actors in a car that isn't moving. From about 1935 to 1970 it was Hollywood's main way of putting people in front of something that wasn't there.[^mov-turnock] Its master was Farciot Edouart of Paramount, who worked on around 350 films and won 10 Academy Awards.[^mov-wikiedou]
 
 Its grandchild is the wall of LED screens used on *The Mandalorian*.[^mov-inversevol] *First Man* [got there a year earlier](https://screen.cold.fyi/xr/#did-anyone-use-led-walls-for-film-before-the-mandalorian). The road behind the car is sharper now, and it's still on a screen.
+
+In *The Screen*: [How did movies fake backgrounds before LED walls?](https://screen.cold.fyi/xr/#how-did-movies-fake-backgrounds-before-led-walls)

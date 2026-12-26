@@ -27,11 +27,15 @@ Performing the small sounds of a film to match the picture. It is named after Ja
 
 Guns get the same treatment. They don't rattle when somebody raises one, but in films they always do.[^mov-ao]
 
+In *The Laugh*: [How did the Laff Box work?](https://laugh.cold.fyi/box/#how-did-the-laff-box-work)
+
 ### What is the Wilhelm scream?
 
 A recording from 1951. In the western *Distant Drums* a soldier wading through a swamp is taken by an alligator, and the yell recorded for it went into the Warner Bros. sound library.[^mov-backwil] It got its name from a later film, *The Charge at Feather River* of 1953, in which a Private Wilhelm makes the same noise.[^mov-vmwil]
 
 Ben Burtt found it as a film student, put it in *Star Wars* and went on using it. Other sound editors picked up the joke, and the National Science and Media Museum counts more than 400 films with it in.[^mov-backwil] The voice is almost certainly Sheb Wooley, an actor in *Distant Drums* who later had a hit with a song about a purple people eater. His widow recalled him talking about doing sessions like that one.[^mov-k20wil]
+
+In *The Laugh*: [Is there a Wilhelm scream of laughter?](https://laugh.cold.fyi/records/#is-there-a-wilhelm-scream-of-laughter)
 
 ### Why does so much film music sound like other film music?
 

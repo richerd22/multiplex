@@ -10,6 +10,8 @@ A dot appeared there twice, for about a sixth of a second.[^mov-npr] The first, 
 
 The countdown before the first frame has [a strange history of its own](https://countdown.cold.fyi/leader/#who-are-the-women-in-film-leader), including the women who were cut into it for the lab and never meant to be seen.
 
+In *The Countdown*: [What are the "cigarette burns" in the corner of old films?](https://countdown.cold.fyi/leader/#what-are-the-cigarette-burns-in-the-corner-of-old-films)
+
 ### The film stops dead 24 times a second
 
 It has to. If the strip slid past the lamp, you would see a smear. So each frame is pulled into place, held still while the light goes through it, and yanked away.

@@ -18,6 +18,8 @@ It is the same accident that makes [novelizations](/novelization/) and [early co
 
 A filing system. In 1940 the studios began handing their posters to one company, National Screen Service, which until then had made trailers. It printed a code in the bottom right corner. From 1942 that was the year, a slash, and the number of the film that year.[^mov-reelclass][^mov-aotmnss] So a poster marked 77/21 is the 21st title of 1977. The company ran most of the business until the mid-1980s.[^mov-wikiposter]
 
+In *The Flyer*: [Who owns the copyright to a flyer?](https://flyer.cold.fyi/collecting/#who-owns-the-copyright-to-a-flyer)
+
 ### Theaters were supposed to send the posters back {#were-theaters-allowed-to-keep-them}
 
 The small print said the poster was the property of National Screen Service, licensed for that run only, and had to be returned immediately.[^mov-emovnss] It went back to a depot and on to the next theater, collecting pinholes. The company no longer exists, so if you have one you can stop worrying.
