@@ -31,7 +31,7 @@ The taste is a trick you can buy. It is usually coconut oil and a very fine yell
 
 ### A $70 popcorn bucket brings in more than three customers {#what-is-it-with-the-popcorn-buckets}
 
-Buckets need no seat. AMC estimated about $100 million from collectible buckets in 2026, close to double 2023. The ones for *The Odyssey* sold for $50 and $70.[^mov-bucket] A $70 horse brings in more than three average customers.
+Buckets need no seat, and they now have [a chapter to themselves](/buckets/). AMC estimated about $100 million from collectible buckets in 2026, close to double 2023. The ones for *The Odyssey* sold for $50 and $70.[^mov-bucket] A $70 horse brings in more than three average customers.
 
 ### One movie chain had 120 churches in it {#what-else-does-a-theater-sell}
 

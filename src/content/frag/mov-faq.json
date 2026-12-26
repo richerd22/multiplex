@@ -163,5 +163,35 @@
   "q": "How long does it take to rewind a 35mm film?",
   "a": "About 11 minutes for a full 2,000-foot reel at the speed a 1935 handbook called safe. Projectionists rewind each reel while the next one is playing.",
   "section": "booth"
+ },
+ {
+  "q": "Can you put an IMAX film strip in sunlight?",
+  "a": "No. The color is dye, and light fades it permanently. Display a copy and keep the strip in the dark.",
+  "section": "strips"
+ },
+ {
+  "q": "Why does an IMAX film strip have no soundtrack?",
+  "a": "No IMAX print has one. The sound runs from a separate machine in step with the picture.",
+  "section": "strips"
+ },
+ {
+  "q": "Are IMAX giveaway film strips cut from the real print?",
+  "a": "Probably not. A collectibles site reported that the Oppenheimer strips were real 70mm film printed as souvenirs. IMAX hasn't said how its strips are made.",
+  "section": "strips"
+ },
+ {
+  "q": "How should you store film cells?",
+  "a": "In uncoated polyester, polyethylene or polypropylene sleeves, in the dark, somewhere cool and dry. Avoid PVC, tape and laminating.",
+  "section": "strips"
+ },
+ {
+  "q": "What was the first collectible popcorn bucket craze?",
+  "a": "AMC's R2-D2 bucket of December 2019, which sold out in 48 hours at about $50.",
+  "section": "buckets"
+ },
+ {
+  "q": "Does a free screening pass guarantee a seat?",
+  "a": "No. They are overbooked on purpose, and seats go to whoever is first in line.",
+  "section": "early"
  }
 ]

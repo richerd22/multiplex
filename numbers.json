@@ -160,6 +160,14 @@
   "source_url": "https://www.yahoo.com/entertainment/money-drugs-17-behind-scenes-184145103.html"
  },
  {
+  "name": "Test screenings per film",
+  "year": "2022",
+  "kind": "Audience",
+  "figure": "3 on average",
+  "detail": "Some get 10 to 15, by one tester's estimate.",
+  "source_url": "https://qz.com/things-to-know-about-movie-test-screenings"
+ },
+ {
   "name": "Spec scripts sold",
   "year": "2023",
   "kind": "Script",
@@ -182,6 +190,14 @@
   "figure": "10 to 15 days",
   "detail": "Two small teams, working frame by frame.",
   "source_url": "https://cinemaview.in/en/blog/what-is-4dx"
+ },
+ {
+  "name": "AMC movie merchandise",
+  "year": "2024",
+  "kind": "Money",
+  "figure": "$65 million",
+  "detail": "It was about zero in 2019.",
+  "source_url": "https://www.fantasylandnews.com/2025/11/20/from-theater-snack-to-90-status-symbol-how-popcorn-buckets-became-the-hottest-collectible/"
  },
  {
   "name": "Tickets sold, US and Canada",
@@ -278,6 +294,14 @@
   "figure": "CA$500",
   "detail": "And no platters.",
   "source_url": "https://tiff.net/film-loans"
+ },
+ {
+  "name": "Star Trek popcorn ship",
+  "year": "2026",
+  "kind": "Money",
+  "figure": "$80",
+  "detail": "Holds 55 ounces.",
+  "source_url": "https://www.techtimes.com/articles/326865/20260907/star-trek-popcorn-bucket-sells-80-regal-60th-anniversary-event-ends-tomorrow.htm"
  },
  {
   "name": "One script page",
@@ -398,6 +422,22 @@
   "figure": "8",
   "detail": "One title card and seven scenes.",
   "source_url": "https://blogs.loc.gov/now-see-hear/2018/02/inside-the-archival-box-lobby-cards/"
+ },
+ {
+  "name": "Longest a museum should light an original slide",
+  "year": "",
+  "kind": "Film",
+  "figure": "30 seconds",
+  "detail": "US National Park Service guidance for color photographs.",
+  "source_url": "https://www.nps.gov/subjects/museums/upload/14-06_508.pdf"
+ },
+ {
+  "name": "A ticket to the premiere of Gone with the Wind",
+  "year": "",
+  "kind": "Money",
+  "figure": "$13,200",
+  "detail": "The highest price for a movie ticket at one auction house.",
+  "source_url": "https://cllct.com/sports-collectibles/memorabilia/movie-stubs-on-the-rise-amid-crowded-graded-ticket-market"
  },
  {
   "name": "IMAX systems",

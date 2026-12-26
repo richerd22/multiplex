@@ -28,6 +28,8 @@ On a 35mm print the soundtrack is a pair of wavy lines next to the frames, read 
 
 A print from the 1990s may carry four versions of the same sound. Besides the wavy lines there is Dolby's digital code, tucked between the sprocket holes, and Sony's in blue along the outer edges. The fourth, DTS, is only a row of dashes: a timecode, which keeps a CD in step with the film. If the digital sound fails, the projector drops back to the wavy lines.[^mov-hfasound]
 
+If somebody gave you a piece of it, [here's how to look after it](/strips/#how-should-you-store-film-strips).
+
 ### What is a platter?
 
 The thing that ended the two-projector show. It is a stack of flat turntables, each wide enough to hold an entire feature lying on its side. The projectionist splices every reel into one long strip, adds the ads and trailers at the front, and lets it run.[^mov-aam] It suited the multiplexes that spread in the 1970s, because one person could now start eight films and go and make popcorn.[^mov-nitrate2]

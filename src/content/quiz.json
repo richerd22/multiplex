@@ -214,5 +214,17 @@
   "answer": 1,
   "why": "One title card and seven scenes.",
   "section": "lobby"
+ },
+ {
+  "q": "Why is there no sound on an IMAX film strip?",
+  "options": [
+   "It was cut off",
+   "IMAX prints never carry sound",
+   "It fades first",
+   "It is on the back"
+  ],
+  "answer": 1,
+  "why": "The sound plays from a separate machine, so the whole strip is picture.",
+  "section": "strips"
  }
 ]

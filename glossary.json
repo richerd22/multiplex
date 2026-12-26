@@ -60,6 +60,12 @@
   "source_url": "https://stillslab.com/news/who-does-what-on-set-the-camera-and-lighting-crew-roles-explained"
  },
  {
+  "term": "Blind recruit",
+  "definition": "A test audience that has not been told the title.",
+  "section": "early",
+  "source_url": "https://kevingoetz360.substack.com/p/inside-the-room-how-audience-test"
+ },
+ {
   "term": "Block booking",
   "definition": "Making a theater take the weak films to get the strong ones.",
   "section": "megaplex",
@@ -174,16 +180,34 @@
   "source_url": "https://www.visualdatamedia.com/resources/faqs-digital-cinema-mastering/"
  },
  {
+  "term": "Dye fade",
+  "definition": "The slow loss of color in film, in light or in the dark.",
+  "section": "strips",
+  "source_url": "https://filmcare.org/vd_dyefade.php"
+ },
+ {
   "term": "Eighth",
   "definition": "One eighth of a script page, the unit scenes are measured in.",
   "section": "prep",
   "source_url": "https://www.screenweaver.ai/blog/script-breakdown-complete-process"
  },
  {
+  "term": "Embargo",
+  "definition": "The time before which a critic has agreed not to publish.",
+  "section": "early",
+  "source_url": "https://www.denofgeek.com/movies/movie-embargoes-what-are-they-and-why-do-they-matter"
+ },
+ {
   "term": "Event cinema",
   "definition": "Opera, concerts, sport and other live things shown in movie theaters.",
   "section": "events",
   "source_url": "https://en.wikipedia.org/wiki/Metropolitan_Opera_Live_in_HD"
+ },
+ {
+  "term": "Film cell",
+  "definition": "One frame, or a few, cut from a strip of film and sold as a souvenir.",
+  "section": "strips",
+  "source_url": "https://boards.theforce.net/threads/sw-70-mm-film-cells.14928298/"
  },
  {
   "term": "Film rental",

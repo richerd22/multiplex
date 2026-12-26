@@ -52,7 +52,10 @@
   "events": "Why movie theaters show opera, concerts and live Q&As",
   "alist": "How AMC A-List works, and why MoviePass failed",
   "after": "Lost films, DVDs and where movies go after theaters",
-  "odd": "555 numbers, Alan Smithee, theater carpet and other oddities"
+  "odd": "555 numbers, Alan Smithee, theater carpet and other oddities",
+  "strips": "IMAX and 35mm film strips: care, sunlight, sound, real or not",
+  "buckets": "Popcorn buckets and movie collectibles: how the craze started",
+  "early": "How to see movies early: test, advance and mystery screenings"
  },
  "noticed": [
   [
@@ -118,6 +121,22 @@
   [
    "That scream sounds familiar",
    "/sound/#what-is-the-wilhelm-scream"
+  ],
+  [
+   "They handed me a strip of film",
+   "/strips/#can-you-put-a-film-strip-in-sunlight"
+  ],
+  [
+   "The bucket cost more than the movie",
+   "/buckets/#who-started-the-popcorn-bucket-craze"
+  ],
+  [
+   "I had a pass and no seat",
+   "/early/#why-did-i-have-a-pass-and-no-seat"
+  ],
+  [
+   "My film cell turned pink",
+   "/strips/#why-did-my-old-film-cell-turn-pink"
   ]
  ],
  "aliases": {
@@ -157,8 +176,18 @@
   "why-are-movies-24-frames-a-second": "fps frame rate hfr 48 speed smooth",
   "the-sound-is-printed-beside-a-different-picture": "optical track dts sdds dolby digital sync audio soundtrack edge blue",
   "can-you-get-captions-at-any-movie-theater": "subtitles deaf hearing blind cc closed open accessibility glasses",
-  "what-went-wrong-with-moviepass": "movie pass",
+  "what-went-wrong-with-moviepass": "movie pass movie pass moviepass subscription",
   "why-is-there-opera-at-the-multiplex": "opera amc regal met",
-  "how-do-they-show-the-same-print-twice-with-an-hour-in-between": "rewind rewinding back to back second showing late show rotate turnaround same movie again reels between shows fast quick"
+  "how-do-they-show-the-same-print-twice-with-an-hour-in-between": "rewind rewinding back to back second showing late show rotate turnaround same movie again reels between shows fast quick",
+  "can-you-put-a-film-strip-in-sunlight": "light uv window fade fading display frame led lightbox imax strip",
+  "how-should-you-store-film-strips": "care preserve protect sleeve keep clean imax strip cell",
+  "why-is-there-no-sound-on-an-imax-strip": "audio missing soundtrack",
+  "was-it-cut-from-a-print-that-was-shown": "real fake authentic genuine giveaway is my film strip real",
+  "how-does-a-test-screening-work": "preview audience survey card nda focus group",
+  "do-popcorn-buckets-hold-their-value": "worth resale ebay sell price collectible",
+  "why-do-they-give-the-film-strips-out-on-a-sunday": "imax giveaway free film strip how to get",
+  "who-started-the-popcorn-bucket-craze": "r2d2 r2-d2 robot star wars bucket first",
+  "how-do-you-look-after-a-popcorn-bucket": "clean wash care store popcorn bucket cleaning",
+  "why-does-the-number-change-on-monday": "are the box office numbers real estimates"
  }
 }

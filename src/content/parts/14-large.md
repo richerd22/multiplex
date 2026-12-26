@@ -19,7 +19,7 @@ Christopher Nolan's *Oppenheimer* ran three hours, and its IMAX print was 11 mil
 
 ### *The Odyssey* arrived in three pieces {#how-do-you-ship-600-pounds-of-film}
 
-You don't ship 600 pounds of film in one go. *The Odyssey*, released July 17, 2026, was sent to the IMAX theaters running film in three parts and put together on site. The Colorado station Rocky Mountain PBS reported that a print cost tens of thousands of dollars to make.[^mov-rmpbs]
+You don't ship 600 pounds of film in one go. *The Odyssey*, released July 17, 2026, was sent to the IMAX theaters running film in three parts and put together on site. The little strip they hand out in the lobby is [a different thing](/strips/#was-it-cut-from-a-print-that-was-shown). The Colorado station Rocky Mountain PBS reported that a print cost tens of thousands of dollars to make.[^mov-rmpbs]
 
 ### How many theaters can show IMAX 70mm film? {#how-many-theaters-can-show-it}
 

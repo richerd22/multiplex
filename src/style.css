@@ -1,15 +1,15 @@
 /* The Multiplex: a 1990s megaplex lobby - confetti carpet, popcorn yellow, velvet coral, ticket stubs for chapter numbers. The hub's instrument is a two-projector changeover on the cue marks. */
 :root{
   color-scheme:light;
-  --bg:#fff3cf; --paper:#fffaea; --paper2:#ffdf85; --ink:#17122f; --muted:#5a4f63; --line:rgba(23,18,47,.2); --beam:#b8261d; --beam-ink:#fff3cf; --red:#b8261d; --blue:#0b6d66; --link:#0b6d66; --hl:#ffcb3d; --glow:rgba(0,0,0,0); --case:#14102e; --case2:#241d4a; --etch:#d9cfe8; --gold:#b8261d;
+  --film:#2a2145; --bg:#fff3cf; --paper:#fffaea; --paper2:#ffdf85; --ink:#17122f; --muted:#5a4f63; --line:rgba(23,18,47,.2); --beam:#b8261d; --beam-ink:#fff3cf; --red:#b8261d; --blue:#0b6d66; --link:#0b6d66; --hl:#ffcb3d; --glow:rgba(0,0,0,0); --case:#14102e; --case2:#241d4a; --etch:#d9cfe8; --gold:#b8261d;
   --f-display:"Shrikhand","Cooper Black",Georgia,serif; --f-body:"Source Serif 4","Iowan Old Style",Georgia,serif;
   --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
   --measure:66ch;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){color-scheme:dark;
-  --bg:#0f0c22; --paper:#1c1739; --paper2:#2b2354; --ink:#fff3cf; --muted:#c2b8d6; --line:rgba(255,243,207,.18); --beam:#ffcb3d; --beam-ink:#14102e; --red:#ff8076; --blue:#5fdccf; --link:#5fdccf; --hl:#6b4a12; --glow:rgba(255,203,61,.3); --case:#08061a; --case2:#241d4a; --etch:#d9cfe8; --gold:#ffcb3d}}
+  --film:#54478c; --bg:#0f0c22; --paper:#1c1739; --paper2:#2b2354; --ink:#fff3cf; --muted:#c2b8d6; --line:rgba(255,243,207,.18); --beam:#ffcb3d; --beam-ink:#14102e; --red:#ff8076; --blue:#5fdccf; --link:#5fdccf; --hl:#6b4a12; --glow:rgba(255,203,61,.3); --case:#08061a; --case2:#241d4a; --etch:#d9cfe8; --gold:#ffcb3d}}
 :root[data-theme="dark"]{color-scheme:dark;
-  --bg:#0f0c22; --paper:#1c1739; --paper2:#2b2354; --ink:#fff3cf; --muted:#c2b8d6; --line:rgba(255,243,207,.18); --beam:#ffcb3d; --beam-ink:#14102e; --red:#ff8076; --blue:#5fdccf; --link:#5fdccf; --hl:#6b4a12; --glow:rgba(255,203,61,.3); --case:#08061a; --case2:#241d4a; --etch:#d9cfe8; --gold:#ffcb3d}
+  --film:#54478c; --bg:#0f0c22; --paper:#1c1739; --paper2:#2b2354; --ink:#fff3cf; --muted:#c2b8d6; --line:rgba(255,243,207,.18); --beam:#ffcb3d; --beam-ink:#14102e; --red:#ff8076; --blue:#5fdccf; --link:#5fdccf; --hl:#6b4a12; --glow:rgba(255,203,61,.3); --case:#08061a; --case2:#241d4a; --etch:#d9cfe8; --gold:#ffcb3d}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1.14rem/1.62 var(--f-body)}
@@ -180,3 +180,7 @@ p.short{border-left:0;border:0;border-radius:4px;background:var(--paper2);-webki
 h3[id]{scroll-margin-top:1.2rem}h3:target{background:linear-gradient(#ffcb3d,#ffcb3d) 0 100%/100% .28em no-repeat;padding-bottom:.3em}
 #fn[hidden],#fo[hidden]{display:none}
 @media (max-width:560px){#fn{grid-template-columns:1fr 1fr;gap:.6rem}#fn a{padding:.7rem 1.05rem;font-size:.95rem;min-height:5.6rem}.fbox{flex-wrap:wrap}#fq{flex:1 0 100%;box-sizing:border-box}#fr{flex:1}.mast-r{gap:.7rem}}
+.strips{margin:28px 0;max-width:640px}
+.strips svg{display:block;width:100%;height:auto}
+.strips text{font:600 15px var(--strips-f,inherit);fill:currentColor}
+.strips figcaption{margin-top:6px;font-size:.9rem}
