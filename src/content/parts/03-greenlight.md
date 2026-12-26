@@ -20,9 +20,9 @@ The odd part is what happens to the credit. A film company from California hardl
 
 So films shot in Georgia spend most of their time pretending to be somewhere else. It works in reverse, too: a film set in rural Georgia in 1977 was shot in Louisiana.[^mov-ajcfake]
 
-### Is a script finished before they start shooting?
+### *Top Gun: Maverick* was still being written while they shot it {#is-a-script-finished-before-they-start-shooting}
 
-It is supposed to be. *Top Gun: Maverick* was still being written after the cameras rolled.[^mov-sbprod] At the other end, *Fruitvale Station* was shot in 20 days.[^mov-sbprod] You can only do that with a script that has stopped moving.
+A script is supposed to be finished before the shoot. *Top Gun: Maverick* was still being written after the cameras rolled.[^mov-sbprod] At the other end, *Fruitvale Station* was shot in 20 days.[^mov-sbprod] You can only do that with a script that has stopped moving.
 
 ### What does "greenlit" mean?
 

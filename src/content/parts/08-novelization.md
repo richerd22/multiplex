@@ -29,6 +29,6 @@ The exceptions are the interesting part. When the same person writes both, the s
 - **2001: A Space Odyssey** is not really a novelization. Stanley Kubrick suggested to Arthur C. Clarke that they write a novel first and base the film on it. In practice, by the end, both were being written at once with changes flowing in each direction.[^mov-clarke] The film came out first. Clarke's book explains what is happening. The film declines to.
 - **Once Upon a Time in Hollywood.** Quentin Tarantino published his own novel of it two years after the 2019 film, his first as a novelist.[^mov-probin]
 
-### Did people really read these?
+### The *Star Wars* paperback sold in the millions {#did-people-really-read-these}
 
-In the millions. The books of *Star Wars*, *Alien* and *Star Trek: The Motion Picture* each sold in the millions.[^mov-wikinov] Before home video, once a film left town the paperback was the only way to have it again. About half of all novelizations are bought by people who have already seen the movie.[^mov-wikinov]
+The books of *Star Wars*, *Alien* and *Star Trek: The Motion Picture* each sold in the millions.[^mov-wikinov] Before home video, once a film left town the paperback was the only way to have it again. About half of all novelizations are bought by people who have already seen the movie.[^mov-wikinov]

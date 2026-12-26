@@ -154,6 +154,10 @@ def heading_ids(h):
             sid, i = f"{base}-{i}", i + 1
         used.add(sid)
         return f'<h{lvl} id="{sid}">{txt}<a class="anchor" href="#{sid}" aria-label="Link to this">#</a></h{lvl}>'
+    def fixed(m):
+        used.add(m.group(2))
+        return f'<h{m.group(1)} id="{m.group(2)}">{m.group(3)}<a class="anchor" href="#{m.group(2)}" aria-label="Link to this">#</a></h{m.group(1)}>'
+    h = re.sub(r'<h([34]) id="([^"]+)">(.*?)</h\1>', fixed, h)
     return re.sub(r"<h([34])>(.*?)</h\1>", rep, h)
 
 
@@ -319,11 +323,11 @@ def head(title, desc, path, ld=None, robots="index, follow, max-image-preview:la
 <link rel="preload" href="/fonts/shrikhand-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script>try{{var t=localStorage.getItem('multiplex-theme');if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script>
 {lds}<style>{FONT_CSS}{CSS}</style></head><body><a class="skip" href="#main">Skip to the text</a><div class="progress" id="progress" aria-hidden="true"></div>
-<header class="mast"><span><a href="https://cold.fyi">cold.fyi</a><span class="sep">/</span><a href="/" class="nm">{NAME}</a></span><button class="theme-btn" id="theme-btn" type="button">House lights</button></header>
+<header class="mast"><span><a href="https://cold.fyi">cold.fyi</a><span class="sep">/</span><a href="/" class="nm">{NAME}</a></span><span class="mast-r"><a class="find-l" href="/#find">Search</a><button class="theme-btn" id="theme-btn" type="button">House lights</button></span></header>
 """
 
 
-SISTERS = [("deepdive", "Deepdive", "every deep dive in one pool"), ("animatronic", "The Animatronic", "how animatronics work"), ("multiplex", "The Multiplex", "how movies get made and shown"), ("mirrorball", "The Mirror Ball", "how mirror balls work"), ("organ", "The Organ", "who plays the music at a ballgame"), ("ghostlight", "The Ghost Light", "why theaters are afraid of the dark"), ("announcer", "The Announcer", "the voices of trains, airports and clocks"), ("ringtone", "The Ringtone", "how phones learned to sing"), ("click", "The Click", "who keeps the time"), ("horn", "The Horn", "who honks, and what it means"), ("banned", "Banned in Boston", "strange Massachusetts laws, checked"), ("laugh", "The Laugh", "how laugh tracks and audiences work"), ("countdown", "The Countdown", "why we count backward"), ("jingle", "The Jingle", "how radio jingles work"), ("truck", "The Truck", "how ice cream truck music works"), ("testcard", "The Test Card", "what TV showed when nothing was on"), ("chime", "The Chime", "how short sounds work"), ("library", "The Library", "how library music works"), ("hold", "The Hold", "how hold music works"), ("mic", "The Mic", "how microphones work"), ("fog", "The Fog", "how stage fog and haze work"), ("alarm", "The Alarm", "how cities raise the alarm"), ("rider", "The Rider", "what's really in an artist rider"), ("screen", "The Screen", "how screens and show visuals work"), ("tape", "The Tape", "how magnetic tape works"), ("neon", "The Neon", "how signs light up the world"), ("merch", "The Merch", "the band t-shirt economy"), ("split", "The Split", "how a song gets paid"), ("flyer", "The Flyer", "gig posters and party flyers"), ("stack", "The Stack", "how sound systems work"), ("run", "The Run", "how touring works"), ("exit", "The Exit", "the American highway exit and the strip mall"), ("finale", "The Finale", "how fireworks work"), ("beam", "The Beam", "how lasers work"), ("noise", "The Noise", "every sound in a city"), ("wristband", "The Wristband", "how music festivals work"), ("showfile", "The Show File", "how a dance music show is made"), ("flip", "The Flip", "how sampling works"), ("groove", "The Groove", "how a vinyl record is made"), ("radiowheel", "The Radio Wheel", "every GTA radio station, song and talk show"), ("polo", "Polo", "how Coachella works"), ("lastcall", "Last Call", "how nightlife works"),
+SISTERS = [("deepdive", "Deepdive", "every deep dive in one pool"), ("animatronic", "The Animatronic", "how animatronics work"), ("multiplex", "The Multiplex", "how movies get made and shown"), ("animatronic", "The Animatronic", "who built the robots and why they stopped"), ("organ", "The Organ", "who plays the music at a ballgame"), ("ghostlight", "The Ghost Light", "why theaters are afraid of the dark"), ("announcer", "The Announcer", "the voices of trains, airports and clocks"), ("ringtone", "The Ringtone", "how phones learned to sing"), ("click", "The Click", "who keeps the time"), ("horn", "The Horn", "who honks, and what it means"), ("banned", "Banned in Boston", "strange Massachusetts laws, checked"), ("laugh", "The Laugh", "how laugh tracks and audiences work"), ("countdown", "The Countdown", "why we count backward"), ("jingle", "The Jingle", "how radio jingles work"), ("truck", "The Truck", "how ice cream truck music works"), ("testcard", "The Test Card", "what TV showed when nothing was on"), ("chime", "The Chime", "how short sounds work"), ("library", "The Library", "how library music works"), ("hold", "The Hold", "how hold music works"), ("mic", "The Mic", "how microphones work"), ("fog", "The Fog", "how stage fog and haze work"), ("alarm", "The Alarm", "how cities raise the alarm"), ("rider", "The Rider", "what's really in an artist rider"), ("screen", "The Screen", "how screens and show visuals work"), ("tape", "The Tape", "how magnetic tape works"), ("neon", "The Neon", "how signs light up the world"), ("merch", "The Merch", "the band t-shirt economy"), ("split", "The Split", "how a song gets paid"), ("flyer", "The Flyer", "gig posters and party flyers"), ("stack", "The Stack", "how sound systems work"), ("run", "The Run", "how touring works"), ("exit", "The Exit", "the American highway exit and the strip mall"), ("finale", "The Finale", "how fireworks work"), ("beam", "The Beam", "how lasers work"), ("noise", "The Noise", "every sound in a city"), ("wristband", "The Wristband", "how music festivals work"), ("showfile", "The Show File", "how a dance music show is made"), ("flip", "The Flip", "how sampling works"), ("groove", "The Groove", "how a vinyl record is made"), ("radiowheel", "The Radio Wheel", "every GTA radio station, song and talk show"), ("polo", "Polo", "how Coachella works"), ("lastcall", "Last Call", "how nightlife works"),
 
            ("tickets", "The Ticket", "how a concert ticket gets from artist to fan"), ("airwaves", "The Airwaves", "every radio signal over a city"),
            ("streetcode", "Street Code", "every mark on the street"), ("works", "How a City Works", "the systems under every street"),
@@ -401,7 +405,7 @@ def section_page(i, s):
 {pn}
 {refs_list(s['refs'])}
 </main></div>"""
-    write(f"{s['slug']}/index.html", head(f"{s['title']} | {NAME}", desc, f"/{s['slug']}/", ld) + body + foot())
+    write(f"{s['slug']}/index.html", head(f"{seo.get('titles', {}).get(s['slug'], s['title'])} | {NAME}", desc, f"/{s['slug']}/", ld) + body + foot())
 
 
 def hub():
@@ -411,19 +415,19 @@ def hub():
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": SITE + "/", "description": d, "inLanguage": "en",
            "publisher": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}},
           article_ld(t, d, "/")] + ([faq_ld(seo["faq"])] if seo.get("faq") else [])
-    paths = seo.get("paths", [])
-    ph = ""
-    if paths:
-        ph = '<section class="paths"><h2>Where to start</h2><div class="pgrid">' + "".join(
-            f'<div class="path"><p class="k">{E(p["who"])}</p><b>{E(p["title"])}</b><p>{E(p["blurb"])}</p>' + " ".join(f'<a href="/{x}/">{E(next((s["title"] for s in sections if s["slug"] == x), x))}</a>' for x in p["slugs"]) + "</div>" for p in paths) + "</div></section>"
+    ids = {f"/{s['slug']}/#{a}" for s in sections for a, _ in s["h3"]}
+    for t_, u_ in seo["noticed"]:
+        if u_ not in ids: sys.exit("noticed link has no section: " + u_)
+    ph = ('<section class="find" id="find"><h2>What did you notice?</h2><div class="fbox"><label class="sr" for="fq">Search the guide</label><input id="fq" type="search" placeholder="Describe it badly" autocomplete="off" enterkeyhint="search"><button type="button" id="fr">Surprise me</button></div>'
+          '<ol id="fo" hidden></ol><p id="fs" role="status" class="sr"></p><ul id="fn">' + "".join(f'<li><a href="{u_}">{E(t_)}</a></li>' for t_, u_ in seo["noticed"]) + "</ul></section>")
     body = f"""<main id="main" class="hub">
 <section class="hero"><div class="hero-in"><div class="hero-t"><p class="kicker">cold.fyi deep dive No. {NO} · an independent guide</p><h1 class="title">The Multiplex</h1>
 <p class="dek">From a page in Courier to a key that unlocks screen 4. How films get written, shot, rewritten, shipped and shown, what all those screens are, and where your ticket money goes.</p>{stats}
 <div class="cta"><a class="primary" href="/{sections[0]['slug']}/">Start reading</a><a href="/prints/">Up in the booth</a><a href="/formats/">Which screen?</a><a href="/alist/">A-List</a></div></div>
 <div class="mv"><canvas id="mv-c" width="640" height="346" role="img" aria-label="A small movie of a train crossing hills at night, projected from six reels"></canvas><div class="mv-d"><button type="button" id="mv-b">Start the show</button><span id="mv-r"></span><span id="mv-l" aria-hidden="true"><i>1</i><i>2</i></span></div><p id="mv-o" role="status">You're the projectionist. Six reels, two projectors.</p></div></div></section>
+{ph}
 <section class="lede col">{home_lede}</section>
 <section class="back">{tracklist()}</section>
-{ph}
 </main>"""
     write("index.html", head(t, d, "/", ld) + body + foot())
 
@@ -461,6 +465,16 @@ def main():
     simple("/corrections/", "Corrections and updates", "Every correction to a fact, dated.", f'<p>Every fix to a fact, dated. To report one: <a href="mailto:hello@thirdpolararch.com?subject=multiplex.cold.fyi%20correction">hello@thirdpolararch.com</a>.</p><ul>{cl}</ul>')
     simple("/404.html", "Wrong screen", "Page not found.", '<p>Nothing is playing here. <a href="/">Back to the front page</a>.</p>')
     # data
+    al, finds = seo.get("aliases", {}), []
+    for s in sections:
+        for a, rest in re.findall(r'<h3 id="([^"]+)">(.*?)(?=<h3 id=|\Z)', s["html"], re.S):
+            hd, body_ = rest.split('<a class="anchor"', 1)
+            body_ = body_.split("</h3>", 1)[1]
+            tx = lambda x: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<sup.*?</sup>", "", re.sub(r"</?(?:em|strong|a|b|i)\b[^>]*>", "", x))))).strip()
+            finds.append({"heading": tx(hd), "chapter": s["title"], "url": f"/{s['slug']}/#{a}", "also": al.get(a, ""), "text": tx(body_)})
+    left = set(al) - {f["url"].split("#")[1] for f in finds}
+    if left: sys.exit("search words for sections that don't exist: " + ", ".join(sorted(left)))
+    write("finds.json", json.dumps(finds, ensure_ascii=False, separators=(",", ":")))
     write("sections.json", json.dumps([{"n": i + 1, "slug": s["slug"], "title": s["title"], "short": s["short"], "url": f"{SITE}/{s['slug']}/", "words": s["words"], "sources": s["refs"]} for i, s in enumerate(sections)], indent=1, ensure_ascii=False))
     write("sources.json", json.dumps([{"n": n, "key": k, "title": t, "url": u} for n, (k, (t, u)) in sorted(nsrc.items())], indent=1, ensure_ascii=False))
     for nm, data in [(d["key"] + ".json", d["rows"]) for d in DATASETS]:
@@ -474,7 +488,7 @@ def main():
             f"Independent cited field guide, {WORDS:,} words, {len(nsrc)} sources, updated {UPDATED}. Independent. Not affiliated with any studio, theater chain, guild or film. General information. Contract terms and prices vary and change.", "", "## Sections"]
     llms += [f"- [{s['title']}]({SITE}/{s['slug']}/): {s['short']}" for s in sections]
     llms += ["", "## Tools and data", *[f"- {d['title']}: {SITE}/{d['slug']}/ (data {SITE}/{d['key']}.json)" for d in DATASETS if d["rows"]],
-             f"- {SITE}/sections.json, {SITE}/sources.json, {SITE}/timeline.json", f"- Everything on one page: {SITE}/all/", "",
+             f"- Every passage with its heading, link and plain text: {SITE}/finds.json", f"- {SITE}/sections.json, {SITE}/sources.json, {SITE}/timeline.json", f"- Everything on one page: {SITE}/all/", "",
              "## Sister guides"] + [f"- https://{h}.cold.fyi/ - {n}: {d}" for h, n, d in SISTERS]
     write("llms.txt", "\n".join(llms) + "\n")
     write("CNAME", DOMAIN + "\n")

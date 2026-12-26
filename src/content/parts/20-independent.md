@@ -28,9 +28,9 @@ Many art houses are nonprofits, and live partly on memberships and grants. That 
 
 One owner described screens as shelves. Studio films are the wholesale stock. Films from small distributors are on consignment. Renting the room out is somebody paying for the shelf.[^mov-broke]
 
-### Who owns the little theaters?
+### One town bought its theater for $24,000 {#who-owns-the-little-theaters}
 
-Almost every arrangement you can think of.
+Little theaters are owned in almost every arrangement you can think of.
 
 | Kind | How it works | An example |
 | --- | --- | --- |

@@ -45,9 +45,9 @@ The arithmetic is quick. At AMC's average US ticket of $12.79 the national plan 
 
 More than 1.1 million, accounting for about 20 percent of AMC's US attendance, according to reports in November 2026.[^mov-wdctv][^mov-fortune] AMC's original hope was 500,000 in the first year. It had 800,000 by the summer of 2019.[^mov-varalist19]
 
-### What does it do to how people watch?
+### At four a week, you start seeing the strange ones {#what-does-it-do-to-how-people-watch}
 
-It takes the price out of the decision. At four a week you stop asking whether a film is worth $18 and start asking whether it is worth two hours, which lets in the strange ones: the foreign film at 10 pm, the horror movie with no stars, the second look at something you liked. The theaters of the 2000s got that crowd by being cheap and full. This is the same crowd on a monthly bill.
+A subscription takes the price out of the decision. At four a week you stop asking whether a film is worth $18 and start asking whether it is worth two hours, which lets in the strange ones: the foreign film at 10 pm, the horror movie with no stars, the second look at something you liked. The theaters of the 2000s got that crowd by being cheap and full. This is the same crowd on a monthly bill.
 
 It also makes you a regular, with a regular's complaints. You learn which auditorium has the dim bulb. You learn the pre-show by heart. And sooner or later you look up at the little window at the back and wonder who's in there.
 

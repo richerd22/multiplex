@@ -8,9 +8,9 @@ So that strangers can measure them. The rule of thumb is that one page equals on
 
 The rule is approximate. One analysis of produced scripts puts the honest version at a minute a page, give or take 20 percent, depending on genre, era and even whether the paper is Letter or A4.[^mov-vincfmt] A page of two people arguing goes by fast. "The army attacks the city" is one line and a month of work.
 
-### Who reads a script first?
+### The first person to read a script may be paid $50 {#who-reads-a-script-first}
 
-Usually a reader, who writes coverage: a summary of the plot, an opinion on the writing and a verdict. StudioBinder puts the pay at $50 to $500 a script, depending on whether the reader is freelance or on staff.[^mov-sbcover] The executive often reads the coverage first and the script only if the coverage is good.
+The first person to open it is usually a reader, who writes coverage: a summary of the plot, an opinion on the writing and a verdict. StudioBinder puts the pay at $50 to $500 a script, depending on whether the reader is freelance or on staff.[^mov-sbcover] The executive often reads the coverage first and the script only if the coverage is good.
 
 ### What is a spec script?
 

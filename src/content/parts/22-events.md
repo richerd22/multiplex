@@ -16,9 +16,9 @@ There is one stage with real people on it, in Los Angeles or New York. Everyone 
 
 Smaller theaters do it by internet call after a documentary, with the director up on the screen, looking for the unmute button.[^mov-boxpro]
 
-### How did a concert film skip Hollywood?
+### Taylor Swift's movie skipped the studios {#how-did-a-concert-film-skip-hollywood}
 
-By phone, according to Puck. Taylor Swift's side had been talking to studios about a film of the Eras Tour and hadn't liked what they heard, so they went to AMC's chief executive directly.[^mov-puck] AMC became the distributor. It opened on October 13, 2023, with 43 percent of the ticket money staying with the theaters and 57 percent shared by Swift and AMC, most of it hers.[^mov-fortuneeras] Theaters had to play it for at least four weeks.[^mov-biferas]
+It was settled by phone, according to Puck. Taylor Swift's side had been talking to studios about a film of the Eras Tour and hadn't liked what they heard, so they went to AMC's chief executive directly.[^mov-puck] AMC became the distributor. It opened on October 13, 2023, with 43 percent of the ticket money staying with the theaters and 57 percent shared by Swift and AMC, most of it hers.[^mov-fortuneeras] Theaters had to play it for at least four weeks.[^mov-biferas]
 
 It showed that a theater chain could do a studio's job, if somebody else brought the audience. Studios were not amused. A Beyonce film followed that December.
 

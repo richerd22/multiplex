@@ -30,15 +30,15 @@ Usually by propping up a phone. The casting director sends out a few pages calle
 
 A casting director is not an agent and doesn't represent anyone. They see everything: festivals, small plays, other people's television.[^mov-aolcast] The Academy went nearly a century without an Oscar for it. The first went to Cassandra Kulukundis in 2026 for *One Battle After Another*. She had started as an intern on the same director's first film.[^mov-nfscast]
 
-### Do they really draw the whole film first?
+### Storyboards came from cartoons {#do-they-really-draw-the-whole-film-first}
 
-Some do. The idea of pinning drawings to a board in order is credited to Webb Smith, a story man at Disney in the early 1930s.[^mov-d23] *Three Little Pigs*, in 1933, was the first with a complete set. *Gone with the Wind* was one of the first live-action films planned that way from end to end.[^mov-wikistory]
+Some films are drawn from start to finish before anyone shoots them. The idea of pinning drawings to a board in order is credited to Webb Smith, a story man at Disney in the early 1930s.[^mov-d23] *Three Little Pigs*, in 1933, was the first with a complete set. *Gone with the Wind* was one of the first live-action films planned that way from end to end.[^mov-wikistory]
 
 It is mostly for the expensive parts now. A conversation in a kitchen can be worked out in the kitchen. A car going off a bridge has to be drawn, because the stunt team, the effects house and the insurer all want to know exactly where the car will be.
 
-### How do they find the houses?
+### Disney once planted 500 shrubs on the neighbors' lawns {#how-do-they-find-the-houses}
 
-A scout reads the script, drives around and knocks. One Los Angeles house that a series used six times was found by somebody walking up to the door.[^mov-filmla]
+To find a house, a scout reads the script, drives around and knocks. One Los Angeles house that a series used six times was found by somebody walking up to the door.[^mov-filmla]
 
 One location manager put the pay at around $2,500 for a day's commercial and up to $10,000 for a movie.[^mov-mfscout] An Atlanta homeowner had Disney move in for three months and film on 11 days of it. The company put him up in an apartment, built a guest house in his yard, sent his neighbors gift baskets and rented their lawns to plant 500 shrubs.[^mov-artsatl]
 

@@ -48,9 +48,9 @@ A ride with a plot. The seats roll, pitch, heave and shake, and there are "tickl
 
 The same Korean company, CJ 4DPLEX, makes both. It counts more than 1,200 of the two worldwide, and in December 2026 reported that they took $33 million in one film's opening weekend.[^mov-cj33] In the United States there were 67 rooms with 4DX at the end of 2025.[^mov-cview4dx]
 
-### Is any of this new?
+### In 1959 they bolted motors under the seats {#is-any-of-this-new}
 
-The seats aren't. In 1959 the producer William Castle had motors bolted under chairs for *The Tingler*, a film about a creature that grips your spine, and set them off at the right moment. He called it Percepto.[^mov-oraclegim][^mov-wikigim] For another film he offered a refund to anyone too scared to stay, provided they waited in a "Coward's Corner."[^mov-wikigim]
+Moving seats aren't new. In 1959 the producer William Castle had motors bolted under chairs for *The Tingler*, a film about a creature that grips your spine, and set them off at the right moment. He called it Percepto.[^mov-oraclegim][^mov-wikigim] For another film he offered a refund to anyone too scared to stay, provided they waited in a "Coward's Corner."[^mov-wikigim]
 
 Smell was tried in 1960. Smell-O-Vision piped scents to the seats on cues from the soundtrack, for one film, *Scent of Mystery*, and never again.[^mov-rtsmell] The trouble with a smell is getting rid of it. Roger Ebert wrote that they hung about and blended until the place smelled of compost.[^mov-ebertsm] In 1974 *Earthquake* had Sensurround, bass you could feel in your ribs.[^mov-wikigim]
 

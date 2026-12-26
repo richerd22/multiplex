@@ -2,7 +2,7 @@
 
 > An independent, cited guide to how movies work: scripts, film sets, novelizations, 35mm and IMAX prints, Dolby, ScreenX and 4DX, nightly box office, small theaters, where ticket money goes, and AMC A-List.
 
-Independent cited field guide, 18,328 words, 342 sources, updated December 2026. Independent. Not affiliated with any studio, theater chain, guild or film. General information. Contract terms and prices vary and change.
+Independent cited field guide, 19,229 words, 347 sources, updated December 2026. Independent. Not affiliated with any studio, theater chain, guild or film. General information. Contract terms and prices vary and change.
 
 ## Sections
 - [The script](https://multiplex.cold.fyi/script/): A screenplay is typed in a fixed format so that one page plays as about one minute. Most scripts are read by somebody paid to say no, and most of the ones people love never get made. Once a film is in production, every change comes out on a new color of paper.
@@ -35,6 +35,7 @@ Independent cited field guide, 18,328 words, 342 sources, updated December 2026.
 - Movie screens compared: 16mm, 35mm, 70mm, IMAX, Dolby, laser, 3D, ScreenX, 4DX and the gimmicks: https://multiplex.cold.fyi/screens/ (data https://multiplex.cold.fyi/formats.json)
 - Script, film, book, comic: what changed between versions: https://multiplex.cold.fyi/versions/ (data https://multiplex.cold.fyi/versions.json)
 - Movies in numbers: scripts, sets, prints, theaters and money: https://multiplex.cold.fyi/numbers/ (data https://multiplex.cold.fyi/numbers.json)
+- Every passage with its heading, link and plain text: https://multiplex.cold.fyi/finds.json
 - https://multiplex.cold.fyi/sections.json, https://multiplex.cold.fyi/sources.json, https://multiplex.cold.fyi/timeline.json
 - Everything on one page: https://multiplex.cold.fyi/all/
 
@@ -42,7 +43,7 @@ Independent cited field guide, 18,328 words, 342 sources, updated December 2026.
 - https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
 - https://animatronic.cold.fyi/ - The Animatronic: how animatronics work
 - https://multiplex.cold.fyi/ - The Multiplex: how movies get made and shown
-- https://mirrorball.cold.fyi/ - The Mirror Ball: how mirror balls work
+- https://animatronic.cold.fyi/ - The Animatronic: who built the robots and why they stopped
 - https://organ.cold.fyi/ - The Organ: who plays the music at a ballgame
 - https://ghostlight.cold.fyi/ - The Ghost Light: why theaters are afraid of the dark
 - https://announcer.cold.fyi/ - The Announcer: the voices of trains, airports and clocks

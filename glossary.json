@@ -234,6 +234,18 @@
   "source_url": "https://stillslab.com/news/who-does-what-on-set-the-camera-and-lighting-crew-roles-explained"
  },
  {
+  "term": "Gate",
+  "definition": "The place in the projector where the frame stands still in front of the lamp.",
+  "section": "prints",
+  "source_url": "https://filmmechanics.xyz/inside-the-cinema-projection-booth-intermittent-sprockets-geneva-drives-and-xenon-lamps/"
+ },
+ {
+  "term": "Geneva drive",
+  "definition": "The slotted wheel that stops and starts the film for each frame. Also called a Maltese cross.",
+  "section": "prints",
+  "source_url": "https://filmmechanics.xyz/inside-the-cinema-projection-booth-intermittent-sprockets-geneva-drives-and-xenon-lamps/"
+ },
+ {
   "term": "Hero prop",
   "definition": "The best copy of a prop, the one for close-ups.",
   "section": "set",
@@ -352,6 +364,12 @@
   "definition": "The standard movie poster.",
   "section": "lobby",
   "source_url": "https://emovieposter.com/tips_archive.php?id=738"
+ },
+ {
+  "term": "Open captions",
+  "definition": "Captions on the screen itself, for the whole room.",
+  "section": "digital",
+  "source_url": "https://archive.ada.gov/regs2016/movie_captioning_qa.html"
  },
  {
   "term": "Picture lock",

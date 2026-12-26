@@ -2,9 +2,9 @@
 
 **The short version:** In 2002 Americans and Canadians bought about 1.57 billion movie tickets. In 2025 they bought about 769 million. The theaters of the 2000s were built for volume. The ones today sell fewer, better and much more expensive seats.
 
-### Were movie theaters really busier in the 2000s?
+### Twice as many movie tickets were sold in 2002 {#were-movie-theaters-really-busier-in-the-2000s}
 
-Twice as busy.
+Movie theaters really were busier in the 2000s.
 
 | Year | Tickets sold | Average price |
 | --- | --- | --- |
@@ -17,9 +17,9 @@ These are estimates for the US and Canada, made by dividing the money by an aver
 
 Part of the difference is simply how much was on. By one count the studios put out 119 wide releases in 2002, 87 in 2019 and 67 in 2023. The surprise is what happens when you divide: each wide release sold about 13 million tickets in 2002, 14 million in 2019 and 12 million in 2023.[^mov-heretic] People still turn up for a movie in about the same numbers. There are fewer movies to turn up for.
 
-### Why were there so many screens?
+### The chains went broke building all those screens {#why-were-there-so-many-screens}
 
-A race. The first megaplex, a stadium-seated box with 24 auditoriums, opened between Dallas and Fort Worth in the mid-1990s, and every chain wanted one.[^mov-cfo] US screens went from 23,814 in 1990 to 36,264 in 2000.[^mov-davis] Audiences grew far more slowly.[^mov-raging]
+It was a race. The first megaplex, a stadium-seated box with 24 auditoriums, opened between Dallas and Fort Worth in the mid-1990s, and every chain wanted one.[^mov-cfo] US screens went from 23,814 in 1990 to 36,264 in 2000.[^mov-davis] Audiences grew far more slowly.[^mov-raging]
 
 Then the loans came due. United Artists, Carmike and Edwards filed for bankruptcy in 2000, along with others, and Regal, the largest of all, followed in 2001.[^mov-cnn2000][^mov-raging] Between them, the bankrupt chains ran about 12,000 screens at 1,400 locations, some 30 percent of the country.[^mov-davis] Analysts thought there were 5,000 to 7,000 screens too many.[^mov-cfo]
 

@@ -8,9 +8,9 @@ Because a script is a plan. A location falls through, an actor finds a better li
 
 The first full version is the assembly, with every scene in, in script order. It is not meant to be good. Assemblies routinely run three to four hours for a film that will come out at 110 minutes.[^mov-dfiedit] One documentary team described theirs as emotionally flat and about twice the final length.[^mov-dohist]
 
-### What gets cut first?
+### The beginning is usually the first thing cut {#what-gets-cut-first}
 
-Usually the beginning. A script has to introduce people to a reader who can't see them, and the audience gets all of that from an actor's face in four seconds. Scenes of somebody arriving, parking or knocking tend to go. So does the line that explains what we just watched.
+A script has to introduce people to a reader who can't see them, and the audience gets all of that from an actor's face in four seconds. Scenes of somebody arriving, parking or knocking tend to go. So does the line that explains what we just watched.
 
 Whole characters can go too, and the actor may find out late. The cut scenes then live on in the oddest place: [the paperback](/novelization/), which was written from the script and never got the news.
 
@@ -18,9 +18,9 @@ Whole characters can go too, and the actor may find out late. The cut scenes the
 
 The point where the edit stops moving, usually somewhere between 9 and 26 weeks after the shoot, depending on the budget.[^mov-tffpost] Sound, music, color and effects are all timed to the frame, so one late trim ripples through every one of them.
 
-### Who gets the last word?
+### *Greed* was nine hours long until somebody else cut it {#who-gets-the-last-word}
 
-Often the studio. Erich von Stroheim's *Greed* began in 1924 as a cut of 42 reels, more than nine hours. Another editor took it down to 10.[^mov-cutlist]
+The last word often belongs to the studio. Erich von Stroheim's *Greed* began in 1924 as a cut of 42 reels, more than nine hours. Another editor took it down to 10.[^mov-cutlist]
 
 ### Which movies changed their endings after a test screening?
 
@@ -38,8 +38,8 @@ A recruited audience watches an unfinished film and fills in a card, and sometim
 
 *The Shawshank Redemption* went the other way from its source. Stephen King's novella leaves Red on a bus, hoping. An early version of the film stopped there too, before the beach was added.[^mov-aolend]
 
-### Who decides the rating?
+### Movie ratings are decided by a panel of parents {#who-decides-the-rating}
 
-Parents. Every rater on the US board must have a child between 5 and 15 when they join, and must leave when all their children have turned 21.[^mov-mparules] They can't work in the film business, and their names are kept confidential, except for the senior raters.[^mov-mparules][^mov-mpafaq] There are 8 to 13 of them at a time, and a simple majority sets the rating.[^mov-deseret][^mov-mpafaq]
+Every rater on the US board must have a child between 5 and 15 when they join, and must leave when all their children have turned 21.[^mov-mparules] They can't work in the film business, and their names are kept confidential, except for the senior raters.[^mov-mparules][^mov-mpafaq] There are 8 to 13 of them at a time, and a simple majority sets the rating.[^mov-deseret][^mov-mpafaq]
 
 A studio that dislikes the result can recut the film and send it back, or appeal. The appeals board needs a two-thirds vote to change a rating, and can move it only one step down.[^mov-mpaappeal]

@@ -6,13 +6,13 @@
 
 The ampersand marks a team. The Guild's manual requires it between writers who worked together as one.[^mov-wga18] The word "and" separates writers, or teams, who did their work at different times. So "A & B and C" describes a pair, and then a third person who may never have met them.
 
-### How many writers can a movie have?
+### *The Flintstones* is said to have had 60 writers {#how-many-writers-can-a-movie-have}
 
-As many as it likes, behind the scenes. On screen the rules are tight: a "Written by" credit generally goes to no more than two writers, and a team counts as one.[^mov-wgae][^mov-bitter] Three is possible in some cases, and it brings in an arbitration.[^mov-wga18]
+A film can have as many writers as it likes, behind the scenes. On screen the rules are tight: a "Written by" credit generally goes to no more than two writers, and a team counts as one.[^mov-wgae][^mov-bitter] Three is possible in some cases, and it brings in an arbitration.[^mov-wga18]
 
 That leaves a lot of people out. *Catwoman* had more than a dozen writers at one time or another, and the live-action *Flintstones* is said to have had 60.[^mov-bitter]
 
-### Who decides?
+### Disputed credits go to a jury of other writers {#who-decides}
 
 The studio proposes the credits, and if a writer objects or the rules demand it, a panel of other writers reads the drafts. They are told to judge what each person contributed to the final shooting script. Which draft they liked best is not supposed to matter.[^mov-wga18]
 

@@ -1,52 +1,6 @@
 {
  "title": "The Multiplex: how movies get written, shot, shipped and shown",
  "description": "An independent, cited guide to how movies work: scripts, film sets, novelizations, 35mm and IMAX prints, Dolby, ScreenX and 4DX, nightly box office, small theaters, where ticket money goes, and AMC A-List.",
- "paths": [
-  {
-   "who": "Has a subscription",
-   "title": "The regular",
-   "blurb": "Where the ticket money goes, and why you're allowed to do this.",
-   "slugs": [
-    "alist",
-    "formats",
-    "nightly",
-    "money"
-   ]
-  },
-  {
-   "who": "Always wanted to be on set",
-   "title": "The set",
-   "blurb": "How a script turns into a schedule and a very long day.",
-   "slugs": [
-    "greenlight",
-    "prep",
-    "set",
-    "changes"
-   ]
-  },
-  {
-   "who": "Reads the book first",
-   "title": "The page",
-   "blurb": "Scripts, credits, novelizations and comics.",
-   "slugs": [
-    "script",
-    "novelization",
-    "books",
-    "lobby"
-   ]
-  },
-  {
-   "who": "Looks up at the booth",
-   "title": "The booth",
-   "blurb": "Cans, platters, 600-pound prints and encrypted keys.",
-   "slugs": [
-    "booth",
-    "rare",
-    "rear",
-    "prints"
-   ]
-  }
- ],
  "faq": [
   {
    "q": "Why is the novelization different from the movie?",
@@ -72,5 +26,138 @@
    "q": "Why does the Brattle Theatre project from behind the screen?",
    "a": "The hall had no booth, and putting one in would have cost the balcony and the stage arch. In 1953 the owners installed a rear-projection system from a cruise ship."
   }
- ]
+ ],
+ "titles": {
+  "script": "How a screenplay works: format, colored pages, the Black List",
+  "credit": "Movie writing credits: what \"&\" and \"and\" mean",
+  "greenlight": "How movies get greenlit, bonded and sent to Georgia",
+  "prep": "Pre-production: stripboards, scouting, casting, scheduling",
+  "set": "What everyone on a film set does, and what they shout",
+  "changes": "Why movies change after the script: cuts and test screenings",
+  "sound": "Movie sound: Foley, loop groups and the Wilhelm scream",
+  "novelization": "Why movie novelizations are different from the movie",
+  "books": "Authors who adapted their own books, and movie comics",
+  "lobby": "Lobby cards and old movie posters: sizes, folds, NSS numbers",
+  "prints": "How 35mm film prints were shipped, shown and destroyed",
+  "booth": "How a projectionist prepares and shows a 35mm print",
+  "large": "IMAX 70mm vs. digital IMAX: prints, theaters, screens",
+  "rare": "How VistaVision, Cinerama and nitrate film are shown now",
+  "rear": "Rear projection theaters: the Brattle, Trans-Lux, Cineplex",
+  "formats": "IMAX vs. Dolby vs. ScreenX vs. 4DX, explained",
+  "digital": "How movies get to theaters now: DCPs, satellites and keys",
+  "nightly": "How box office numbers are counted every night",
+  "money": "Where your movie ticket money goes, and why popcorn costs so much",
+  "independent": "How independent movie theaters get films and stay open",
+  "megaplex": "The megaplex, 2002 vs. now: tickets, prices, screens",
+  "events": "Why movie theaters show opera, concerts and live Q&As",
+  "alist": "How AMC A-List works, and why MoviePass failed",
+  "after": "Lost films, DVDs and where movies go after theaters",
+  "odd": "555 numbers, Alan Smithee, theater carpet and other oddities"
+ },
+ "noticed": [
+  [
+   "They changed movies in an hour",
+   "/booth/#how-can-a-theater-switch-from-one-film-to-another-in-an-hour"
+  ],
+  [
+   "There was a dot in the corner of the picture",
+   "/prints/#how-did-a-projectionist-show-a-whole-movie-without-a-break"
+  ],
+  [
+   "The projector is behind the screen",
+   "/rear/#why-does-the-brattle-theatre-do-it"
+  ],
+  [
+   "The previews never ended",
+   "/money/#how-long-are-the-previews-really"
+  ],
+  [
+   "The IMAX wasn't that big",
+   "/large/#so-what-is-all-the-other-imax"
+  ],
+  [
+   "The street is wet and it never rained",
+   "/set/#why-are-the-streets-always-wet-at-night"
+  ],
+  [
+   "The paperback has scenes the movie doesn't",
+   "/novelization/#why-is-the-novelization-different-from-the-movie"
+  ],
+  [
+   "Everyone at that party is whispering",
+   "/sound/#why-do-extras-pretend-to-talk"
+  ],
+  [
+   "The carpet looks like outer space",
+   "/odd/#why-did-theater-carpets-look-like-that"
+  ],
+  [
+   "This poster has been folded",
+   "/lobby/#why-are-old-posters-creased"
+  ],
+  [
+   "The number one movie changed on Monday",
+   "/nightly/#why-does-the-number-change-on-monday"
+  ],
+  [
+   "The seat kicked me",
+   "/formats/#what-is-4dx"
+  ],
+  [
+   "Every phone number starts with 555",
+   "/odd/#why-do-phone-numbers-in-movies-start-with-555"
+  ],
+  [
+   "I was the only one in there",
+   "/odd/#does-the-movie-play-if-nobody-bought-a-ticket"
+  ],
+  [
+   "There's a Georgia logo in the credits",
+   "/greenlight/#why-is-everything-filmed-in-georgia"
+  ],
+  [
+   "That scream sounds familiar",
+   "/sound/#what-is-the-wilhelm-scream"
+  ]
+ ],
+ "aliases": {
+  "how-did-a-projectionist-show-a-whole-movie-without-a-break": "dot circle top right corner cigarette burn cue mark changeover flash two projectors",
+  "what-is-4dx": "moving seat chair shake shakes shaking kick water spray smell wind d-box",
+  "what-is-the-wilhelm-scream": "same scream famous yell sound effect every movie",
+  "why-are-the-streets-always-wet-at-night": "wet road pavement ground rain shiny",
+  "so-what-does-your-local-have": "black bars letterbox curtains aspect ratio top bottom",
+  "so-what-is-all-the-other-imax": "fake imax liemax small screen",
+  "how-long-are-the-previews-really": "trailers ads commercials before movie start time late how long",
+  "why-do-extras-pretend-to-talk": "background people whispering mouths moving party restaurant",
+  "what-happens-between-quiet-and-cut": "clapperboard clapper slate board clap snap",
+  "what-do-the-colored-pages-mean": "blue pink pages revisions color paper",
+  "why-did-theater-carpets-look-like-that": "rug floor pattern space neon 90s",
+  "why-are-old-posters-creased": "folded fold lines crease",
+  "what-are-the-numbers-in-the-corner-of-old-posters": "code bottom number nss",
+  "which-movies-changed-their-endings-after-a-test-screening": "alternate ending different ending changed",
+  "what-could-go-wrong-in-the-booth": "burned melted film broke tangle",
+  "why-does-the-brattle-theatre-do-it": "behind the screen backwards back projection harvard square",
+  "how-do-they-turn-the-picture-the-right-way-round": "mirror backwards reversed flipped",
+  "what-is-a-kdm": "key locked cancelled wont play encrypted",
+  "why-did-film-cans-have-fake-titles-on-them": "code name secret title",
+  "does-the-movie-play-if-nobody-bought-a-ticket": "empty theater only one alone nobody",
+  "what-does-laser-mean-on-a-ticket": "bright dim dark bulb",
+  "how-can-a-hit-movie-make-no-profit": "hollywood accounting",
+  "which-imax-am-i-getting": "real imax nearest",
+  "is-the-money-real": "prop fake cash bottle glass",
+  "do-actors-really-eat-all-that-food": "eating spit bucket",
+  "who-is-alan-smithee": "fake director name",
+  "how-can-a-theater-switch-from-one-film-to-another-in-an-hour": "change movies between shows double feature quick fast",
+  "what-happens-before-that-night": "inspect check print arrives",
+  "why-are-movies-shot-out-of-order": "sequence order scenes",
+  "where-is-the-best-seat": "where to sit row center",
+  "what-is-a-spec-script": "sell my script",
+  "why-does-a-flop-cost-the-same-as-a-hit": "ticket price same every movie cheaper",
+  "the-film-stops-dead-24-times-a-second": "geneva maltese cross intermittent shutter flicker gate mechanism how projector works",
+  "why-are-movies-24-frames-a-second": "fps frame rate hfr 48 speed smooth",
+  "the-sound-is-printed-beside-a-different-picture": "optical track dts sdds dolby digital sync audio soundtrack edge blue",
+  "can-you-get-captions-at-any-movie-theater": "subtitles deaf hearing blind cc closed open accessibility glasses",
+  "what-went-wrong-with-moviepass": "movie pass",
+  "why-is-there-opera-at-the-multiplex": "opera amc regal met"
+ }
 }

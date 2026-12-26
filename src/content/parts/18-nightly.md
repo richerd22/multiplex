@@ -2,9 +2,9 @@
 
 **The short version:** Nearly every movie theater in North America reports what each film took, every day. The studios add it up. The figure you read on Sunday includes a guess about Sunday, and on Monday the real one arrives and occasionally changes the winner.
 
-### Do theaters really report every night?
+### Nearly every theater reports its sales every night {#do-theaters-really-report-every-night}
 
-They do. The ticket till sends its sales to a measurement firm, Comscore, whose feed covers about 99 percent of the screens in the US and Canada, and about 95 percent of the world's box office.[^mov-argue] The exceptions are charming: small independents, rural theaters and drive-ins, which can be late or not report at all.[^mov-argue] The company's movie business is now going back to its old name, Rentrak, under a new owner.[^mov-tffbo]
+The ticket till sends its sales to a measurement firm, Comscore, whose feed covers about 99 percent of the screens in the US and Canada, and about 95 percent of the world's box office.[^mov-argue] The exceptions are charming: small independents, rural theaters and drive-ins, which can be late or not report at all.[^mov-argue] The company's movie business is now going back to its old name, Rentrak, under a new owner.[^mov-tffbo]
 
 It seems excessive until you remember [who owns the ticket](/money/). The studio is owed a share of every sale and has no one standing at the door. A nightly count is how it knows what it's owed. It also decides which rooms the film keeps next week.
 
@@ -24,9 +24,9 @@ Because it makes a bigger number. Films used to open on the day they opened. The
 
 *Top Gun: Maverick* had early IMAX shows on the Tuesday and Wednesday as well. Together the previews came to $19 million, added to the $32 million it took on its real opening day.[^mov-wlrnprev] The record is *Avengers: Endgame*, with $60 million before its Friday began.[^mov-numprev]
 
-### Who are the people with clipboards?
+### CinemaScore exists because one man disliked a movie {#who-are-the-people-with-clipboards}
 
-Pollsters from CinemaScore. On opening night they hand out a ballot with six questions on the way in and collect it on the way out.[^mov-cscore] The answers become a single grade from A+ to F, based on something like 600 cards from five theaters.[^mov-geekcs]
+The people with clipboards outside a new film are from CinemaScore. On opening night they hand out a ballot with six questions on the way in and collect it on the way out.[^mov-cscore] The answers become a single grade from A+ to F, based on something like 600 cards from five theaters.[^mov-geekcs]
 
 It exists because one man felt cheated. Ed Mintz went to see *The Cheap Detective* in 1978, disliked it, and wondered why only critics got a say.[^mov-geekcs]
 

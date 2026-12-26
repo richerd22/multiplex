@@ -496,5 +496,23 @@
   "definition": "Three projectors showing one very wide picture.",
   "section": "rare",
   "source_url": "https://blog.scienceandmediamuseum.org.uk/cinerama-in-the-uk-the-history-of-3-strip-cinema-in-pictureville-cinema"
+ },
+ {
+  "term": "Geneva drive",
+  "definition": "The slotted wheel that stops and starts the film for each frame. Also called a Maltese cross.",
+  "section": "prints",
+  "source_url": "https://filmmechanics.xyz/inside-the-cinema-projection-booth-intermittent-sprockets-geneva-drives-and-xenon-lamps/"
+ },
+ {
+  "term": "Gate",
+  "definition": "The place in the projector where the frame stands still in front of the lamp.",
+  "section": "prints",
+  "source_url": "https://filmmechanics.xyz/inside-the-cinema-projection-booth-intermittent-sprockets-geneva-drives-and-xenon-lamps/"
+ },
+ {
+  "term": "Open captions",
+  "definition": "Captions on the screen itself, for the whole room.",
+  "section": "digital",
+  "source_url": "https://archive.ada.gov/regs2016/movie_captioning_qa.html"
  }
 ]

@@ -81,6 +81,6 @@ Rain has the opposite problem. The real thing is almost invisible at 24 frames a
 
 Night itself is sometimes daytime. In day for night, the crew shoots in the sun, underexposes the picture and tints it blue. Better cameras have made it rarer.[^mov-wikidfn]
 
-### Is the money real?
+### Fake money can't look too real {#is-the-money-real}
 
-No, and it can't look too real either. Prop bills are printed with a different texture or small visual tricks, because a convincing fake is a legal problem.[^mov-props17] The bottle in a bar fight is breakaway glass, once made of sugar and now often resin.[^mov-cinst] One prop buyer put breakaway beer bottles at about $16 each and wine bottles at $30.[^mov-props17] A star prop, the "hero," may have three to six duplicates, since somebody always drops one.[^mov-cinst]
+The money on screen is fake, and it can't be too good a fake. Prop bills are printed with a different texture or small visual tricks, because a convincing fake is a legal problem.[^mov-props17] The bottle in a bar fight is breakaway glass, once made of sugar and now often resin.[^mov-cinst] One prop buyer put breakaway beer bottles at about $16 each and wine bottles at $30.[^mov-props17] A star prop, the "hero," may have three to six duplicates, since somebody always drops one.[^mov-cinst]

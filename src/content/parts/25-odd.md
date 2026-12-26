@@ -18,9 +18,13 @@ It began with *Death of a Gunfighter* in 1969. The star fell out with the first 
 
 Because people call them. Studios began using the prefix decades ago, when it belonged to the phone company's own services and nobody's kitchen would ring.[^mov-week555] Today only 555-0100 through 555-0199 are set aside for fiction.[^mov-wiki555] That is 100 numbers for every character in every film and show. Britain's regulator reserves its own fictional numbers, and Australia has them too.[^mov-clearly]
 
-### Do they check the characters' names?
+### A silent movie gave rockets the countdown
 
-Yes, all of them. Before the shoot a research firm goes through the script and compares each name and place with real ones, and a lawyer decides which are a problem.[^mov-cswclear] The insurance requires it.[^mov-augclear] Oddly, a very common name is safe because it could be anybody. The danger is a rare name with the right job in the right town.
+Fritz Lang's *Woman in the Moon* counted down to a launch in Berlin in 1929, on title cards, because the film had no sound. It is usually given the credit for the idea. [How the count got from there to Cape Canaveral](https://countdown.cold.fyi/launch/#did-a-movie-invent-the-rocket-countdown) is a story of its own.
+
+### A lawyer checks every character's name {#do-they-check-the-characters-names}
+
+Before the shoot a research firm goes through the script and compares each name and place with real ones, and a lawyer decides which are a problem.[^mov-cswclear] The insurance requires it.[^mov-augclear] Oddly, a very common name is safe because it could be anybody. The danger is a rare name with the right job in the right town.
 
 Even a careful film can be sued. One man went to court claiming that the boy with the glasses in *The Sandlot* was him at 10.[^mov-abaclear] That is also what the line in the credits is for, the one saying that any resemblance to real people is a coincidence. How much it helps in court is unclear.[^mov-wikifict]
 

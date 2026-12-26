@@ -8,13 +8,13 @@ So that the microphone only hears the stars. Background actors mime their conver
 
 The props are quiet too. Real billiard balls go on the table when the camera can see them, and fake ones replace them when it moves in on a face.[^mov-nfsquiet]
 
-### Who makes the restaurant sound?
+### The crowd in the restaurant is a few people in a circle {#who-makes-the-restaurant-sound}
 
-A loop group. A handful of voice actors stand in a circle under microphones, watch the scene without sound and talk as whoever is needed: guards, waiters, a couple two tables away.[^mov-nprloop] The result is mixed so low that you never notice it. You would notice if it was missing.
+They are called a loop group. A handful of voice actors stand in a circle under microphones, watch the scene without sound and talk as whoever is needed: guards, waiters, a couple two tables away.[^mov-nprloop] The result is mixed so low that you never notice it. You would notice if it was missing.
 
 ### What is Foley?
 
-Performing the small sounds of a film to match the picture. It is named after Jack Foley, who did it at Universal when films first got sound.[^mov-sstripe] A microphone on set is aimed at mouths, so it misses the boots on gravel and the jacket sliding off a chair. Props are built for the camera, and they rarely sound like what they are pretending to be.[^mov-sstripe]
+Performing the small sounds of a film to match the picture. It is named after Jack Foley, who did it at Universal when films first got sound.[^mov-sstripe] [The microphone on a pole](https://mic.cold.fyi/broadcast/#what-is-the-long-microphone-on-a-pole-over-a-film-set) is aimed at mouths, so it misses the boots on gravel and the jacket sliding off a chair. Props are built for the camera, and they rarely sound like what they are pretending to be.[^mov-sstripe]
 
 | You hear | It was |
 | --- | --- |
@@ -38,6 +38,8 @@ Ben Burtt found it as a film student, put it in *Star Wars* and went on using it
 Blame the temp. Editors cut to music, and since the real score hasn't been written yet, they borrow one, usually from another film.[^mov-mctemp] The director then hears it 200 times. By the time a composer arrives, everybody has fallen for the placeholder, a condition known as temp love, and the composer is asked for something just like it, only different.[^mov-gramtemp]
 
 The famous victim is Alex North. He wrote and recorded a whole score for *2001: A Space Odyssey*. Then he went to a screening and heard the classical records Stanley Kubrick had been cutting to. There was not a note of his own.[^mov-yahtemp]
+
+The music in the trailer is a different business again. Most of it is [library music, written to order](https://library.cold.fyi/today/#is-movie-trailer-music-production-music).
 
 ### Why are the trailers so loud?
 

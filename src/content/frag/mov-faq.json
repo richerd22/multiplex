@@ -143,5 +143,20 @@
   "q": "What is the number on the bottom of an old movie poster?",
   "a": "A National Screen Service code: the year, then the film's number that year.",
   "section": "lobby"
+ },
+ {
+  "q": "Who decides movie ratings?",
+  "a": "A panel of 8 to 13 raters, each with a child between 5 and 15 when they join. A simple majority sets the rating.",
+  "section": "changes"
+ },
+ {
+  "q": "How do movies get to theaters?",
+  "a": "Mostly by satellite, as encrypted files, with broadband or a hard drive as the other routes.",
+  "section": "digital"
+ },
+ {
+  "q": "Was the first Cineplex rear projection?",
+  "a": "Yes. It opened in Toronto on April 19, 1979, with 18 screens and 16mm projectors behind them.",
+  "section": "rear"
  }
 ]

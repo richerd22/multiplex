@@ -29,8 +29,8 @@ Because people who have seen it say that nothing else looks like it. Nitrate was
 
 The booth is built for the worst. Steel shutters are hung over the little windows, ready to drop and seal the audience off, and the film passes through rollers meant to stop a flame from traveling along it.[^mov-fcnitrate] 
 
-### What did projectors use before light bulbs?
+### The light used to be an electric arc you had to feed {#what-did-projectors-use-before-light-bulbs}
 
-Lightning, more or less. Until the late 1960s most ran on a carbon arc: two rods, nearly touching, with a spark between them bright enough to blind you. The rods burned away as you watched, and lasted about 20 minutes. So did a reel.[^mov-asme] Somebody had to be there to feed it.
+Before light bulbs, projectors used lightning, more or less. Until the late 1960s most ran on a carbon arc: two rods, nearly touching, with a spark between them bright enough to blind you. The rods burned away as you watched, and lasted about 20 minutes. So did a reel.[^mov-asme] Somebody had to be there to feed it.
 
-The xenon lamp that replaced it runs for about 1,000 hours.[^mov-asme] It is a quartz bulb full of gas at high pressure, and it can explode if you drop it. The manual asks you to wear a face shield, leather gloves and a welder's jacket to change one.[^mov-barco] The end of the arc was also the end of the projectionist who couldn't leave the room, which is how one person came to run [eight screens](/megaplex/).
+The xenon lamp that replaced it runs for about 1,000 hours.[^mov-asme] It is a quartz bulb full of gas at high pressure, and it can explode if you drop it. The manual asks you to wear a face shield, leather gloves and a welder's jacket to change one.[^mov-barco] The end of the arc was also the end of the projectionist who couldn't leave the room, which is how one person came to run [eight screens](/megaplex/). Lasers are ending the bulb in turn. Here is [the light in projectors, from carbon to digital](https://screen.cold.fyi/history/#how-did-cinema-projectors-make-light-from-carbon-arc-to-digital).
