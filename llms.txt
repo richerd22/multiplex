@@ -2,7 +2,7 @@
 
 > An independent, cited guide to how movies work: scripts, film sets, novelizations, 35mm and IMAX prints, Dolby, ScreenX and 4DX, nightly box office, small theaters, where ticket money goes, and AMC A-List.
 
-Independent cited field guide, 19,229 words, 347 sources, updated December 2026. Independent. Not affiliated with any studio, theater chain, guild or film. General information. Contract terms and prices vary and change.
+Independent cited field guide, 19,503 words, 349 sources, updated December 2026. Independent. Not affiliated with any studio, theater chain, guild or film. General information. Contract terms and prices vary and change.
 
 ## Sections
 - [The script](https://multiplex.cold.fyi/script/): A screenplay is typed in a fixed format so that one page plays as about one minute. Most scripts are read by somebody paid to say no, and most of the ones people love never get made. Once a film is in production, every change comes out on a new color of paper.
@@ -16,7 +16,7 @@ Independent cited field guide, 19,229 words, 347 sources, updated December 2026.
 - [The film of the book, and the comic](https://multiplex.cold.fyi/books/): Some authors adapt their own books and some watch from a distance. Comics run in both directions: films made from comics, and comics made from scripts, which were often printed before anyone had seen the film. In the second kind, the comic is a fossil of an earlier draft.
 - [Posters and lobby cards](https://multiplex.cold.fyi/lobby/): For most of a century, the trailer was cardboard. Theaters got a set of eight picture cards for the lobby and a folded poster for the front, on loan, and were supposed to send them back. The ones that survive are the ones somebody didn't.
 - [Film prints and the truck](https://multiplex.cold.fyi/prints/): A 35mm feature came as about six reels in metal cans, cost a studio around $1,500 to print and ship, and had to be spliced together by hand before Friday. When the run ended, the print was destroyed.
-- [A night in the booth](https://multiplex.cold.fyi/booth/): Two old films, on two kinds of film, an hour apart. It looks like a miracle from the seats. Most of it was done days earlier, on a table, by somebody running every foot of both films through their fingers.
+- [A night in the booth](https://multiplex.cold.fyi/booth/): The same print twice in one night, or two different films, with an hour in between. It looks like a miracle from the seats. Most of it was done days earlier, on a table, by somebody running every foot of both films through their fingers.
 - [70mm, IMAX and the big stuff](https://multiplex.cold.fyi/large/): An IMAX film print of a three-hour movie is about 11 miles long and weighs around 600 pounds. Only 41 theaters in the world could show one in 2026. Most rooms with the IMAX name on the door have never held any film.
 - [The rare ones](https://multiplex.cold.fyi/rare/): A dead format can be brought back if somebody pays for it and somebody else still remembers how it worked. In 2025 that took museum projectors, an emptied booth and four prints. Other formats hang on in one or two rooms in the world.
 - [From behind the screen](https://multiplex.cold.fyi/rear/): Almost every movie you have seen came over your head from a booth at the back. A few theaters put the projector behind the screen and shone it through. It was sold to people who wanted the lights on, it saved a balcony in Massachusetts, and it was in the very first Cineplex.

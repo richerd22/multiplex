@@ -158,5 +158,10 @@
   "q": "Was the first Cineplex rear projection?",
   "a": "Yes. It opened in Toronto on April 19, 1979, with 18 screens and 16mm projectors behind them.",
   "section": "rear"
+ },
+ {
+  "q": "How long does it take to rewind a 35mm film?",
+  "a": "About 11 minutes for a full 2,000-foot reel at the speed a 1935 handbook called safe. Projectionists rewind each reel while the next one is playing.",
+  "section": "booth"
  }
 ]

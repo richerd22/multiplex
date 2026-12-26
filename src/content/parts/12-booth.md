@@ -1,6 +1,16 @@
 ## A night in the booth
 
-**The short version:** Two old films, on two kinds of film, an hour apart. It looks like a miracle from the seats. Most of it was done days earlier, on a table, by somebody running every foot of both films through their fingers.
+**The short version:** The same print twice in one night, or two different films, with an hour in between. It looks like a miracle from the seats. Most of it was done days earlier, on a table, by somebody running every foot of both films through their fingers.
+
+### How do they show the same print twice with an hour in between?
+
+By rewinding it during the first show. A reel comes off the projector backward, with the end on the outside, so none of it can be shown again until it has been wound back. A handbook from 1935 warned projectionists to rewind at no more than about twice the speed of the show, and a full 2,000-foot reel lasts 22 minutes.[^mov-rich35] Call it 11 minutes a reel. Leave all six until the audience has gone and that's 66 minutes, which is the hour and then some.
+
+So nobody leaves them. When reel one runs out and reel two takes over, reel three goes on the empty projector and reel one goes straight to the bench.[^mov-nitrate2] Reporters who visit a booth tend to notice it: the finished reel carried across to be rewound while the film is still going.[^mov-globe22] By the time the credits roll, everything but the last reel is back in its place, heads out.
+
+That leaves one reel to rewind, two projectors to clean and two reels to thread. The lens, the plate and the sound are already right, because it's the same film. Anything that looked wrong the first time can be fixed before the second: a splice, a soft focus, a frame line that crept into view. The hour is mostly for the seats.
+
+On a platter there would be nothing to rewind at all. The film feeds out from the middle of one turntable and lands on another, ready to go again. That was half the point of them.
 
 ### How can a theater switch from one film to another in an hour?
 
@@ -8,7 +18,7 @@ By having nothing left to decide. When the first film ends, the second has alrea
 
 What's left is this:
 
-1. The last reel comes off and has to be wound back, or packed as it is, depending on what the lender wants.
+1. The last reel comes off and gets wound back, or packed as it is, depending on what the lender wants.
 2. The film path gets cleaned. Dust left in the gate would show up on the screen as a hair the size of a canoe.
 3. The lens and the aperture plate are changed, if the shape of the next film is different. The plate is a piece of metal with a rectangular hole that crops the picture to suit.[^mov-filmmech]
 4. The curtains at the edge of the screen are moved to match.

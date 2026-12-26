@@ -39,7 +39,7 @@
   "books": "Authors who adapted their own books, and movie comics",
   "lobby": "Lobby cards and old movie posters: sizes, folds, NSS numbers",
   "prints": "How 35mm film prints were shipped, shown and destroyed",
-  "booth": "How a projectionist prepares and shows a 35mm print",
+  "booth": "How a projectionist runs, rewinds and shows a 35mm print",
   "large": "IMAX 70mm vs. digital IMAX: prints, theaters, screens",
   "rare": "How VistaVision, Cinerama and nitrate film are shown now",
   "rear": "Rear projection theaters: the Brattle, Trans-Lux, Cineplex",
@@ -56,8 +56,8 @@
  },
  "noticed": [
   [
-   "They changed movies in an hour",
-   "/booth/#how-can-a-theater-switch-from-one-film-to-another-in-an-hour"
+   "They ran the same print again an hour later",
+   "/booth/#how-do-they-show-the-same-print-twice-with-an-hour-in-between"
   ],
   [
    "There was a dot in the corner of the picture",
@@ -158,6 +158,7 @@
   "the-sound-is-printed-beside-a-different-picture": "optical track dts sdds dolby digital sync audio soundtrack edge blue",
   "can-you-get-captions-at-any-movie-theater": "subtitles deaf hearing blind cc closed open accessibility glasses",
   "what-went-wrong-with-moviepass": "movie pass",
-  "why-is-there-opera-at-the-multiplex": "opera amc regal met"
+  "why-is-there-opera-at-the-multiplex": "opera amc regal met",
+  "how-do-they-show-the-same-print-twice-with-an-hour-in-between": "rewind rewinding back to back second showing late show rotate turnaround same movie again reels between shows fast quick"
  }
 }
