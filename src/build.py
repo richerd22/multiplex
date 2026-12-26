@@ -8,9 +8,9 @@ Inputs (R = the report folder):
   R/parts/NN-slug.md     one section each, starting "## Title"; footnotes as [^key]
   R/frag/*-sources.tsv   key <TAB> Publisher: Title <TAB> URL
   R/frag/*-glossary.json, *-timeline.json, *-faq.json, *-resources.json
-  R/frag/*-versions.json, *-numbers.json (see DATASETS for fields)
+  R/frag/*-formats.json, *-versions.json, *-numbers.json (see DATASETS for fields)
   R/quiz.json, R/seo.json, R/gaps.json, R/corrections.json (optional)
-Outputs: hub, one page per section, /all/, /versions/, /numbers/, /glossary/, /sources/, /corrections/, 404,
+Outputs: hub, one page per section, /all/, /formats/, /versions/, /numbers/, /glossary/, /sources/, /corrections/, 404,
 sitemap.xml, robots.txt, llms.txt, CNAME, favicon, and JSON copies of every dataset (AX).
 """
 import glob, html, json, math, os, re, sys, datetime
@@ -64,6 +64,10 @@ glossary = sorted({g["term"].lower(): g for g in jl("*-glossary.json")}.values()
 timeline = sorted(jl("*-timeline.json"), key=lambda t: str(t.get("date", "")))
 resources = jl("*-resources.json")
 DATASETS = [
+    {"key": "formats", "glob": "*-formats.json", "slug": "screens", "title": "Movie screens compared: 16mm, 35mm, 70mm, IMAX, Dolby, laser, 3D, ScreenX, 4DX and the gimmicks",
+     "desc": "{n} ways a movie has been shot or shown, from 16mm to moving seats, with what each one does.",
+     "kick": "What your ticket says", "head": "{n} formats", "note": "Brightness and effect counts are as the makers or sources state them.", "chip": "kind",
+     "name": "name", "sub": ["year"], "cols": [("Kind", "kind"), ("How it works", "picture"), ("Notes", "detail")], "ph": "ScreenX, 70mm, laser...", "more": ("formats", "every screen there is")},
     {"key": "versions", "glob": "*-versions.json", "slug": "versions", "title": "Script, film, book, comic: what changed between versions",
      "desc": "{n} films whose novelization, source book, comic or first ending tells a different story, and how.",
      "kick": "Same title, different story", "head": "{n} versions", "note": "Years are for the film, or for the book or comic when that is the entry.", "chip": "kind",
@@ -73,7 +77,7 @@ DATASETS = [
      "kick": "Settle the argument", "head": "{n} numbers", "note": "US figures unless it says otherwise.", "chip": "kind",
      "name": "name", "sub": ["year"], "cols": [("Subject", "kind"), ("Figure", "figure"), ("Notes", "detail")], "ph": "tickets, IMAX, popcorn...", "more": ("money", "where your ticket goes")},
 ]
-LABELS = {"versions": "versions", "numbers": "numbers"}
+LABELS = {"formats": "formats", "versions": "versions", "numbers": "numbers"}
 for d in DATASETS:
     d["rows"] = jl(d["glob"])
 PARTS = {}
@@ -204,7 +208,7 @@ def m_dataset(d):
         cells = "".join(f'<td>{status(r.get(c, "")) if c == "status" else cell(r.get(c, ""))}{srcu(r.get("source_url")) if i == len(d["cols"]) - 1 else ""}</td>' for i, (_, c) in enumerate(d["cols"]))
         body += f'<tr data-k="{E(r.get(d["chip"], "")) if d["chip"] else ""}" data-s="{E(srch)}"><td class="nm">{E(r.get(d["name"], ""))}' + (f'<br><span class="ex">{sub}</span>{srcu(r.get("origin_url")).replace(">source<", ">origin<")}' if sub else "") + f"</td>{cells}</tr>"
     head_cols = [d["head"].split(" ", 1)[1].capitalize().split(" ")[0]] if False else [""]
-    first = {"versions": "Title", "numbers": "Number"}[d["key"]]
+    first = {"formats": "Format", "versions": "Title", "numbers": "Number"}[d["key"]]
     return mod(d["kick"], d["head"].format(n=len(rows)), d["note"], _tbl(d["key"][:2], [first] + [h for h, _ in d["cols"]], body, True, d["ph"], "k" if chips else None, chips), d["key"])
 
 
@@ -295,7 +299,7 @@ STAMP = datetime.date.fromisoformat(os.environ.get("MULTIPLEX_UPDATED", PUBLISHE
 UPDATED = STAMP.strftime("%B %Y")
 
 
-DB_PADS = [(d["slug"], d["key"], {"versions": "Different versions", "numbers": "The numbers"}[d["key"]]) for d in DATASETS] + [("glossary", "Terms", "Glossary"), ("all", "All", "Everything on one page")]
+DB_PADS = [(d["slug"], d["key"], {"formats": "Screens compared", "versions": "Different versions", "numbers": "The numbers"}[d["key"]]) for d in DATASETS] + [("glossary", "Terms", "Glossary"), ("all", "All", "Everything on one page")]
 
 def hero():
     """The hub's instrument is a canvas and a button; see app.js."""
@@ -319,7 +323,7 @@ def head(title, desc, path, ld=None, robots="index, follow, max-image-preview:la
 """
 
 
-SISTERS = [("deepdive", "Deepdive", "every deep dive in one pool"), ("animatronic", "The Animatronic", "how animatronics work"), ("mirrorball", "The Mirror Ball", "how mirror balls work"), ("organ", "The Organ", "who plays the music at a ballgame"), ("ghostlight", "The Ghost Light", "why theaters are afraid of the dark"), ("announcer", "The Announcer", "the voices of trains, airports and clocks"), ("ringtone", "The Ringtone", "how phones learned to sing"), ("click", "The Click", "who keeps the time"), ("horn", "The Horn", "who honks, and what it means"), ("banned", "Banned in Boston", "strange Massachusetts laws, checked"), ("laugh", "The Laugh", "how laugh tracks and audiences work"), ("countdown", "The Countdown", "why we count backward"), ("jingle", "The Jingle", "how radio jingles work"), ("truck", "The Truck", "how ice cream truck music works"), ("testcard", "The Test Card", "what TV showed when nothing was on"), ("chime", "The Chime", "how short sounds work"), ("library", "The Library", "how library music works"), ("hold", "The Hold", "how hold music works"), ("mic", "The Mic", "how microphones work"), ("fog", "The Fog", "how stage fog and haze work"), ("alarm", "The Alarm", "how cities raise the alarm"), ("rider", "The Rider", "what's really in an artist rider"), ("screen", "The Screen", "how screens and show visuals work"), ("tape", "The Tape", "how magnetic tape works"), ("neon", "The Neon", "how signs light up the world"), ("merch", "The Merch", "the band t-shirt economy"), ("split", "The Split", "how a song gets paid"), ("flyer", "The Flyer", "gig posters and party flyers"), ("stack", "The Stack", "how sound systems work"), ("run", "The Run", "how touring works"), ("exit", "The Exit", "the American highway exit and the strip mall"), ("finale", "The Finale", "how fireworks work"), ("beam", "The Beam", "how lasers work"), ("noise", "The Noise", "every sound in a city"), ("wristband", "The Wristband", "how music festivals work"), ("showfile", "The Show File", "how a dance music show is made"), ("flip", "The Flip", "how sampling works"), ("groove", "The Groove", "how a vinyl record is made"), ("radiowheel", "The Radio Wheel", "every GTA radio station, song and talk show"), ("polo", "Polo", "how Coachella works"), ("lastcall", "Last Call", "how nightlife works"),
+SISTERS = [("deepdive", "Deepdive", "every deep dive in one pool"), ("animatronic", "The Animatronic", "how animatronics work"), ("multiplex", "The Multiplex", "how movies get made and shown"), ("mirrorball", "The Mirror Ball", "how mirror balls work"), ("organ", "The Organ", "who plays the music at a ballgame"), ("ghostlight", "The Ghost Light", "why theaters are afraid of the dark"), ("announcer", "The Announcer", "the voices of trains, airports and clocks"), ("ringtone", "The Ringtone", "how phones learned to sing"), ("click", "The Click", "who keeps the time"), ("horn", "The Horn", "who honks, and what it means"), ("banned", "Banned in Boston", "strange Massachusetts laws, checked"), ("laugh", "The Laugh", "how laugh tracks and audiences work"), ("countdown", "The Countdown", "why we count backward"), ("jingle", "The Jingle", "how radio jingles work"), ("truck", "The Truck", "how ice cream truck music works"), ("testcard", "The Test Card", "what TV showed when nothing was on"), ("chime", "The Chime", "how short sounds work"), ("library", "The Library", "how library music works"), ("hold", "The Hold", "how hold music works"), ("mic", "The Mic", "how microphones work"), ("fog", "The Fog", "how stage fog and haze work"), ("alarm", "The Alarm", "how cities raise the alarm"), ("rider", "The Rider", "what's really in an artist rider"), ("screen", "The Screen", "how screens and show visuals work"), ("tape", "The Tape", "how magnetic tape works"), ("neon", "The Neon", "how signs light up the world"), ("merch", "The Merch", "the band t-shirt economy"), ("split", "The Split", "how a song gets paid"), ("flyer", "The Flyer", "gig posters and party flyers"), ("stack", "The Stack", "how sound systems work"), ("run", "The Run", "how touring works"), ("exit", "The Exit", "the American highway exit and the strip mall"), ("finale", "The Finale", "how fireworks work"), ("beam", "The Beam", "how lasers work"), ("noise", "The Noise", "every sound in a city"), ("wristband", "The Wristband", "how music festivals work"), ("showfile", "The Show File", "how a dance music show is made"), ("flip", "The Flip", "how sampling works"), ("groove", "The Groove", "how a vinyl record is made"), ("radiowheel", "The Radio Wheel", "every GTA radio station, song and talk show"), ("polo", "Polo", "how Coachella works"), ("lastcall", "Last Call", "how nightlife works"),
 
            ("tickets", "The Ticket", "how a concert ticket gets from artist to fan"), ("airwaves", "The Airwaves", "every radio signal over a city"),
            ("streetcode", "Street Code", "every mark on the street"), ("works", "How a City Works", "the systems under every street"),
@@ -414,8 +418,8 @@ def hub():
             f'<div class="path"><p class="k">{E(p["who"])}</p><b>{E(p["title"])}</b><p>{E(p["blurb"])}</p>' + " ".join(f'<a href="/{x}/">{E(next((s["title"] for s in sections if s["slug"] == x), x))}</a>' for x in p["slugs"]) + "</div>" for p in paths) + "</div></section>"
     body = f"""<main id="main" class="hub">
 <section class="hero"><div class="hero-in"><div class="hero-t"><p class="kicker">cold.fyi deep dive No. {NO} · an independent guide</p><h1 class="title">The Multiplex</h1>
-<p class="dek">From a page in Courier to a key that unlocks screen 4. How films get written, shot, rewritten, shipped and shown, and where your ticket money goes.</p>{stats}
-<div class="cta"><a class="primary" href="/{sections[0]['slug']}/">Start reading</a><a href="/prints/">Up in the booth</a><a href="/alist/">A-List</a></div></div>
+<p class="dek">From a page in Courier to a key that unlocks screen 4. How films get written, shot, rewritten, shipped and shown, what all those screens are, and where your ticket money goes.</p>{stats}
+<div class="cta"><a class="primary" href="/{sections[0]['slug']}/">Start reading</a><a href="/prints/">Up in the booth</a><a href="/formats/">Which screen?</a><a href="/alist/">A-List</a></div></div>
 <div class="mv"><canvas id="mv-c" width="640" height="346" role="img" aria-label="A small movie of a train crossing hills at night, projected from six reels"></canvas><div class="mv-d"><button type="button" id="mv-b">Start the show</button><span id="mv-r"></span><span id="mv-l" aria-hidden="true"><i>1</i><i>2</i></span></div><p id="mv-o" role="status">You're the projectionist. Six reels, two projectors.</p></div></div></section>
 <section class="lede col">{home_lede}</section>
 <section class="back">{tracklist()}</section>

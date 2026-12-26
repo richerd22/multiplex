@@ -56,6 +56,22 @@
   "source_url": "https://filmgrail.com/research/us-movie-theater-attendance/"
  },
  {
+  "name": "DVD sales",
+  "year": "2006",
+  "kind": "Money",
+  "figure": "$16.5 billion",
+  "detail": "Against $9.6 billion in movie tickets.",
+  "source_url": "https://www.vdocipher.com/blog/?p=2079"
+ },
+ {
+  "name": "Keeping a digital master",
+  "year": "2007",
+  "kind": "Film",
+  "figure": "$12,514 a year",
+  "detail": "A film master cost $1,059.",
+  "source_url": "https://thewrap.com/old-fashioned-film-storage-still-trumps-digital-4353"
+ },
+ {
   "name": "Virtual print fee",
   "year": "2008",
   "kind": "Film",
@@ -70,6 +86,46 @@
   "figure": "About $1,500",
   "detail": "To make and ship. A digital copy was about $150.",
   "source_url": "https://www.theday.com/movies/20120527/the-end-of-an-era-at-the-movies/"
+ },
+ {
+  "name": "Silent features believed lost",
+  "year": "2013",
+  "kind": "Film",
+  "figure": "About 70 percent",
+  "detail": "Of 10,919 American titles.",
+  "source_url": "https://www.cbsnews.com/news/survey-finds-most-of-americas-silent-films-lost-forever"
+ },
+ {
+  "name": "A live opera season",
+  "year": "2013-14",
+  "kind": "Audience",
+  "figure": "$60 million",
+  "detail": "10 operas, 66 countries.",
+  "source_url": "https://en.wikipedia.org/wiki/Metropolitan_Opera_Live_in_HD"
+ },
+ {
+  "name": "Seats lost to recliners",
+  "year": "2014",
+  "kind": "Theaters",
+  "figure": "62 percent",
+  "detail": "The average AMC room. Attendance there rose 80 percent.",
+  "source_url": "https://qz.com/446304/can-cozy-recliners-save-americas-movie-theaters"
+ },
+ {
+  "name": "Georgia film tax credits",
+  "year": "2016",
+  "kind": "Money",
+  "figure": "$667 million",
+  "detail": "At least 80 percent were sold on to other taxpayers.",
+  "source_url": "https://dlg.usg.edu/record/dlg_ggpd_s-ga-ba800-pp4-bm1-b2020-bt3-belec-p-btext"
+ },
+ {
+  "name": "Biggest previews",
+  "year": "2019",
+  "kind": "Audience",
+  "figure": "$60 million",
+  "detail": "Avengers: Endgame, before its Friday began.",
+  "source_url": "https://the-numbers.com/box-office-records/domestic/all-movies/previews/any?hl=en"
  },
  {
   "name": "Tickets sold, US and Canada",
@@ -94,6 +150,22 @@
   "figure": "11",
   "detail": "One count. In the 1990s the figure was about 100 a year.",
   "source_url": "https://www.encast.pro/help/how-to-get-your-script-produced-the-honest-truth"
+ },
+ {
+  "name": "Canadian independents losing money",
+  "year": "2024",
+  "kind": "Theaters",
+  "figure": "60 percent",
+  "detail": "In their last financial year, in a survey by their own network.",
+  "source_url": "https://www.cbc.ca/1.7144390"
+ },
+ {
+  "name": "Programming a film for 4DX",
+  "year": "2024",
+  "kind": "Theaters",
+  "figure": "10 to 15 days",
+  "detail": "Two small teams, working frame by frame.",
+  "source_url": "https://cinemaview.in/en/blog/what-is-4dx"
  },
  {
   "name": "Tickets sold, US and Canada",
@@ -176,6 +248,14 @@
   "source_url": "https://businessmodelanalyst.com/popcorn-bucket-economics-movie-theaters/"
  },
  {
+  "name": "Screens in the nightly count",
+  "year": "2026",
+  "kind": "Theaters",
+  "figure": "About 99 percent",
+  "detail": "Of the US and Canada.",
+  "source_url": "https://reeltally.com/guides/how-box-office-numbers-are-calculated"
+ },
+ {
   "name": "One script page",
   "year": "",
   "kind": "Script",
@@ -254,6 +334,30 @@
   "figure": "100",
   "detail": "555-0100 to 555-0199.",
   "source_url": "https://en.wikipedia.org/wiki/555_(telephone_number)"
+ },
+ {
+  "name": "Completion bond",
+  "year": "",
+  "kind": "Money",
+  "figure": "2 to 3 percent",
+  "detail": "Of a mid-sized independent budget, by one guide.",
+  "source_url": "https://vitrina.ai/?p=156401"
+ },
+ {
+  "name": "Ballots behind a CinemaScore",
+  "year": "",
+  "kind": "Audience",
+  "figure": "About 600",
+  "detail": "From five theaters on opening night.",
+  "source_url": "https://www.denofgeek.com/?p=74733"
+ },
+ {
+  "name": "A house in a movie",
+  "year": "",
+  "kind": "Set",
+  "figure": "Up to $10,000",
+  "detail": "By one location manager's estimate.",
+  "source_url": "https://www.mentalfloss.com/culture/jobs/secrets-location-scouts"
  },
  {
   "name": "IMAX systems",

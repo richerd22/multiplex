@@ -142,5 +142,53 @@
   "answer": 2,
   "why": "On $9.95 a month.",
   "section": "alist"
+ },
+ {
+  "q": "When is the real weekend box office figure known?",
+  "options": [
+   "Friday night",
+   "Sunday morning",
+   "Monday afternoon",
+   "A month later"
+  ],
+  "answer": 2,
+  "why": "Sunday's number has a guess in it.",
+  "section": "nightly"
+ },
+ {
+  "q": "What does Super 16 have no room for?",
+  "options": [
+   "Color",
+   "Sound",
+   "Close-ups",
+   "Credits"
+  ],
+  "answer": 1,
+  "why": "The wider picture sits where the soundtrack would go.",
+  "section": "formats"
+ },
+ {
+  "q": "What did William Castle put under the seats in 1959?",
+  "options": [
+   "Popcorn",
+   "Motors",
+   "Smells",
+   "Tickets"
+  ],
+  "answer": 1,
+  "why": "Percepto, for The Tingler.",
+  "section": "formats"
+ },
+ {
+  "q": "Why did early theaters ban popcorn?",
+  "options": [
+   "It was too expensive",
+   "It was bad for the carpet",
+   "It caused fires",
+   "It was illegal"
+  ],
+  "answer": 1,
+  "why": "They wanted to look like real theaters.",
+  "section": "money"
  }
 ]

@@ -1,12 +1,13 @@
 # The Multiplex: how movies get written, shot, shipped and shown
 
-> An independent, cited guide to how movies work: scripts and credits, film sets, novelizations and comics, 35mm and IMAX prints, digital servers and keys, where ticket money goes, and AMC A-List.
+> An independent, cited guide to how movies work: scripts, film sets, novelizations, 35mm and IMAX prints, Dolby, ScreenX and 4DX, nightly box office, small theaters, where ticket money goes, and AMC A-List.
 
-Independent cited field guide, 9,828 words, 192 sources, updated December 2026. Independent. Not affiliated with any studio, theater chain, guild or film. General information. Contract terms and prices vary and change.
+Independent cited field guide, 14,807 words, 288 sources, updated December 2026. Independent. Not affiliated with any studio, theater chain, guild or film. General information. Contract terms and prices vary and change.
 
 ## Sections
 - [The script](https://multiplex.cold.fyi/script/): A screenplay is typed in a fixed format so that one page plays as about one minute. Most scripts are read by somebody paid to say no, and most of the ones people love never get made. Once a film is in production, every change comes out on a new color of paper.
 - [Who wrote it](https://multiplex.cold.fyi/credit/): The names on screen are decided by the Writers Guild under a rulebook. An ampersand means two people wrote together, and the word "and" means one came after the other. Plenty of people who worked on the script are not named at all.
+- [The money, before there is a movie](https://multiplex.cold.fyi/greenlight/): A film budget is split in two by a line. The famous people are above it and everybody else is below. An insurance company promises that the film will be finished, and a state government may pay for a fifth of it or more. That last part is why so many cities on screen are Atlanta.
 - [Before the shoot](https://multiplex.cold.fyi/prep/): The first assistant director takes the script apart scene by scene, measures it in eighths of a page and rebuilds it as a schedule. Films are shot out of order because it is cheaper to finish with a location than to come back to it.
 - [On the set](https://multiplex.cold.fyi/set/): A film set is a construction site with a clock running. The assistant director runs the clock, the gaffer runs the light, the grips hold everything up, and the union rules decide when lunch is. Nobody agrees where half the job titles come from.
 - [The script and the film](https://multiplex.cold.fyi/changes/): A film gets written three times: on the page, on the set and in the cutting room. The first cut is usually far too long. Then strangers in a mall watch it and the ending changes.
@@ -15,13 +16,19 @@ Independent cited field guide, 9,828 words, 192 sources, updated December 2026. 
 - [The film of the book, and the comic](https://multiplex.cold.fyi/books/): Some authors adapt their own books and some watch from a distance. Comics run in both directions: films made from comics, and comics made from scripts, which were often printed before anyone had seen the film. In the second kind, the comic is a fossil of an earlier draft.
 - [Film prints and the truck](https://multiplex.cold.fyi/prints/): A 35mm feature came as about six reels in metal cans, cost a studio around $1,500 to print and ship, and had to be spliced together by hand before Friday. When the run ended, the print was destroyed.
 - [70mm, IMAX and the big stuff](https://multiplex.cold.fyi/large/): An IMAX film print of a three-hour movie is about 11 miles long and weighs around 600 pounds. Only 41 theaters in the world could show one in 2026. Most rooms with the IMAX name on the door have never held any film.
+- [Every screen there is](https://multiplex.cold.fyi/formats/): Film comes in widths, digital comes in light sources, and the letters on the ticket are mostly brand names. Three things change what you see: how big the picture is, how bright it is, and how dark the dark parts get. The rest moves your chair.
 - [Servers, satellites and keys](https://multiplex.cold.fyi/digital/): A modern movie is a folder of encrypted files. It reaches the theater by satellite, broadband or a hard drive in a case. It will not play without a second, tiny file that names one projector, one movie and a set of dates.
+- [The nightly number](https://multiplex.cold.fyi/nightly/): Nearly every movie theater in North America reports what each film took, every day. The studios add it up. The figure you read on Sunday includes a guess about Sunday, and on Monday the real one arrives and occasionally changes the winner.
 - [Where your ticket goes](https://multiplex.cold.fyi/money/): Roughly half of a ticket goes to the studio. The theater keeps the rest and then makes about the same again, or more, from snacks. A film can take in hundreds of millions of dollars and still, on paper, never turn a profit.
+- [The little theater](https://multiplex.cold.fyi/independent/): An AMC and a single-screen theater on Main Street play the same film under very different conditions. The chain can give a blockbuster six rooms and still have 10 left. The single screen has to give it everything, for weeks, and then try to sell popcorn to a town that has already seen it.
 - [The megaplex, then and now](https://multiplex.cold.fyi/megaplex/): In 2002 Americans and Canadians bought about 1.57 billion movie tickets. In 2025 they bought about 769 million. The theaters of the 2000s were built for volume. The ones today sell fewer, better and much more expensive seats.
+- [Not actually a movie](https://multiplex.cold.fyi/events/): Once theaters had satellite dishes and digital projectors, they could show anything. So they show opera, boxing, concerts, anniversaries and live Q&As. The events fill the nights when nobody comes to the movies.
 - [A-List and the subscribers](https://multiplex.cold.fyi/alist/): MoviePass sold a movie a day for $9.95 a month, paid theaters full price for the tickets, and collapsed. AMC copied the idea with one advantage: it owns the theaters. By late 2026 A-List had more than a million members and made up about a fifth of AMC's US attendance.
+- [Where movies go afterward](https://multiplex.cold.fyi/after/): For a while, home video paid for Hollywood and the theater was the advertisement. Then the discs stopped selling. Meanwhile most of the first 30 years of American film no longer exists, and nobody stole it. It was thrown out.
 - [The odd stuff](https://multiplex.cold.fyi/odd/): The carpet was designed to hide soda, and tested with it. The worst director in Hollywood never existed. There are exactly 100 phone numbers set aside for fictional people. And yes, the movie often plays to nobody.
 
 ## Tools and data
+- Movie screens compared: 16mm, 35mm, 70mm, IMAX, Dolby, laser, 3D, ScreenX, 4DX and the gimmicks: https://multiplex.cold.fyi/screens/ (data https://multiplex.cold.fyi/formats.json)
 - Script, film, book, comic: what changed between versions: https://multiplex.cold.fyi/versions/ (data https://multiplex.cold.fyi/versions.json)
 - Movies in numbers: scripts, sets, prints, theaters and money: https://multiplex.cold.fyi/numbers/ (data https://multiplex.cold.fyi/numbers.json)
 - https://multiplex.cold.fyi/sections.json, https://multiplex.cold.fyi/sources.json, https://multiplex.cold.fyi/timeline.json
@@ -30,6 +37,7 @@ Independent cited field guide, 9,828 words, 192 sources, updated December 2026. 
 ## Sister guides
 - https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
 - https://animatronic.cold.fyi/ - The Animatronic: how animatronics work
+- https://multiplex.cold.fyi/ - The Multiplex: how movies get made and shown
 - https://mirrorball.cold.fyi/ - The Mirror Ball: how mirror balls work
 - https://organ.cold.fyi/ - The Organ: who plays the music at a ballgame
 - https://ghostlight.cold.fyi/ - The Ghost Light: why theaters are afraid of the dark

@@ -1,0 +1,162 @@
+[
+ {
+  "name": "35mm",
+  "year": "1890s on",
+  "kind": "Film",
+  "picture": "4 holes a frame",
+  "detail": "The standard for most of a century.",
+  "source_url": "https://blogs.loc.gov/now-see-hear/2023/10/for-your-consideration-all-about-film-formats/"
+ },
+ {
+  "name": "16mm",
+  "year": "1923",
+  "kind": "Film",
+  "picture": "2 holes a frame",
+  "detail": "Made for home movies. Loved by documentaries, students and low budgets.",
+  "source_url": "https://blogs.loc.gov/now-see-hear/2023/10/for-your-consideration-all-about-film-formats/"
+ },
+ {
+  "name": "70mm",
+  "year": "1950s on",
+  "kind": "Film",
+  "picture": "5 holes a frame, 2.20 to 1",
+  "detail": "The shape of a big event.",
+  "source_url": "https://tvintelligentsia.com/reviews/the-odyssey-imax/"
+ },
+ {
+  "name": "VistaVision",
+  "year": "1954",
+  "kind": "Film",
+  "picture": "8 holes a frame, sideways",
+  "detail": "35mm film with a frame about twice the size. Back on four screens in 2025.",
+  "source_url": "https://www.indiewire.com/features/craft/how-to-watch-one-battle-after-another-vistavision-1235151416/"
+ },
+ {
+  "name": "Percepto",
+  "year": "1959",
+  "kind": "Gimmick",
+  "picture": "Motors under some of the seats",
+  "detail": "For The Tingler.",
+  "source_url": "https://usforacle.com/?p=36652"
+ },
+ {
+  "name": "Smell-O-Vision",
+  "year": "1960",
+  "kind": "Gimmick",
+  "picture": "Scents piped to the seats",
+  "detail": "Used for one film.",
+  "source_url": "https://editorial.rottentomatoes.com/article/total-recall-movie-gimmicks/"
+ },
+ {
+  "name": "Illusion-O",
+  "year": "1960",
+  "kind": "Gimmick",
+  "picture": "Colored viewers for seeing ghosts",
+  "detail": "For 13 Ghosts.",
+  "source_url": "https://en.wikipedia.org/wiki/Movie_gimmick"
+ },
+ {
+  "name": "Super 16",
+  "year": "1969",
+  "kind": "Film",
+  "picture": "A wider 16mm frame",
+  "detail": "For shooting only. There is no room left for a soundtrack.",
+  "source_url": "https://www.kodak.com/en/motion/page/100-years-of-16mm-film/"
+ },
+ {
+  "name": "IMAX 70mm",
+  "year": "1970 on",
+  "kind": "Film",
+  "picture": "15 holes a frame, sideways, 1.43 to 1",
+  "detail": "41 theaters could show it in 2026.",
+  "source_url": "https://www.rmpbs.org/news/arts-culture/coloradans-experience-the-odyssey-on-70mm-film"
+ },
+ {
+  "name": "Sensurround",
+  "year": "1974",
+  "kind": "Gimmick",
+  "picture": "Very low bass",
+  "detail": "For Earthquake, and a few more.",
+  "source_url": "https://en.wikipedia.org/wiki/Movie_gimmick"
+ },
+ {
+  "name": "Standard digital",
+  "year": "2000s on",
+  "kind": "Digital",
+  "picture": "2K or 4K, about 48 nits",
+  "detail": "What most rooms have, with a lamp or a laser behind it.",
+  "source_url": "https://www.optica-opn.org/home/articles/volume_29/may_2018/features/cutting-edge_cinema/"
+ },
+ {
+  "name": "House premium rooms",
+  "year": "2000s on",
+  "kind": "Digital",
+  "picture": "The biggest room, by brand",
+  "detail": "RPX is one. Each chain picks its own name and sets its own standard.",
+  "source_url": "https://www.studiobinder.com/blog/what-is-dolby-cinema/"
+ },
+ {
+  "name": "RealD and other 3D",
+  "year": "2000s on",
+  "kind": "Extra",
+  "picture": "Polarized glasses",
+  "detail": "21 percent of the US box office in 2010 and 12 percent in 2017.",
+  "source_url": "https://www.thewrap.com/3d-domestic-grosses-decline-but-theres-still-hope"
+ },
+ {
+  "name": "Live broadcast",
+  "year": "2006 on",
+  "kind": "Event",
+  "picture": "Satellite feed",
+  "detail": "Opera, boxing, concerts and Q&As.",
+  "source_url": "https://www.fathomentertainment.com/help-center/"
+ },
+ {
+  "name": "Digital IMAX, xenon",
+  "year": "2008 on",
+  "kind": "Digital",
+  "picture": "Two 2K projectors, 1.90 to 1",
+  "detail": "The older kind. Fans call it LieMAX.",
+  "source_url": "https://excelleddisplay.com/digital-imax-vs-laser-imax/"
+ },
+ {
+  "name": "4DX",
+  "year": "2009",
+  "kind": "Extra",
+  "picture": "Moving seats, wind, water, scent",
+  "detail": "More than 21 effects, by the company's count.",
+  "source_url": "https://cinemaview.in/en/blog/what-is-4dx"
+ },
+ {
+  "name": "IMAX GT Laser",
+  "year": "2010s",
+  "kind": "Digital",
+  "picture": "4K laser, up to 1.43 to 1",
+  "detail": "The digital version that can fill the tallest IMAX screens.",
+  "source_url": "https://www.slashgear.com/2264102/imax-with-laser-vs-regular-differences/"
+ },
+ {
+  "name": "IMAX with Laser",
+  "year": "2010s",
+  "kind": "Digital",
+  "picture": "4K laser, 1.90 to 1",
+  "detail": "A typical screen is about 60 by 32 feet.",
+  "source_url": "https://www.slashgear.com/2264102/imax-with-laser-vs-regular-differences/"
+ },
+ {
+  "name": "Dolby Cinema",
+  "year": "2010s",
+  "kind": "Digital",
+  "picture": "Two lasers, 108 nits",
+  "detail": "More than twice the standard brightness, with very deep black.",
+  "source_url": "https://www.optica-opn.org/home/articles/volume_29/may_2018/features/cutting-edge_cinema/"
+ },
+ {
+  "name": "ScreenX",
+  "year": "2012",
+  "kind": "Extra",
+  "picture": "Side walls, 270 degrees",
+  "detail": "Only for chosen scenes.",
+  "source_url": "https://djstormsblog.com/2026/11/19/screenx-explained/"
+ }
+]

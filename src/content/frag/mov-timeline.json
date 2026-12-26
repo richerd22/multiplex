@@ -7,11 +7,25 @@
   "source_url": "https://en.wikipedia.org/wiki/Trailer_(promotion)"
  },
  {
+  "date": "1923",
+  "label": "16mm",
+  "detail": "Kodak sells movies to amateurs.",
+  "era": "Film",
+  "source_url": "https://www.kodak.com/en/motion/page/100-years-of-16mm-film/"
+ },
+ {
   "date": "1924",
   "label": "Greed is cut from 42 reels to 10",
   "detail": "The first cut ran more than nine hours.",
   "era": "Film",
   "source_url": "https://en.wikipedia.org/wiki/List_of_films_cut_over_the_director%27s_opposition"
+ },
+ {
+  "date": "1933",
+  "label": "The first full storyboard",
+  "detail": "For Three Little Pigs.",
+  "era": "Film",
+  "source_url": "https://en.wikipedia.org/wiki/Storyboard"
  },
  {
   "date": "1938",
@@ -33,6 +47,13 @@
   "detail": "A yell is recorded for Distant Drums and filed away.",
   "era": "Film",
   "source_url": "https://www.backstage.com/magazine/article/wilhelm-scream-explained-75982/"
+ },
+ {
+  "date": "1959",
+  "label": "Percepto",
+  "detail": "Motors under the seats for The Tingler.",
+  "era": "Film",
+  "source_url": "https://en.wikipedia.org/wiki/Movie_gimmick"
  },
  {
   "date": "1961",
@@ -77,6 +98,20 @@
   "source_url": "https://www.goodreads.com/en/book/show/27148081"
  },
  {
+  "date": "1978",
+  "label": "A disappointing night out",
+  "detail": "Ed Mintz sees The Cheap Detective and starts CinemaScore.",
+  "era": "Film",
+  "source_url": "https://www.denofgeek.com/?p=74733"
+ },
+ {
+  "date": "1989",
+  "label": "Batman opens the night before",
+  "detail": "Shows start at 10 pm on the eve of opening day.",
+  "era": "Boom",
+  "source_url": "https://www.wusf.org/2022-05-31/top-gun-maverick-boasted-a-record-opening-weekend-whered-the-numbers-come-from"
+ },
+ {
   "date": "1990",
   "label": "Buchwald v. Paramount",
   "detail": "A hit with no net profit goes to court.",
@@ -103,6 +138,27 @@
   "detail": "Franklin Leonard asks about 75 colleagues for their favorite unmade scripts.",
   "era": "Boom",
   "source_url": "https://en.wikipedia.org/wiki/The_Black_List_(survey)"
+ },
+ {
+  "date": "2006",
+  "label": "Opera at the multiplex",
+  "detail": "The Met starts its live broadcasts.",
+  "era": "Boom",
+  "source_url": "https://en.wikipedia.org/wiki/Metropolitan_Opera_Live_in_HD"
+ },
+ {
+  "date": "2009",
+  "label": "4DX",
+  "detail": "The seats start to move.",
+  "era": "Digital",
+  "source_url": "https://www.dfirentals.com/news/dolby-cinema-vs-imax-vs-4dx-vs-screenx-premium-formats-explained"
+ },
+ {
+  "date": "2010",
+  "label": "3D peaks",
+  "detail": "21 percent of the US box office.",
+  "era": "Digital",
+  "source_url": "https://www.thewrap.com/3d-domestic-grosses-decline-but-theres-still-hope"
  },
  {
   "date": "2011",
@@ -147,6 +203,13 @@
   "source_url": "https://www.cbsnews.com/amp/news/oppenheimer-runtime-imax-film-length-weight"
  },
  {
+  "date": "2023-10-13",
+  "label": "The Eras Tour opens",
+  "detail": "Distributed by a theater chain, with no studio.",
+  "era": "Now",
+  "source_url": "https://fortune.com/2023/10/10/taylor-swift-eras-tour-movie-amc-concert-blockbuster/"
+ },
+ {
   "date": "2025-07-01",
   "label": "AMC adds more ads",
   "detail": "And tells buyers the movie starts 25 to 30 minutes late.",
@@ -159,6 +222,13 @@
   "detail": "Four prints, four cities.",
   "era": "Now",
   "source_url": "https://www.cbsnews.com/boston/news/coolidge-corner-theater-brookline-vistavision"
+ },
+ {
+  "date": "2026-03",
+  "label": "An Oscar for casting",
+  "detail": "The first goes to Cassandra Kulukundis.",
+  "era": "Now",
+  "source_url": "https://nofilmschool.com/chloe-curran-casting"
  },
  {
   "date": "2026-07-15",
@@ -180,5 +250,12 @@
   "detail": "A second route beside the satellites.",
   "era": "Now",
   "source_url": "https://business.comcast.com/about-us/press-releases/2026/comcast-business-helps-power-content-delivery-for-1200-movie-theaters-nationwide"
+ },
+ {
+  "date": "2026-12",
+  "label": "$33 million on moving seats and side walls",
+  "detail": "One opening weekend for ScreenX and 4DX.",
+  "era": "Now",
+  "source_url": "https://www.tradingview.com/news/prnewswire:8cc55a24ef33c:0-cj-4dplex-s-screenx-and-4dx-deliver-record-breaking-33-million-global-opening-for-marvel-studios-avengers-doomsday/"
  }
 ]

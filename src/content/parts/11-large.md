@@ -33,12 +33,12 @@ Dolby Cinema works on a different bargain. Dolby puts in the room for little or 
 
 ### Does the premium stuff matter to the business?
 
-More each year. Cinemark's chief executive put premium formats at about 15 percent of the box office in 2025.[^mov-fgplf] On the opening weekend of *The Odyssey*, half of the North American audience paid for a premium screen, and 23 percent chose IMAX.[^mov-forbes]
+More each year. Comscore counted large-format rooms at 9.1 percent of the US and Canadian box office in 2024. Cinemark's chief executive put premium formats at about 15 percent in 2025, on a wider definition.[^mov-fgplf] On the opening weekend of *The Odyssey*, half of the North American audience paid for a premium screen, and 23 percent chose IMAX.[^mov-forbes]
 
 ### What happened with VistaVision?
 
 It came back from the dead for a few weeks. *One Battle After Another* was projected in VistaVision in Los Angeles, New York, Boston and London in 2025, from four prints.[^mov-iwvista][^mov-cbsvista] No new film had been shown to the public that way since *One-Eyed Jacks* in 1961.[^mov-yahvista] The gap came about because the format was a lot of trouble. Paramount had launched it in 1954 with *White Christmas*.[^mov-wtopvv] The film runs sideways and uses twice as much stock, so most theaters got ordinary prints made from the bigger negative.
 
-The Boston run used 1953 projectors borrowed from the George Eastman Museum.[^mov-blsi]
+The Boston run used projectors borrowed from the George Eastman Museum, which hadn't run for an audience since the 1960s.[^mov-cbsvista]
 
-The people who can rebuild and run these machines are now a small and busy trade. One company, Boston Light & Sound, restored those projectors, equipped theaters for Nolan's 70mm releases and designed a new device to read the sound for *The Odyssey*.[^mov-blsi]
+The people who can rebuild and run these machines are now a small and busy trade. One company, Boston Light & Sound, worked on that run, fits out theaters for 70mm releases such as *Oppenheimer* and *The Odyssey*, and built a new machine for the *Odyssey* prints that plays digital sound alongside the film.[^mov-blsi]

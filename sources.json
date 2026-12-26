@@ -97,1056 +97,1632 @@
  },
  {
   "n": 17,
+  "key": "mov-epbudget",
+  "title": "Entertainment Partners: How to create a film budget",
+  "url": "https://www.ep.com/blog/budgeting-basics-how-to-create-a-film-budget/"
+ },
+ {
+  "n": 18,
+  "key": "mov-openu",
+  "title": "The Open University: Film budgets",
+  "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=68369&section=2.4"
+ },
+ {
+  "n": 19,
+  "key": "mov-vitrina",
+  "title": "Vitrina: Completion bonds",
+  "url": "https://vitrina.ai/?p=156401"
+ },
+ {
+  "n": 20,
+  "key": "mov-gabro",
+  "title": "Georgia Department of Economic Development: Film tax credit",
+  "url": "https://www.georgia.org/sites/default/files/2022-09/georgia_film_tax_credit_brochure.pdf"
+ },
+ {
+  "n": 21,
+  "key": "mov-ffway",
+  "title": "FilmFreeway: State tax incentives (2025)",
+  "url": "https://filmfreeway.com/articles/the-best-state-tax-incentives-for-filmmakers-in-2025/"
+ },
+ {
+  "n": 22,
+  "key": "mov-gaaudit",
+  "title": "Georgia Department of Audits: The film tax credit",
+  "url": "https://dlg.usg.edu/record/dlg_ggpd_s-ga-ba800-pp4-bm1-b2020-bt3-belec-p-btext"
+ },
+ {
+  "n": 23,
+  "key": "mov-ajcfake",
+  "title": "Atlanta Journal-Constitution: Set in Georgia, shot elsewhere",
+  "url": "https://ajc.com/life/radiotvtalk-blog/films-and-tv-series-set-in-georgia-but-shot-elsewhere-reacher-matlock-designing-women-troop-zero/BZM2UTDRIJG4VEAEXXX6WTZVDQ"
+ },
+ {
+  "n": 24,
+  "key": "mov-sbprod",
+  "title": "StudioBinder: Film production explained",
+  "url": "https://www.studiobinder.com/videos/film-production-explained/"
+ },
+ {
+  "n": 25,
+  "key": "mov-wikiturn",
+  "title": "Wikipedia: Turnaround (filmmaking)",
+  "url": "https://en.wikipedia.org/wiki/Turnaround_(filmmaking)"
+ },
+ {
+  "n": 26,
+  "key": "mov-mfreject",
+  "title": "Mental Floss: 8 hit movies that studios rejected",
+  "url": "https://www.mentalfloss.com/entertainment/movies/8-hit-movies-were-originally-rejected-studios"
+ },
+ {
+  "n": 27,
   "key": "mov-vincset",
   "title": "Vinc: Film set terminology, production and crew roles",
   "url": "https://vinc.ai/blog/film-terms-on-set-and-production"
  },
  {
-  "n": 18,
+  "n": 28,
   "key": "mov-sweaver",
   "title": "ScreenWeaver: Script breakdown, the complete process",
   "url": "https://www.screenweaver.ai/blog/script-breakdown-complete-process"
  },
  {
-  "n": 19,
+  "n": 29,
   "key": "mov-dfiad",
   "title": "DFI Rentals: What does a first AD do?",
   "url": "https://www.dfirentals.com/news/what-does-a-first-ad-do-on-a-film-set"
  },
  {
-  "n": 20,
+  "n": 30,
   "key": "mov-tffbreak",
   "title": "Tools for Film: How a first AD breaks down a screenplay",
   "url": "https://www.toolsforfilm.com/blog/script-to-schedule-how-first-ad-breaks-down-screenplay"
  },
  {
-  "n": 21,
+  "n": 31,
+  "key": "mov-mccast",
+  "title": "MasterClass: How to cast a film",
+  "url": "https://www.masterclass.com/articles/how-to-cast-a-film"
+ },
+ {
+  "n": 32,
+  "key": "mov-celtxcast",
+  "title": "Celtx: What a casting director does",
+  "url": "https://blog.celtx.com/casting-director-job/"
+ },
+ {
+  "n": 33,
+  "key": "mov-aolcast",
+  "title": "AOL: How Hollywood finds its stars",
+  "url": "https://www.aol.com/hollywood-finds-stars-behind-scenes-150000732.html"
+ },
+ {
+  "n": 34,
+  "key": "mov-nfscast",
+  "title": "No Film School: How to cast an indie film",
+  "url": "https://nofilmschool.com/chloe-curran-casting"
+ },
+ {
+  "n": 35,
+  "key": "mov-d23",
+  "title": "D23, the official Disney fan club: Storyboards",
+  "url": "https://d23.com/?p=8907"
+ },
+ {
+  "n": 36,
+  "key": "mov-wikistory",
+  "title": "Wikipedia: Storyboard",
+  "url": "https://en.wikipedia.org/wiki/Storyboard"
+ },
+ {
+  "n": 37,
+  "key": "mov-filmla",
+  "title": "FilmLA: Location scouting and film hosting",
+  "url": "https://filmla.com/?p=20273"
+ },
+ {
+  "n": 38,
+  "key": "mov-mfscout",
+  "title": "Mental Floss: 11 secrets of location scouts",
+  "url": "https://www.mentalfloss.com/culture/jobs/secrets-location-scouts"
+ },
+ {
+  "n": 39,
+  "key": "mov-artsatl",
+  "title": "ArtsATL: Location managers and property owners",
+  "url": "https://www.artsatl.org/location-specialists-connecting-productions-property-owners-thrive-atls-booming-film-industry"
+ },
+ {
+  "n": 40,
+  "key": "mov-moneyhome",
+  "title": "Money: Earning money from filming at home",
+  "url": "https://money.com/movie-tv-homes-earn-money"
+ },
+ {
+  "n": 41,
   "key": "mov-wolfcrow",
   "title": "Wolfcrow: How to schedule a film",
   "url": "https://wolfcrow.com/how-to-schedule-a-film-20-ways-to-cut-time-without-losing-the-performance/"
  },
  {
-  "n": 22,
+  "n": 42,
   "key": "mov-satur",
   "title": "Saturation: How to create a shooting schedule",
   "url": "https://saturation.io/blog/how-to-create-a-shooting-schedule"
  },
  {
-  "n": 23,
+  "n": 43,
   "key": "mov-stills",
   "title": "Stills Lab: Who does what on set",
   "url": "https://stillslab.com/news/who-does-what-on-set-the-camera-and-lighting-crew-roles-explained"
  },
  {
-  "n": 24,
+  "n": 44,
   "key": "mov-kyff",
   "title": "Creators Syndicate: Getting a grip on Hollywood job titles",
   "url": "https://www.creators.com/read/rob-kyff-word-guy/02/15/getting-a-grip-on-hollywood-job-titles"
  },
  {
-  "n": 25,
+  "n": 45,
   "key": "mov-mfloss",
   "title": "Mental Floss: 11 strange movie job titles, explained",
   "url": "https://www.mentalfloss.com/article/50626/11-strange-movie-job-titles%E2%80%94explained"
  },
  {
-  "n": 26,
+  "n": 46,
+  "key": "mov-sbslate",
+  "title": "StudioBinder: Film slate etiquette",
+  "url": "https://www.studiobinder.com/videos/film-slate-etiquette/"
+ },
+ {
+  "n": 47,
+  "key": "mov-nprslate",
+  "title": "NPR: The signature sound of the slate",
+  "url": "https://www.npr.org/2014/02/27/282934889/clap-on-set-the-signature-sound-of-the-slate"
+ },
+ {
+  "n": 48,
+  "key": "mov-wikimos",
+  "title": "Wikipedia: MOS (filmmaking)",
+  "url": "https://en.wikipedia.org/wiki/MOS_(filmmaking)"
+ },
+ {
+  "n": 49,
+  "key": "mov-lmucov",
+  "title": "Loyola Marymount University: Continuity",
+  "url": "https://lmu.pressbooks.pub/filmmaking/chapter/continuity/"
+ },
+ {
+  "n": 50,
+  "key": "mov-mccont",
+  "title": "MasterClass: Continuity in film",
+  "url": "https://www.masterclass.com/articles/how-to-maintain-continuity-in-film"
+ },
+ {
+  "n": 51,
+  "key": "mov-mcac",
+  "title": "MasterClass: What camera assistants do",
+  "url": "https://www.masterclass.com/articles/who-is-the-first-assistant-camera-who-is-the-second-assistant-camera-what-do-camera-assistants-do"
+ },
+ {
+  "n": 52,
+  "key": "mov-sbcam",
+  "title": "StudioBinder: Camera crew positions",
+  "url": "https://www.studiobinder.com/blog/camera-crew-positions-camera-department/"
+ },
+ {
+  "n": 53,
   "key": "mov-sethero",
   "title": "SetHero: What does Abby Singer mean on a film set?",
   "url": "https://sethero.com/blog/article/abby-singer-film-set-terminology"
  },
  {
-  "n": 27,
+  "n": 54,
   "key": "mov-abby",
   "title": "How To Film School: Abby Singer shot",
   "url": "https://howtofilmschool.com/dictionary/abby-singer-shot-in-film-and-television/"
  },
  {
-  "n": 28,
+  "n": 55,
   "key": "mov-liroff",
   "title": "Marci Liroff: How to sound like a pro on a movie set",
   "url": "https://www.marciliroff.com/how-to-sound-like-a-pro-on-a-movie-set/"
  },
  {
-  "n": 29,
+  "n": 56,
   "key": "mov-tffmart",
   "title": "Tools for Film: Martini shot",
   "url": "https://www.toolsforfilm.com/glossary/martini-shot"
  },
  {
-  "n": 30,
+  "n": 57,
   "key": "mov-onair",
   "title": "Be On Air: Film set terms",
   "url": "https://beonair.com/blog/the-giant-list-of-film-set-terms-words-you-should-know/"
  },
  {
-  "n": 31,
+  "n": 58,
   "key": "mov-shamel",
   "title": "Shamel Studio: IATSE rates 2026-2027",
   "url": "https://www.shamelstudio.com/blog/iatse-rates-guide"
  },
  {
-  "n": 32,
+  "n": 59,
   "key": "mov-storinight",
   "title": "Storiara: Scheduling night shoots",
   "url": "https://storiara.com/blog/scheduling-night-shoots"
  },
  {
-  "n": 33,
+  "n": 60,
   "key": "mov-frhours",
   "title": "Wikipedia: French hours",
   "url": "https://en.wikipedia.org/wiki/French_hours"
  },
  {
-  "n": 34,
+  "n": 61,
+  "key": "mov-nfsrain",
+  "title": "No Film School: How to shoot rain",
+  "url": "https://nofilmschool.com/2018/02/does-your-scene-call-rain-heres-how-shoot-it"
+ },
+ {
+  "n": 62,
+  "key": "mov-dvdwet",
+  "title": "DVD Talk: Why are the roads always wet?",
+  "url": "https://forum.dvdtalk.com/movie-talk/432660-why-roads-always-wet-printthread.html"
+ },
+ {
+  "n": 63,
+  "key": "mov-wvrain",
+  "title": "WeVideo: Filming rain",
+  "url": "https://www.wevideo.com/blog/rain-videography"
+ },
+ {
+  "n": 64,
+  "key": "mov-slashrain",
+  "title": "SlashFilm: No milk in Singin' in the Rain",
+  "url": "https://www.slashfilm.com/974431/no-they-didnt-dance-in-milk-on-the-set-of-singin-in-the-rain"
+ },
+ {
+  "n": 65,
+  "key": "mov-wikidfn",
+  "title": "Wikipedia: Day for night",
+  "url": "https://en.wikipedia.org/wiki/Day_for_night"
+ },
+ {
+  "n": 66,
   "key": "mov-props17",
   "title": "Insider, on Yahoo: How realistic props are made",
   "url": "https://www.yahoo.com/entertainment/money-drugs-17-behind-scenes-184145103.html"
  },
  {
-  "n": 35,
+  "n": 67,
   "key": "mov-cinst",
   "title": "Cinema Streets: Props and production magic",
   "url": "https://cinemastreets.com/props-production-magic/"
  },
  {
-  "n": 36,
+  "n": 68,
   "key": "mov-dfiedit",
   "title": "DFI Rentals: How long does it take to edit a movie?",
   "url": "https://www.dfirentals.com/news/how-long-does-it-take-to-edit-a-movie"
  },
  {
-  "n": 37,
+  "n": 69,
   "key": "mov-dohist",
   "title": "DoHistory: Postproduction on a historical film",
   "url": "https://dohistory.org/film/process_post.html"
  },
  {
-  "n": 38,
+  "n": 70,
   "key": "mov-tffpost",
   "title": "Tools for Film: Post-production timeline",
   "url": "https://www.toolsforfilm.com/blog/post-production-timeline"
  },
  {
-  "n": 39,
+  "n": 71,
   "key": "mov-cutlist",
   "title": "Wikipedia: List of films cut over the director's opposition",
   "url": "https://en.wikipedia.org/wiki/List_of_films_cut_over_the_director%27s_opposition"
  },
  {
-  "n": 40,
+  "n": 72,
   "key": "mov-geekend",
   "title": "Den of Geek: 32 movie endings changed by test screenings",
   "url": "https://www.denofgeek.com/movies/movie-endings-changed-by-test-screenings/"
  },
  {
-  "n": 41,
+  "n": 73,
   "key": "mov-buzz",
   "title": "BuzzFeed: 11 famous movies that scrapped their original ending",
   "url": "https://www.buzzfeed.com/mikespohr/famous-movies-that-had-to-scrap-their-original-ending"
  },
  {
-  "n": 42,
+  "n": 74,
   "key": "mov-eg15",
   "title": "EarlyGame: 15 movies that had completely different endings",
   "url": "https://earlygame.com/guides/shows-movies/movies-that-had-completely-different-endings-originally"
  },
  {
-  "n": 43,
+  "n": 75,
   "key": "mov-egalmost",
   "title": "EarlyGame: 15 famous movies that almost ended differently",
   "url": "https://earlygame.com/guides/shows-movies/famous-movies-that-almost-had-completely-different-endings"
  },
  {
-  "n": 44,
+  "n": 76,
   "key": "mov-aolend",
   "title": "AOL: 10 movies that changed their endings",
   "url": "https://www.aol.com/articles/10-movies-completely-changed-endings-191500000.html"
  },
  {
-  "n": 45,
+  "n": 77,
   "key": "mov-mparules",
   "title": "Classification and Rating Rules",
   "url": "https://www.filmratings.com/wp-content/uploads/2025/08/rating_rules.pdf"
  },
  {
-  "n": 46,
+  "n": 78,
   "key": "mov-mpafaq",
   "title": "MPA Film Ratings: Resources and FAQ",
   "url": "https://www.filmratings.com/resources-faq/"
  },
  {
-  "n": 47,
+  "n": 79,
   "key": "mov-deseret",
   "title": "Deseret News: The MPA's ratings guide (November 2025)",
   "url": "https://www.deseret.com/entertainment/2025/11/20/movie-rating-guide-system-parents/"
  },
  {
-  "n": 48,
+  "n": 80,
   "key": "mov-mpaappeal",
   "title": "Portal Hollywood: How the MPA rates movies",
   "url": "https://portalhollywood.com/film-news/how-the-mpa-rates-movies-and-how-studios-appeal-a-rating-they-don-t-want/"
  },
  {
-  "n": 49,
+  "n": 81,
   "key": "mov-sortir",
   "title": "Sortir a Paris: Why do extras pretend to talk?",
   "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/355791-movies-why-do-extras-pretend-to-talk"
  },
  {
-  "n": 50,
+  "n": 82,
   "key": "mov-mfextra",
   "title": "Mental Floss: 13 secrets of movie and TV extras",
   "url": "https://www.mentalfloss.com/article/67393/13-behind-scenes-secrets-movie-and-tv-extras"
  },
  {
-  "n": 51,
+  "n": 83,
   "key": "mov-nfsquiet",
   "title": "No Film School: Silent props",
   "url": "https://nofilmschool.com/quiet-props-set"
  },
  {
-  "n": 52,
+  "n": 84,
   "key": "mov-nprloop",
   "title": "NPR: Loop groups at work (transcript)",
   "url": "https://www.npr.org/transcripts/385237280"
  },
  {
-  "n": 53,
+  "n": 85,
   "key": "mov-sstripe",
   "title": "Soundstripe: The art of making sound effects",
   "url": "https://www.soundstripe.com/blogs/the-art-of-making-sound-effects"
  },
  {
-  "n": 54,
+  "n": 86,
   "key": "mov-nprfoley",
   "title": "NPR: How Hollywood makes noise",
   "url": "https://www.npr.org/2007/02/20/7400850/how-hollywood-makes-noise"
  },
  {
-  "n": 55,
+  "n": 87,
   "key": "mov-goldfoley",
   "title": "Goldsmiths, Off Script: The art of making films sound the way life does",
   "url": "https://mccs-journalism.gold.ac.uk/wp/offscript/we-suspend-disbelief-the-art-of-making-films-sound-the-way-life-does"
  },
  {
-  "n": 56,
+  "n": 88,
   "key": "mov-scout",
   "title": "Scout Life: Foley artists",
   "url": "https://scoutlife.org/?p=146061"
  },
  {
-  "n": 57,
+  "n": 89,
   "key": "mov-ao",
   "title": "Atlas Obscura: Inside a Foley stage",
   "url": "https://www.atlasobscura.com/articles/11086"
  },
  {
-  "n": 58,
+  "n": 90,
   "key": "mov-backwil",
   "title": "Backstage: The Wilhelm scream",
   "url": "https://www.backstage.com/magazine/article/wilhelm-scream-explained-75982/"
  },
  {
-  "n": 59,
+  "n": 91,
   "key": "mov-vmwil",
   "title": "Videomaker: The Wilhelm scream",
   "url": "https://www.videomaker.com/how-to/audio-how-to/audio-recording/the-wilhelm-scream-the-origin-of-cinemas-decades-old-inside-joke/"
  },
  {
-  "n": 60,
+  "n": 92,
   "key": "mov-k20wil",
   "title": "Twenty Thousand Hertz: Wilhelm Scream",
   "url": "https://www.20k.org/episodes/wilhelmscream"
  },
  {
-  "n": 61,
+  "n": 93,
+  "key": "mov-mctemp",
+  "title": "MasterClass: Temp music in film",
+  "url": "https://www.masterclass.com/articles/what-is-temp-music-in-film"
+ },
+ {
+  "n": 94,
+  "key": "mov-gramtemp",
+  "title": "Gramophone: The problem for film composers",
+  "url": "https://gramophone.co.uk/feature/the-problem-for-film-composers-today"
+ },
+ {
+  "n": 95,
+  "key": "mov-yahtemp",
+  "title": "Yahoo: Name composers not above getting the boot",
+  "url": "https://www.yahoo.com/entertainment/s/name-composers-not-above-getting-boot-170044655.html"
+ },
+ {
+  "n": 96,
   "key": "mov-fttasa",
   "title": "Film-Tech: The trailer loudness limit (2001)",
   "url": "https://www.film-tech.com/ubb/f1/t002185.html"
  },
  {
-  "n": 62,
+  "n": 97,
   "key": "mov-upitrail",
   "title": "UPI: Industry addresses loud movie previews (2004)",
   "url": "https://www.upi.com/Archives/2004/11/05/Industry-addresses-loud-movie-previews/6151099630800/"
  },
  {
-  "n": 63,
+  "n": 98,
   "key": "mov-nerdynov",
   "title": "The Nerdy: Why movie novelizations were everywhere",
   "url": "https://thenerdy.com/movie-novelizations/"
  },
  {
-  "n": 64,
+  "n": 99,
   "key": "mov-fquart",
   "title": "Film Quarterly: The art and history of movie novelizations",
   "url": "https://online.ucpress.edu/fq/article/78/4/27/212048/The-Art-and-History-of-Movie-Novelizations"
  },
  {
-  "n": 65,
+  "n": 100,
   "key": "mov-wikinov",
   "title": "Wikipedia: Novelization",
   "url": "https://en.wikipedia.org/wiki/Novelization"
  },
  {
-  "n": 66,
+  "n": 101,
   "key": "mov-ssugg",
   "title": "Screen Suggestions: The rise and fall of the movie novelization",
   "url": "https://screensuggestions.com/the-rise-and-fall-of-the-movie-novelization/"
  },
  {
-  "n": 67,
+  "n": 102,
   "key": "mov-wookiee",
   "title": "Wookieepedia: Revenge of the Sith (novelization)",
   "url": "https://starwars.fandom.com/wiki/Star_Wars:_Revenge_of_the_Sith_(novelization)"
  },
  {
-  "n": 68,
+  "n": 103,
   "key": "mov-otmnov",
   "title": "WNYC, On the Media: The secret life of novelizations",
   "url": "https://www.wnycstudios.org/podcasts/otm/segments/secret-life-novelizations-2"
  },
  {
-  "n": 69,
+  "n": 104,
   "key": "mov-clarke",
   "title": "Wikipedia: Arthur C. Clarke in media",
   "url": "https://en.wikipedia.org/wiki/Arthur_C._Clarke_in_media"
  },
  {
-  "n": 70,
+  "n": 105,
   "key": "mov-probin",
   "title": "Probinism: Movies you didn't know became books",
   "url": "https://www.probinism.com/movies-you-didnt-know-became-books/"
  },
  {
-  "n": 71,
+  "n": 106,
   "key": "mov-lithub",
   "title": "Literary Hub: Authors who adapted their own novels",
   "url": "https://lithub.com/renaissance-man-david-duchovny-is-about-to-do-the-impossible/"
  },
  {
-  "n": 72,
+  "n": 107,
   "key": "mov-reactor",
   "title": "Reactor: Six authors who adapted their own work",
   "url": "https://reactormag.com/six-authors-who-successfully-adapted-their-own-work/"
  },
  {
-  "n": 73,
+  "n": 108,
   "key": "mov-pblooper",
   "title": "Looper: The untold truth of The Princess Bride",
   "url": "https://looper.com/218713/the-untold-truth-of-the-princess-bride"
  },
  {
-  "n": 74,
+  "n": 109,
   "key": "mov-pbmf",
   "title": "Mental Floss: 15 things about The Princess Bride",
   "url": "https://www.mentalfloss.com/article/62073/15-things-you-might-not-know-about-the-princess-bride"
  },
  {
-  "n": 75,
+  "n": 110,
   "key": "mov-pboscars",
   "title": "The Academy: The Princess Bride live commentary",
   "url": "https://www.oscars.org/events/princess-bride-live-commentary"
  },
  {
-  "n": 76,
+  "n": 111,
   "key": "mov-pcyahoo",
   "title": "Yahoo: Carrie Fisher's Postcards From the Edge",
   "url": "https://www.yahoo.com/entertainment/stream-this-carrie-fishers-postcards-from-the-edge-222001979.html"
  },
  {
-  "n": 77,
+  "n": 112,
   "key": "mov-geekauth",
   "title": "Den of Geek: Can authors control how their work is adapted?",
   "url": "https://www.denofgeek.com/books/can-authors-control-how-their-work-is-adapted-for-film/"
  },
  {
-  "n": 78,
+  "n": 113,
   "key": "mov-fcomment",
   "title": "Film Comment: Parallel universe, the age of Dell",
   "url": "https://www.filmcomment.com/parallel-universe-the-age-of-dell/"
  },
  {
-  "n": 79,
+  "n": 114,
   "key": "mov-goodsw",
   "title": "Goodreads: Star Wars #1 (1977)",
   "url": "https://www.goodreads.com/en/book/show/27148081"
  },
  {
-  "n": 80,
+  "n": 115,
   "key": "mov-looper",
   "title": "Looper: How Star Wars saved Marvel Comics",
   "url": "https://www.looper.com/6694/star-wars-saved-marvel-comics/"
  },
  {
-  "n": 81,
+  "n": 116,
   "key": "mov-geekmarvel",
   "title": "Den of Geek: The secret history of Marvel movie adaptation comics",
   "url": "https://www.denofgeek.com/comics/the-secret-history-of-marvel-movie-adaptation-comics/"
  },
  {
-  "n": 82,
+  "n": 117,
   "key": "mov-swcomic77",
   "title": "Wikipedia: Star Wars (1977 comic book)",
   "url": "https://en.wikipedia.org/wiki/Star_Wars_(1977_comic_book)"
  },
  {
-  "n": 83,
+  "n": 118,
   "key": "mov-gizcomic",
   "title": "Gizmodo: Marvel's comic adaptation of the first Star Wars movie",
   "url": "https://gizmodo.com/looking-back-at-marvels-wonderfully-weird-comic-adaptat-1783207937"
  },
  {
-  "n": 84,
+  "n": 119,
   "key": "mov-av5000",
   "title": "The A.V. Club: Marvel, DC and creator payments",
   "url": "https://www.avclub.com/marvel-and-d-c-comics-allegedly-continuing-industry-tr-1847454641"
  },
  {
-  "n": 85,
+  "n": 120,
   "key": "mov-nfs5000",
   "title": "No Film School: What Marvel and DC pay comic creators",
   "url": "https://nofilmschool.com/dc-and-marvel-paying-comic-creators-pittance"
  },
  {
-  "n": 86,
+  "n": 121,
   "key": "mov-fbocomic",
   "title": "FilmBuffOnline: Giving credit where it is due",
   "url": "https://www.filmbuffonline.com/FBOLNewsreel/wordpress/2021/07/28/giving-credit-where-it-is-due-comic-creators-in-the-age-of-the-comic-book-film/"
  },
  {
-  "n": 87,
+  "n": 122,
   "key": "mov-nitrate2",
   "title": "NitrateVille: How movie houses projected two-reel comedies",
   "url": "https://nitrateville.com/viewtopic.php?t=24141"
  },
  {
-  "n": 88,
+  "n": 123,
   "key": "mov-asme",
   "title": "ASME: Inside a projectionist's booth",
   "url": "https://www.asme.org/topics-resources/content/inside-a-projectionists-booth"
  },
  {
-  "n": 89,
+  "n": 124,
   "key": "mov-npr",
   "title": "NPR: Step inside a movie projection booth (transcript)",
   "url": "https://www.npr.org/transcripts/1162390608"
  },
  {
-  "n": 90,
+  "n": 125,
   "key": "mov-filmmech",
   "title": "Film Mechanics: Inside the cinema projection booth",
   "url": "https://filmmechanics.xyz/inside-the-cinema-projection-booth-intermittent-sprockets-geneva-drives-and-xenon-lamps/"
  },
  {
-  "n": 91,
+  "n": 126,
   "key": "mov-aam",
   "title": "Arts Alliance Media: 35mm v digital",
   "url": "https://www.artsalliancemedia.com/article?id=35"
  },
  {
-  "n": 92,
+  "n": 127,
   "key": "mov-ft16",
   "title": "Film-Tech: print review and shipping depots",
   "url": "https://www.film-tech.com/warehouse/reviews/review16/review16.html"
  },
  {
-  "n": 93,
+  "n": 128,
   "key": "mov-ftpick",
   "title": "Film-Tech Forum: Technicolor print pick-up issues",
   "url": "http://www.film-tech.com/ubb/f1/t010532.html"
  },
  {
-  "n": 94,
+  "n": 129,
   "key": "mov-ftwhen",
   "title": "Film-Tech Forum: When do you get your prints? (2008)",
   "url": "https://www.film-tech.com/ubb/f5/t002052.html"
  },
  {
-  "n": 95,
+  "n": 130,
   "key": "mov-tbs",
   "title": "TBS Movies: Exhibitor alternatives to hard drive delivery (2022)",
   "url": "https://www.tbsmovies.net/post/exhibitor-alternatives-to-hard-drive-delivery"
  },
  {
-  "n": 96,
+  "n": 131,
   "key": "mov-sdgcc",
   "title": "Straight Dope: Must the show go on? (former manager)",
   "url": "https://boards.straightdope.com/t/empty-movie-theaters-or-must-the-show-go-on/43448?page=2"
  },
  {
-  "n": 97,
+  "n": 132,
   "key": "mov-ftfake",
   "title": "Film-Tech Forum: Fake titles on DCP drive boxes",
   "url": "https://www.film-tech.com/ubb/f16/t002333.html"
  },
  {
-  "n": 98,
+  "n": 133,
   "key": "mov-ftjudge",
   "title": "Film-Tech Forum: The Judge on 35mm (2014)",
   "url": "https://film-tech.com/ubb/f1/t011722.html"
  },
  {
-  "n": 99,
+  "n": 134,
   "key": "mov-ftcollect",
   "title": "Film-Tech Forum: Collecting 35mm film (1999)",
   "url": "https://www.film-tech.com/ubb/f1/t000158.html"
  },
  {
-  "n": 100,
+  "n": 135,
   "key": "mov-savant",
   "title": "DVD Savant: Where do all the movie prints go?",
   "url": "http://www.dvdsavant.com/s28oldprints.html"
  },
  {
-  "n": 101,
+  "n": 136,
   "key": "mov-cinematog",
   "title": "Cinematography.com: What happens to 35mm release prints?",
   "url": "https://cinematography.com/index.php?%2Fforums%2Ftopic%2F60644-what-happens-to-35mm-release-prints-after-release%2F="
  },
  {
-  "n": 102,
+  "n": 137,
   "key": "mov-mgn",
   "title": "NitrateVille: Release prints",
   "url": "https://nitrateville.com/viewtopic.php?t=33129"
  },
  {
-  "n": 103,
+  "n": 138,
   "key": "mov-cfs",
   "title": "Chicago Film Society: 2011 in review",
   "url": "https://www.chicagofilmsociety.org/2012/01/12/2011-in-review-part-i-confusions/"
  },
  {
-  "n": 104,
+  "n": 139,
   "key": "mov-tnr",
   "title": "The New Republic: How digital cinema took over",
   "url": "https://newrepublic.com/article/119431/how-digital-cinema-took-over-35mm-film"
  },
  {
-  "n": 105,
+  "n": 140,
   "key": "mov-trends",
   "title": "Digital Trends: Paramount is the first major studio to abandon film",
   "url": "https://www.digitaltrends.com/home-theater/paramount-becomes-first-major-studio-abandon-film-digital/"
  },
  {
-  "n": 106,
+  "n": 141,
   "key": "mov-theday",
   "title": "The Day: The end of an era at the movies (2012)",
   "url": "https://www.theday.com/movies/20120527/the-end-of-an-era-at-the-movies/"
  },
  {
-  "n": 107,
+  "n": 142,
   "key": "mov-ucira",
   "title": "UC Institute for Research in the Arts, reposting LA Weekly on the end of 35mm",
   "url": "http://www.ucira.ucsb.edu/movie-studios-are-forcing-hollywood-to-abandon-35mm-film-but-the-consequences-of-going-digital-are-vast-and-troubling/"
  },
  {
-  "n": 108,
+  "n": 143,
   "key": "mov-fresno",
   "title": "Fresno Filmworks: What's wrong with a digital future?",
   "url": "https://fresnofilmworks.org/hollywood-whats-wrong-with-digital/"
  },
  {
-  "n": 109,
+  "n": 144,
   "key": "mov-iwvista",
   "title": "IndieWire: How to watch One Battle After Another in VistaVision",
   "url": "https://www.indiewire.com/features/craft/how-to-watch-one-battle-after-another-vistavision-1235151416/"
  },
  {
-  "n": 110,
+  "n": 145,
   "key": "mov-tvint",
   "title": "TV Intelligentsia: The Odyssey, IMAX vs standard",
   "url": "https://tvintelligentsia.com/reviews/the-odyssey-imax/"
  },
  {
-  "n": 111,
+  "n": 146,
   "key": "mov-cbsopp",
   "title": "CBS News: Oppenheimer 70mm film reels are 600 pounds",
   "url": "https://www.cbsnews.com/amp/news/oppenheimer-runtime-imax-film-length-weight"
  },
  {
-  "n": 112,
+  "n": 147,
   "key": "mov-strobo",
   "title": "Strobofactory: The history behind IMAX 70mm",
   "url": "https://strobofactory.net/en/blogs/blog/imax-70mm-film-history"
  },
  {
-  "n": 113,
+  "n": 148,
   "key": "mov-rmpbs",
   "title": "Rocky Mountain PBS: Coloradans experience The Odyssey on 70mm film",
   "url": "https://www.rmpbs.org/news/arts-culture/coloradans-experience-the-odyssey-on-70mm-film"
  },
  {
-  "n": 114,
+  "n": 149,
   "key": "mov-qz",
   "title": "Quartz: IMAX, Dolby Cinema or 4DX?",
   "url": "https://qz.com/imax-vs-dolby-cinema-vs-4dx-premium-movie-formats"
  },
  {
-  "n": 115,
+  "n": 150,
   "key": "mov-fgplf",
   "title": "FilmGrail: Premium large format",
   "url": "https://filmgrail.com/glossary/premium-large-format/"
  },
  {
-  "n": 116,
+  "n": 151,
   "key": "mov-excel",
   "title": "Excelled Display: Digital IMAX vs laser IMAX",
   "url": "https://excelleddisplay.com/digital-imax-vs-laser-imax/"
  },
  {
-  "n": 117,
+  "n": 152,
   "key": "mov-forbes",
   "title": "Forbes: The Odyssey and IMAX (July 2026)",
   "url": "https://www.forbes.com/sites/daviddeal/2026/07/21/the-odyssey-imax-box-office/"
  },
  {
-  "n": 118,
+  "n": 153,
   "key": "mov-cbsvista",
   "title": "CBS Boston: One of four theaters showing VistaVision",
   "url": "https://www.cbsnews.com/boston/news/coolidge-corner-theater-brookline-vistavision"
  },
  {
-  "n": 119,
+  "n": 154,
   "key": "mov-yahvista",
   "title": "Yahoo Entertainment: One format after another",
   "url": "https://www.yahoo.com/entertainment/movies/articles/one-format-another-where-why-170000384.html"
  },
  {
-  "n": 120,
+  "n": 155,
   "key": "mov-wtopvv",
   "title": "WTOP and AP: VistaVision is revived",
   "url": "https://wtop.com/national/2026/03/vistavision-a-vintage-format-left-for-dead-is-revived-in-one-battle-after-another-and-more/"
  },
  {
-  "n": 121,
+  "n": 156,
   "key": "mov-blsi",
   "title": "Boston Light & Sound: 70mm engagements",
   "url": "https://www.blsi.com/project-gallery/70mm-engagements"
  },
  {
-  "n": 122,
+  "n": 157,
+  "key": "mov-loc16",
+  "title": "Library of Congress: All about film formats",
+  "url": "https://blogs.loc.gov/now-see-hear/2023/10/for-your-consideration-all-about-film-formats/"
+ },
+ {
+  "n": 158,
+  "key": "mov-phsne",
+  "title": "Photographic Historical Society of New England: 16mm",
+  "url": "https://phsne.org/100-years-of-16mm-film-with-safety-first/"
+ },
+ {
+  "n": 159,
+  "key": "mov-kodak16",
+  "title": "Kodak: 100 years of 16mm film",
+  "url": "https://www.kodak.com/en/motion/page/100-years-of-16mm-film/"
+ },
+ {
+  "n": 160,
+  "key": "mov-redshark",
+  "title": "RedShark: 100 years of 16mm",
+  "url": "https://redsharknews.com/celebrating-100-years-of-16mm"
+ },
+ {
+  "n": 161,
+  "key": "mov-bfi16",
+  "title": "BFI: All about 16mm",
+  "url": "https://www.bfi.org.uk/features/all-about-16mm"
+ },
+ {
+  "n": 162,
+  "key": "mov-optica",
+  "title": "Optics & Photonics News: Cutting-edge cinema",
+  "url": "https://www.optica-opn.org/home/articles/volume_29/may_2018/features/cutting-edge_cinema/"
+ },
+ {
+  "n": 163,
+  "key": "mov-christie",
+  "title": "Christie: Color and contrast",
+  "url": "https://christiedigital.com/lamptolaser/color-and-contrast"
+ },
+ {
+  "n": 164,
+  "key": "mov-slashimax",
+  "title": "SlashGear: IMAX with Laser vs. regular IMAX",
+  "url": "https://www.slashgear.com/2264102/imax-with-laser-vs-regular-differences/"
+ },
+ {
+  "n": 165,
+  "key": "mov-djstorm",
+  "title": "DJStorm's Blog: ScreenX, explained",
+  "url": "https://djstormsblog.com/2026/11/19/screenx-explained/"
+ },
+ {
+  "n": 166,
+  "key": "mov-cview4dx",
+  "title": "CinemaView: What is 4DX?",
+  "url": "https://cinemaview.in/en/blog/what-is-4dx"
+ },
+ {
+  "n": 167,
+  "key": "mov-dfifmt",
+  "title": "DFI Rentals: Premium formats compared",
+  "url": "https://www.dfirentals.com/news/dolby-cinema-vs-imax-vs-4dx-vs-screenx-premium-formats-explained"
+ },
+ {
+  "n": 168,
+  "key": "mov-cj33",
+  "title": "CJ 4DPLEX: December 2026 opening figures",
+  "url": "https://www.tradingview.com/news/prnewswire:8cc55a24ef33c:0-cj-4dplex-s-screenx-and-4dx-deliver-record-breaking-33-million-global-opening-for-marvel-studios-avengers-doomsday/"
+ },
+ {
+  "n": 169,
+  "key": "mov-oraclegim",
+  "title": "The Oracle: Gimmicks galore at movie theaters",
+  "url": "https://usforacle.com/?p=36652"
+ },
+ {
+  "n": 170,
+  "key": "mov-wikigim",
+  "title": "Wikipedia: Movie gimmick",
+  "url": "https://en.wikipedia.org/wiki/Movie_gimmick"
+ },
+ {
+  "n": 171,
+  "key": "mov-rtsmell",
+  "title": "Rotten Tomatoes: Movie gimmicks",
+  "url": "https://editorial.rottentomatoes.com/article/total-recall-movie-gimmicks/"
+ },
+ {
+  "n": 172,
+  "key": "mov-ebertsm",
+  "title": "Roger Ebert: Screen gimmicks",
+  "url": "https://www.rogerebert.com/roger-ebert/screen-gimmicks-nothing-new"
+ },
+ {
+  "n": 173,
+  "key": "mov-wrap3d",
+  "title": "TheWrap: 3D films and their audience",
+  "url": "https://www.thewrap.com/3d-domestic-grosses-decline-but-theres-still-hope"
+ },
+ {
+  "n": 174,
+  "key": "mov-thr3d",
+  "title": "The Hollywood Reporter: The 3D format and Avatar",
+  "url": "https://www.hollywoodreporter.com/business/business-news/disney-3d-format-avatar-2-theatrical-movie-theaters-1235146419/"
+ },
+ {
+  "n": 175,
+  "key": "mov-lwl3d",
+  "title": "Little White Lies: 3D and brightness",
+  "url": "https://lwlies.com/?p=4302"
+ },
+ {
+  "n": 176,
+  "key": "mov-wrokproj",
+  "title": "A consumer guide to good theater projection",
+  "url": "https://1440wrok.com/consumer-guide-to-theater-projection/"
+ },
+ {
+  "n": 177,
+  "key": "mov-gizseat",
+  "title": "Gizmodo: How to find the best seat in a theater",
+  "url": "https://gizmodo.com/how-to-find-the-best-seat-in-a-theater-5932765"
+ },
+ {
+  "n": 178,
+  "key": "mov-grseat",
+  "title": "Groupon: Where the best movie theater seats are",
+  "url": "https://groupon.com/articles/best-movie-theater-seats"
+ },
+ {
+  "n": 179,
   "key": "mov-visualdata",
   "title": "Visual Data Media Services: Digital cinema package FAQs",
   "url": "https://www.visualdatamedia.com/resources/faqs-digital-cinema-mastering/"
  },
  {
-  "n": 123,
+  "n": 180,
   "key": "mov-bopdcdc",
   "title": "Boxoffice Pro: DCDC reaches 1,200 broadband installations",
   "url": "https://www.boxofficepro.com/dcdc-expands-nationwide-broadband-network-reaching-1200-theater-installations-in-partnership-with-comcast-business/"
  },
  {
-  "n": 124,
+  "n": 181,
   "key": "mov-dcdcsat",
   "title": "DCDC: Satellite network upgrade across 1,600 locations (2026)",
   "url": "https://dcdcdistribution.com/dcdc-and-hughes-complete-major-satellite-network-upgrade-expanding-capacity-across-more-than-1600-locations/"
  },
  {
-  "n": 125,
+  "n": 182,
   "key": "mov-comcast",
   "title": "Comcast Business: broadband at 1,200 movie theaters (November 2026)",
   "url": "https://business.comcast.com/about-us/press-releases/2026/comcast-business-helps-power-content-delivery-for-1200-movie-theaters-nationwide"
  },
  {
-  "n": 126,
+  "n": 183,
   "key": "mov-dcptheory",
   "title": "FilmGrail: How do movie theaters get movies, and what do they pay?",
   "url": "https://filmgrail.com/blog/how-do-movie-theaters-get-movies/"
  },
  {
-  "n": 127,
+  "n": 184,
   "key": "mov-trisha",
   "title": "Trisha Studios: How DCP delivery works",
   "url": "https://trishastudios.com/knowledge/how-dcp-delivery-works"
  },
  {
-  "n": 128,
+  "n": 185,
   "key": "mov-patentdmp",
   "title": "US patent application 2022/0224974: Distributed media player for digital cinema",
   "url": "https://patents.justia.com/patent/20220224974"
  },
  {
-  "n": 129,
+  "n": 186,
   "key": "mov-dci",
   "title": "Digital Cinema Initiatives: Digital Cinema System Specification",
   "url": "https://documents.dcimovies.com/DCSS/0f7d382dabf6e84847ce7e4413f198f25b81af05/index-diff.html"
  },
  {
-  "n": 130,
+  "n": 187,
   "key": "mov-fgmark",
   "title": "FilmGrail: Forensic watermarking in cinemas",
   "url": "https://filmgrail.com/glossary/forensic-watermarking/"
  },
  {
-  "n": 131,
+  "n": 188,
   "key": "mov-crest",
   "title": "Crestmont Capital: Movie theater statistics 2026",
   "url": "https://www.crestmontcapital.com/blog/movie-theater-statistics-2026"
  },
  {
-  "n": 132,
+  "n": 189,
+  "key": "mov-argue",
+  "title": "The People Argue: Previews, estimates, actuals, multipliers",
+  "url": "https://www.thepeopleargue.com/article/how-box-office-numbers-work-explained/"
+ },
+ {
+  "n": 190,
+  "key": "mov-tffbo",
+  "title": "Tools for Film: Box office",
+  "url": "https://www.toolsforfilm.com/glossary/box-office"
+ },
+ {
+  "n": 191,
+  "key": "mov-bomojo",
+  "title": "Box Office Mojo: Weekend report, April 2010",
+  "url": "https://www.boxofficemojo.com/article/ed2105148420"
+ },
+ {
+  "n": 192,
+  "key": "mov-reeltally",
+  "title": "ReelTally: How box office numbers are calculated",
+  "url": "https://reeltally.com/guides/how-box-office-numbers-are-calculated"
+ },
+ {
+  "n": 193,
+  "key": "mov-nprprev",
+  "title": "NPR (WUSF): Where did the Top Gun numbers come from?",
+  "url": "https://www.wusf.org/2022-05-31/top-gun-maverick-boasted-a-record-opening-weekend-whered-the-numbers-come-from"
+ },
+ {
+  "n": 194,
+  "key": "mov-numprev",
+  "title": "The Numbers: Biggest previews",
+  "url": "https://the-numbers.com/box-office-records/domestic/all-movies/previews/any?hl=en"
+ },
+ {
+  "n": 195,
+  "key": "mov-wlrnprev",
+  "title": "NPR (WLRN): The Top Gun preview money",
+  "url": "https://www.wlrn.org/2022-05-31/top-gun-maverick-boasted-a-record-opening-weekend-whered-the-numbers-come-from"
+ },
+ {
+  "n": 196,
+  "key": "mov-cscore",
+  "title": "CinemaScore: How it works",
+  "url": "https://www.cinemascore.com/?p=11"
+ },
+ {
+  "n": 197,
+  "key": "mov-geekcs",
+  "title": "Den of Geek: CinemaScore and exit polling",
+  "url": "https://www.denofgeek.com/?p=74733"
+ },
+ {
+  "n": 198,
+  "key": "mov-wrapcs",
+  "title": "TheWrap: CinemaScore gets an A from studios",
+  "url": "https://www.thewrap.com/movies/article/cinemascore-gets-studios-especially-when-it-counters-critics-87701"
+ },
+ {
+  "n": 199,
   "key": "mov-gotham",
   "title": "The Gotham: Domestic distribution, part 2",
   "url": "https://thegotham.org/resources/domestic-distribution-part-2/"
  },
  {
-  "n": 133,
+  "n": 200,
   "key": "mov-litwak",
   "title": "Mark Litwak, Entertainment Law Resources: Domestic distribution, part II",
   "url": "https://www.marklitwak.com/blog/domestic-distribution-part-ii"
  },
  {
-  "n": 134,
+  "n": 201,
   "key": "mov-fgrental",
   "title": "FilmGrail: Film rental terms",
   "url": "https://filmgrail.com/glossary/film-rental/"
  },
  {
-  "n": 135,
+  "n": 202,
   "key": "mov-fgmoney",
   "title": "FilmGrail: How do movie theaters make money?",
   "url": "https://filmgrail.com/blog/how-do-movie-theaters-make-money/"
  },
  {
-  "n": 136,
+  "n": 203,
   "key": "mov-revboom",
   "title": "Revenue Boomers: 2025 chain numbers per patron",
   "url": "https://revenueboomers.com/blog/what-is-seo-for-movie-theaters/"
  },
  {
-  "n": 137,
+  "n": 204,
   "key": "mov-ts2",
   "title": "TS2: AMC first-half 2026 food and beverage",
   "url": "https://ts2.tech/en/amcs-snack-delivery-isnt-new-its-revenue-is-still-missing/"
  },
  {
-  "n": 138,
+  "n": 205,
+  "key": "mov-smithpop",
+  "title": "Smithsonian Magazine: Why do we eat popcorn at the movies?",
+  "url": "https://www.smithsonianmag.com/arts-culture/why-do-we-eat-popcorn-at-the-movies-475063/"
+ },
+ {
+  "n": 206,
+  "key": "mov-fcpop",
+  "title": "Fast Company: How popcorn took over movie theaters",
+  "url": "https://www.fastcompany.com/3020051/how-popcorn-took-over-movie-theaters"
+ },
+ {
+  "n": 207,
+  "key": "mov-nfspop",
+  "title": "No Film School: Popcorn at the movies",
+  "url": "https://nofilmschool.com/popcorn-at-movies"
+ },
+ {
+  "n": 208,
+  "key": "mov-nprpop",
+  "title": "NPR: How popcorn became a movie staple",
+  "url": "https://www.npr.org/2025/01/19/nx-s1-5264376/on-national-popcorn-day-we-look-back-at-how-they-became-a-movie"
+ },
+ {
+  "n": 209,
+  "key": "mov-mfpop",
+  "title": "Mental Floss: Why movie theater popcorn tastes so good",
+  "url": "https://www.mentalfloss.com/food/why-movie-theater-popcorn-tastes-better"
+ },
+ {
+  "n": 210,
+  "key": "mov-mfsnack",
+  "title": "Mental Floss: Movie theater snacks",
+  "url": "https://www.mentalfloss.com/food/movie-theater-snacks-facts-history"
+ },
+ {
+  "n": 211,
   "key": "mov-bucket",
   "title": "Business Model Analyst: Popcorn bucket economics",
   "url": "https://businessmodelanalyst.com/popcorn-bucket-economics-movie-theaters/"
  },
  {
-  "n": 139,
+  "n": 212,
   "key": "mov-cnnads",
   "title": "CNN: AMC will place more ads (July 2025)",
   "url": "https://www.cnn.com/2025/07/01/media/amc-theaters-ads-deal"
  },
  {
-  "n": 140,
+  "n": 213,
   "key": "mov-blogprev",
   "title": "The Blog Timer: How long are movie previews?",
   "url": "https://theblogtimer.com/blog/how-long-are-movie-previews"
  },
  {
-  "n": 141,
+  "n": 214,
   "key": "mov-yahtrim",
   "title": "Yahoo Finance: AMC to trim preshow by four to five minutes (August 2025)",
   "url": "https://ca.finance.yahoo.com/news/amc-theatres-trim-pre-show-224912408.html"
  },
  {
-  "n": 142,
+  "n": 215,
   "key": "mov-cardozo",
   "title": "Cardozo Journal of Conflict Resolution: Hollywood accounting",
   "url": "https://cardozojcr.com/s/CAC207_crop.pdf"
  },
  {
-  "n": 143,
+  "n": 216,
   "key": "mov-buchwald",
   "title": "Wikipedia: Buchwald v. Paramount",
   "url": "https://en.wikipedia.org/wiki/Buchwald_v._Paramount"
  },
  {
-  "n": 144,
+  "n": 217,
   "key": "mov-columbia",
   "title": "Columbia Law School: The net profits puzzle",
   "url": "https://scholarship.law.columbia.edu/cgi/viewcontent.cgi?article=1633&context=faculty_scholarship"
  },
  {
-  "n": 145,
+  "n": 218,
+  "key": "mov-hswbook",
+  "title": "HowStuffWorks: Movie booking agents",
+  "url": "https://entertainment.howstuffworks.com/booking-agent2.htm"
+ },
+ {
+  "n": 219,
+  "key": "mov-putnam",
+  "title": "Putnam Review: Rustin Thompson on rural theaters",
+  "url": "http://putnamreview.com/2026/10/02/qa-filmmaker-rustin-thompson-on-cinema-deserts-in-rural-america/"
+ },
+ {
+  "n": 220,
+  "key": "mov-thismag",
+  "title": "This Magazine: Movie monopoly",
+  "url": "https://this.org/2024/12/21/movie-monopoly/"
+ },
+ {
+  "n": 221,
+  "key": "mov-cbcgem",
+  "title": "CBC: Canada's independent theaters",
+  "url": "https://www.cbc.ca/1.7144390"
+ },
+ {
+  "n": 222,
+  "key": "mov-broke",
+  "title": "Theatre owners respond to the rental fee debate",
+  "url": "https://brokesoberandnonde.substack.com/p/theatre-owners-respond-to-rental"
+ },
+ {
+  "n": 223,
+  "key": "mov-wikifour",
+  "title": "Wikipedia: Four-wall distribution",
+  "url": "https://en.wikipedia.org/wiki/Four-wall_distribution"
+ },
+ {
+  "n": 224,
+  "key": "mov-vmfour",
+  "title": "Videomaker: Taking it to the screen",
+  "url": "https://www.videomaker.com/article/13882-taking-it-to-the-screen"
+ },
+ {
+  "n": 225,
   "key": "mov-aolstream",
   "title": "AOL: ticket sales since 2002",
   "url": "https://www.aol.com/articles/streaming-apocalypse-netflix-could-kill-151845625.html"
  },
  {
-  "n": 146,
+  "n": 226,
   "key": "mov-fgatt",
   "title": "FilmGrail: US movie theater attendance by year",
   "url": "https://filmgrail.com/research/us-movie-theater-attendance/"
  },
  {
-  "n": 147,
+  "n": 227,
   "key": "mov-nofilm",
   "title": "No Film School: Who's going to the movies in 2026",
   "url": "https://nofilmschool.com/whos-going-to-the-movies"
  },
  {
-  "n": 148,
+  "n": 228,
   "key": "mov-heretic",
   "title": "Hollywood Heretic: About that poll",
   "url": "https://hollywoodheretic.substack.com/p/about-that-poll"
  },
  {
-  "n": 149,
+  "n": 229,
   "key": "mov-cfo",
   "title": "CFO: The phantom of the megaplex",
   "url": "https://www.cfo.com/news/the-phantom-of-the-megaplex/683898/"
  },
  {
-  "n": 150,
+  "n": 230,
   "key": "mov-davis",
   "title": "Peter Davis, MIT: Entry, cannibalization and bankruptcy in the US motion picture exhibition market",
   "url": "https://web.mit.edu/pjdavis/www/papers/EntryMovies.pdf"
  },
  {
-  "n": 151,
+  "n": 231,
   "key": "mov-raging",
   "title": "Raging Bull Investments: The investment case for movie theatres",
   "url": "https://ragingbullinvestments.substack.com/p/the-investment-case-for-movie-theatres"
  },
  {
-  "n": 152,
+  "n": 232,
   "key": "mov-cnn2000",
   "title": "CNN: Glut of movie megaplexes turning into financial flop (September 2000)",
   "url": "https://edition.cnn.com/2000/SHOWBIZ/Movies/09/29/theaters.closings.01/index.html"
  },
  {
-  "n": 153,
+  "n": 233,
   "key": "mov-dojcomment",
   "title": "Exhibitor comment to the Justice Department on clearances",
   "url": "https://www.justice.gov/atr/page/file/1102541/download"
  },
  {
-  "n": 154,
+  "n": 234,
   "key": "mov-redorb",
   "title": "RedOrb News: What is a theatrical window?",
   "url": "https://redorbnews.com/entertainment-news/what-is-a-theatrical-window-and-how-long-do-movies-stay-in-theaters-before-streaming-explained/"
  },
  {
-  "n": 155,
+  "n": 235,
+  "key": "mov-qzrecl",
+  "title": "Quartz: Can cozy recliners save America's movie theaters?",
+  "url": "https://qz.com/446304/can-cozy-recliners-save-americas-movie-theaters"
+ },
+ {
+  "n": 236,
   "key": "mov-doj",
   "title": "US Department of Justice: Federal court terminates Paramount consent decrees",
   "url": "https://www.justice.gov/opa/pr/federal-court-terminates-paramount-consent-decrees"
  },
  {
-  "n": 156,
+  "n": 237,
   "key": "mov-cnbcdecree",
   "title": "CNBC: US judge ends decades-old movie theater rules",
   "url": "https://www.cnbc.com/2020/08/07/us-judge-ends-decades-old-movie-theater-rules-governing-hollywood.html"
  },
  {
-  "n": 157,
+  "n": 238,
   "key": "mov-wrapdecree",
   "title": "TheWrap: Judge ends rules on studio ownership of theaters",
   "url": "https://www.thewrap.com/federal-judge-approves-termination-of-71-year-old-rules-barring-studio-ownership-of-movie-theaters/"
  },
  {
-  "n": 158,
+  "n": 239,
   "key": "mov-showbiz",
   "title": "The Showbiz Clinic: How the theatrical window works",
   "url": "https://theshowbizclinic.com/film/how-the-theatrical-window-works-and-why-hollywood-just-made-it-longer-again/"
  },
  {
-  "n": 159,
+  "n": 240,
   "key": "mov-cjwindow",
   "title": "Celluloid Junkie: Theatrical windows are stretching again (June 2026)",
   "url": "https://celluloidjunkie.com/2026/06/18/theatrical-windows-are-stretching-again-and-hollywoods-c-suite-wants-them-longer-still/"
  },
  {
-  "n": 160,
+  "n": 241,
   "key": "mov-blogwin",
   "title": "The Blog Timer: How long do movies stay in theaters?",
   "url": "https://theblogtimer.com/blog/how-long-do-movies-stay-in-theaters"
  },
  {
-  "n": 161,
+  "n": 242,
+  "key": "mov-metwiki",
+  "title": "Wikipedia: Metropolitan Opera Live in HD",
+  "url": "https://en.wikipedia.org/wiki/Metropolitan_Opera_Live_in_HD"
+ },
+ {
+  "n": 243,
+  "key": "mov-fathomaida",
+  "title": "Fathom Entertainment: The Met's Aida (2025)",
+  "url": "https://www.fathomentertainment.com/news/the-met-live-in-hd-season-continues-with-verdis-aida-on-saturday-january-25/"
+ },
+ {
+  "n": 244,
+  "key": "mov-fathomhc",
+  "title": "Fathom Entertainment: Help center",
+  "url": "https://www.fathomentertainment.com/help-center/"
+ },
+ {
+  "n": 245,
+  "key": "mov-boxpro",
+  "title": "Boxoffice Pro: Two independent theaters and event cinema",
+  "url": "https://www.boxofficepro.com/?p=4079"
+ },
+ {
+  "n": 246,
+  "key": "mov-puck",
+  "title": "Puck: How the Eras Tour came to movie theaters",
+  "url": "https://puck.news/hollywood/2023/9/how-the-taylor-swifts-cinematic-universe-came-to-movie-theaters"
+ },
+ {
+  "n": 247,
+  "key": "mov-fortuneeras",
+  "title": "Fortune and AP: The Eras Tour movie",
+  "url": "https://fortune.com/2023/10/10/taylor-swift-eras-tour-movie-amc-concert-blockbuster/"
+ },
+ {
+  "n": 248,
+  "key": "mov-biferas",
+  "title": "Business Insider: How the Eras Tour film was made",
+  "url": "https://ca.news.yahoo.com/taylor-swifts-eras-tour-movie-122501130.html"
+ },
+ {
+  "n": 249,
   "key": "mov-swars",
   "title": "The Streaming Wars: MoviePass",
   "url": "https://www.thestreamingwars.tv/from-the-archives/moviepass-the-break-even-fantasy-that-became-a-cultural-moment/"
  },
  {
-  "n": 162,
+  "n": 250,
   "key": "mov-street",
   "title": "TheStreet: What happened to MoviePass?",
   "url": "https://www.thestreet.com/entertainment/what-happened-to-moviepass-rise-fall-and-resurrection"
  },
  {
-  "n": 163,
+  "n": 251,
   "key": "mov-latmp",
   "title": "Los Angeles Times: AMC aims to block use of MoviePass (2017)",
   "url": "https://www.pressreader.com/usa/los-angeles-times/20170817/281943132994241"
  },
  {
-  "n": 164,
+  "n": 252,
   "key": "mov-fool",
   "title": "The Motley Fool: Four lessons from the MoviePass debacle",
   "url": "https://www.fool.com/investing/2018/08/31/4-valuable-lessons-from-the-moviepass-debacle.aspx"
  },
  {
-  "n": 165,
+  "n": 253,
   "key": "mov-thewrapalist",
   "title": "TheWrap: AMC Stubs increases A-List price (April 2026)",
   "url": "https://www.thewrap.com/creative-content/movies/amc-stubs-a-list-subscription-price-increase-explained/"
  },
  {
-  "n": 166,
+  "n": 254,
   "key": "mov-varalist19",
   "title": "Variety: AMC A-List hits 800,000 subscribers (2019)",
   "url": "https://variety.com/2019/film/news/amc-stubs-subscription-service-member-count-1203221305"
  },
  {
-  "n": 167,
+  "n": 255,
   "key": "mov-varalist26",
   "title": "Variety: AMC Stubs A-List hikes monthly fee again (April 2026)",
   "url": "https://variety.com/2026/film/news/amc-stubs-a-list-cost-increases-two-dollars-1236722613/"
  },
  {
-  "n": 168,
+  "n": 256,
   "key": "mov-fortune",
   "title": "Fortune: The AMC A-List members (November 2026)",
   "url": "https://fortune.com/2026/11/04/amc-a-list-subscription-members-debt/"
  },
  {
-  "n": 169,
+  "n": 257,
   "key": "mov-cinemix",
   "title": "Cinemixtape: AMC Stubs A-List cost and rules (December 2026)",
   "url": "https://cinemixtape.com/amc-stubs-a-list/"
  },
  {
-  "n": 170,
+  "n": 258,
   "key": "mov-pricer",
   "title": "ThePricer: How much does AMC Stubs membership cost?",
   "url": "https://www.thepricer.org/how-much-does-amc-stubs-membership-cost/"
  },
  {
-  "n": 171,
+  "n": 259,
   "key": "mov-regalun",
   "title": "WDBO: AMC and Regal subscription prices (2026)",
   "url": "https://www.wdbo.com/news/trending/amc-stubs-a-list-price-increase/7Z4H4ZJWHRFDHEXBDLEJCAAG6I/"
  },
  {
-  "n": 172,
+  "n": 260,
   "key": "mov-inkl",
   "title": "inkl: AMC A-List and its rivals (2026)",
   "url": "https://www.inkl.com/news/amc-stubs-a-list-prices-jump-again-as-theatergoers-consider-other-options"
  },
  {
-  "n": 173,
+  "n": 261,
   "key": "mov-wdctv",
   "title": "WDCTV: AMC's A-List members and its $4 billion debt",
   "url": "https://wdctv.news/amcs-a-list-members-now-make-up-20-of-u-s-attendance-its-4-billion-debt-is-the-harder-test/"
  },
  {
-  "n": 174,
+  "n": 262,
+  "key": "mov-deloitte",
+  "title": "Deloitte: The future of movies",
+  "url": "https://www.deloitte.com/content/dam/assets-shared/legacy/docs/insights/2022/DI_DMT-future-of-movies.pdf"
+ },
+ {
+  "n": 263,
+  "key": "mov-vdo",
+  "title": "VdoCipher: DVD sales and video on demand",
+  "url": "https://www.vdocipher.com/blog/?p=2079"
+ },
+ {
+  "n": 264,
+  "key": "mov-pvodyh",
+  "title": "IndieWire, on Yahoo: The PVOD revenue question",
+  "url": "https://uk.news.yahoo.com/universal-finally-answers-pvod-revenue-183000077.html"
+ },
+ {
+  "n": 265,
+  "key": "mov-cbslost",
+  "title": "CBS News: Most of America's silent films are lost",
+  "url": "https://www.cbsnews.com/news/survey-finds-most-of-americas-silent-films-lost-forever"
+ },
+ {
+  "n": 266,
+  "key": "mov-loclost",
+  "title": "Library of Congress: Film preservation study",
+  "url": "https://www.loc.gov/programs/national-film-preservation-board/preservation-research/film-preservation-study/overview/"
+ },
+ {
+  "n": 267,
+  "key": "mov-wikilost",
+  "title": "Wikipedia: Lost film",
+  "url": "https://en.wikipedia.org/wiki/Lost_film"
+ },
+ {
+  "n": 268,
+  "key": "mov-longnow",
+  "title": "The Long Now Foundation: The digital dilemma",
+  "url": "https://longnow.org/ideas/long-term-digital-dilemma"
+ },
+ {
+  "n": 269,
+  "key": "mov-wrapdig",
+  "title": "TheWrap: Old-fashioned film storage still beats digital",
+  "url": "https://thewrap.com/old-fashioned-film-storage-still-trumps-digital-4353"
+ },
+ {
+  "n": 270,
   "key": "mov-bmloss",
   "title": "Mental Floss: Why did so many theaters have funky carpets?",
   "url": "https://www.mentalfloss.com/article/647426/why-did-so-many-movie-theaters-have-funky-carpets-1990s"
  },
  {
-  "n": 175,
+  "n": 271,
   "key": "mov-bbcarpet",
   "title": "Boing Boing: The galactic chaos carpets of the '90s",
   "url": "https://boingboing.net/2021/03/31/what-was-up-with-the-galactic-chaos-movie-theater-carpets-of-the-90s.html"
  },
  {
-  "n": 176,
+  "n": 272,
   "key": "mov-a24",
   "title": "A24: If Y2K-era movie theater carpets could talk",
   "url": "https://a24films.com/notes/2021/03/if-y2k-era-movie-theater-carpets-could-talk"
  },
  {
-  "n": 177,
+  "n": 273,
   "key": "mov-smithee",
   "title": "Wikipedia: Alan Smithee",
   "url": "https://en.wikipedia.org/wiki/Alan_Smithee"
  },
  {
-  "n": 178,
+  "n": 274,
   "key": "mov-hswsmith",
   "title": "HowStuffWorks: Who is Alan Smithee?",
   "url": "https://entertainment.howstuffworks.com/alan-smithee.htm"
  },
  {
-  "n": 179,
+  "n": 275,
   "key": "mov-sunj",
   "title": "Sun Journal: Alan Smithee",
   "url": "https://www.sunjournal.com/?p=9913245"
  },
  {
-  "n": 180,
+  "n": 276,
   "key": "mov-week555",
   "title": "The Week: Why do fake phone numbers start with 555?",
   "url": "https://theweek.com/articles/443414/why-fake-phone-numbers-start-555"
  },
  {
-  "n": 181,
+  "n": 277,
   "key": "mov-wiki555",
   "title": "Wikipedia: 555 (telephone number)",
   "url": "https://en.wikipedia.org/wiki/555_(telephone_number)"
  },
  {
-  "n": 182,
+  "n": 278,
   "key": "mov-clearly",
   "title": "ClearlyIP: Why movies use 555",
   "url": "https://clearlyip.com/2025/05/07/why-movies-use-555-the-truth-behind-fictional-phone-numbers/"
  },
  {
-  "n": 183,
+  "n": 279,
   "key": "mov-cswclear",
   "title": "Creative Screenwriting: Adapting a true story",
   "url": "https://www.creativescreenwriting.com/cswcms/?p=15711"
  },
  {
-  "n": 184,
+  "n": 280,
   "key": "mov-augclear",
   "title": "John August: Clearances",
   "url": "https://johnaugust.com/?p=5281"
  },
  {
-  "n": 185,
+  "n": 281,
   "key": "mov-abaclear",
   "title": "American Bar Association: Vetting and litigating docudramas",
   "url": "https://www.americanbar.org/groups/communications_law/publications/communications_lawyer/2023-summer/in-pickle-vetting-and-litigating-docudramas/"
  },
  {
-  "n": 186,
+  "n": 282,
   "key": "mov-wikifict",
   "title": "Wikiwand: All persons fictitious disclaimer",
   "url": "https://www.wikiwand.com/en/All_persons_fictitious_disclaimer"
  },
  {
-  "n": 187,
+  "n": 283,
   "key": "mov-bseat",
   "title": "Backstage: Why don't actors eat on camera?",
   "url": "https://www.backstage.com/magazine/article/why-dont-actors-eat-on-camera-76177/"
  },
  {
-  "n": 188,
+  "n": 284,
   "key": "mov-wikitrail",
   "title": "Wikipedia: Trailer (promotion)",
   "url": "https://en.wikipedia.org/wiki/Trailer_(promotion)"
  },
  {
-  "n": 189,
+  "n": 285,
   "key": "mov-mptrail",
   "title": "Marketplace: How are movie trailers selected?",
   "url": "https://marketplace.org/2022/10/21/how-are-movie-trailers-selected"
  },
  {
-  "n": 190,
+  "n": 286,
   "key": "mov-sdempty",
   "title": "Straight Dope: Do theatres run the movie if no one is there?",
   "url": "https://boards.straightdope.com/t/do-theatres-run-the-movie-if-no-one-is-there/219830"
  },
  {
-  "n": 191,
+  "n": 287,
   "key": "mov-mpprice",
   "title": "Marketplace: Why movie tickets aren't priced like airline tickets",
   "url": "https://marketplace.org/2016/02/12/why-movie-tickets-arent-priced-airline-tickets"
  },
  {
-  "n": 192,
+  "n": 288,
   "key": "mov-bwire",
   "title": "Business Wire: Six ways to save at AMC (July 2025)",
   "url": "https://www.businesswire.com/news/home/20250724452578/en"

@@ -12,6 +12,18 @@
   "source_url": "https://howtofilmschool.com/dictionary/abby-singer-shot-in-film-and-television/"
  },
  {
+  "term": "Above the line",
+  "definition": "The writer, director, producers and stars, as a part of the budget.",
+  "section": "greenlight",
+  "source_url": "https://www.ep.com/blog/budgeting-basics-how-to-create-a-film-budget/"
+ },
+ {
+  "term": "Actuals",
+  "definition": "The real weekend figures, published on Monday.",
+  "section": "nightly",
+  "source_url": "https://www.boxofficemojo.com/article/ed2105148420"
+ },
+ {
   "term": "Alan Smithee",
   "definition": "The name directors used when they took their own off a film.",
   "section": "odd",
@@ -48,6 +60,12 @@
   "source_url": "https://www.cnbc.com/2020/08/07/us-judge-ends-decades-old-movie-theater-rules-governing-hollywood.html"
  },
  {
+  "term": "Booker",
+  "definition": "The person who gets films for a theater and bargains over the terms.",
+  "section": "independent",
+  "source_url": "https://entertainment.howstuffworks.com/booking-agent2.htm"
+ },
+ {
   "term": "Breakdown",
   "definition": "A list of everything each scene needs.",
   "section": "prep",
@@ -58,6 +76,24 @@
   "definition": "Switching from one projector to the other at the end of a reel.",
   "section": "prints",
   "source_url": "https://filmmechanics.xyz/inside-the-cinema-projection-booth-intermittent-sprockets-geneva-drives-and-xenon-lamps/"
+ },
+ {
+  "term": "Chemistry read",
+  "definition": "An audition for two actors together.",
+  "section": "prep",
+  "source_url": "https://blog.celtx.com/casting-director-job/"
+ },
+ {
+  "term": "CinemaScore",
+  "definition": "A grade from people who saw the film on its first night.",
+  "section": "nightly",
+  "source_url": "https://www.cinemascore.com/?p=11"
+ },
+ {
+  "term": "Clean run",
+  "definition": "A deal in which a screen may show one film and nothing else.",
+  "section": "independent",
+  "source_url": "https://this.org/2024/12/21/movie-monopoly/"
  },
  {
   "term": "Clearance",
@@ -78,6 +114,18 @@
   "source_url": "https://www.screenplayology.com/content-sections/screenplay-style-use/1-2/"
  },
  {
+  "term": "Completion bond",
+  "definition": "A guarantee to investors that the film will be delivered.",
+  "section": "greenlight",
+  "source_url": "https://vitrina.ai/?p=156401"
+ },
+ {
+  "term": "Contingency",
+  "definition": "Money set aside for whatever goes wrong, usually 10 percent.",
+  "section": "greenlight",
+  "source_url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=68369&section=2.4"
+ },
+ {
   "term": "Coverage",
   "definition": "A reader's report on a script: plot, opinion and verdict.",
   "section": "script",
@@ -88,6 +136,12 @@
   "definition": "A dot in the top right corner that tells the projectionist a reel is ending.",
   "section": "prints",
   "source_url": "https://www.npr.org/transcripts/1162390608"
+ },
+ {
+  "term": "Day for night",
+  "definition": "Shooting in daylight and making it look like night.",
+  "section": "set",
+  "source_url": "https://en.wikipedia.org/wiki/Day_for_night"
  },
  {
   "term": "Day out of days",
@@ -108,6 +162,12 @@
   "source_url": "https://www.screenweaver.ai/blog/script-breakdown-complete-process"
  },
  {
+  "term": "Event cinema",
+  "definition": "Opera, concerts, sport and other live things shown in movie theaters.",
+  "section": "events",
+  "source_url": "https://en.wikipedia.org/wiki/Metropolitan_Opera_Live_in_HD"
+ },
+ {
   "term": "Film rental",
   "definition": "The studio's share of the ticket money.",
   "section": "money",
@@ -120,10 +180,28 @@
   "source_url": "https://www.dfirentals.com/news/what-does-a-first-ad-do-on-a-film-set"
  },
  {
+  "term": "Flat",
+  "definition": "A film shaped 1.85 to 1.",
+  "section": "formats",
+  "source_url": "https://1440wrok.com/consumer-guide-to-theater-projection/"
+ },
+ {
+  "term": "Focus puller",
+  "definition": "The person who keeps the actor sharp during a take.",
+  "section": "set",
+  "source_url": "https://www.masterclass.com/articles/who-is-the-first-assistant-camera-who-is-the-second-assistant-camera-what-do-camera-assistants-do"
+ },
+ {
   "term": "Foley",
   "definition": "Performing small sounds to match the picture.",
   "section": "sound",
   "source_url": "https://www.npr.org/2007/02/20/7400850/how-hollywood-makes-noise"
+ },
+ {
+  "term": "Four-walling",
+  "definition": "Renting a theater for a flat fee and keeping the ticket money.",
+  "section": "independent",
+  "source_url": "https://en.wikipedia.org/wiki/Four-wall_distribution"
  },
  {
   "term": "French hours",
@@ -192,10 +270,40 @@
   "source_url": "https://www.toolsforfilm.com/glossary/martini-shot"
  },
  {
+  "term": "Masking",
+  "definition": "Black curtains that cover the unused part of a screen.",
+  "section": "formats",
+  "source_url": "https://1440wrok.com/consumer-guide-to-theater-projection/"
+ },
+ {
+  "term": "Master shot",
+  "definition": "A shot that shows the whole scene, filmed first.",
+  "section": "set",
+  "source_url": "https://lmu.pressbooks.pub/filmmaking/chapter/continuity/"
+ },
+ {
   "term": "Media block",
   "definition": "The sealed unit that unlocks, decodes and watermarks the picture.",
   "section": "digital",
   "source_url": "https://filmgrail.com/glossary/forensic-watermarking/"
+ },
+ {
+  "term": "MOS",
+  "definition": "A shot filmed without sound. Nobody agrees on what it stands for.",
+  "section": "set",
+  "source_url": "https://en.wikipedia.org/wiki/MOS_(filmmaking)"
+ },
+ {
+  "term": "Nit",
+  "definition": "A measure of screen brightness. A standard movie is about 48.",
+  "section": "formats",
+  "source_url": "https://www.optica-opn.org/home/articles/volume_29/may_2018/features/cutting-edge_cinema/"
+ },
+ {
+  "term": "Nitrate",
+  "definition": "Early film stock. Beautiful, and highly flammable.",
+  "section": "after",
+  "source_url": "https://en.wikipedia.org/wiki/Lost_film"
  },
  {
   "term": "Novelization",
@@ -222,10 +330,28 @@
   "source_url": "https://www.artsalliancemedia.com/article?id=35"
  },
  {
+  "term": "Previews",
+  "definition": "Shows before opening day that are counted as part of it.",
+  "section": "nightly",
+  "source_url": "https://the-numbers.com/box-office-records/domestic/all-movies/previews/any?hl=en"
+ },
+ {
   "term": "Release print",
   "definition": "One of the copies made for theaters.",
   "section": "prints",
   "source_url": "https://cinematography.com/index.php?%2Fforums%2Ftopic%2F60644-what-happens-to-35mm-release-prints-after-release%2F="
+ },
+ {
+  "term": "Scope",
+  "definition": "A wider film, 2.39 to 1.",
+  "section": "formats",
+  "source_url": "https://1440wrok.com/consumer-guide-to-theater-projection/"
+ },
+ {
+  "term": "Sides",
+  "definition": "A few pages of script for an audition.",
+  "section": "prep",
+  "source_url": "https://www.masterclass.com/articles/how-to-cast-a-film"
  },
  {
   "term": "Slug line",
@@ -234,10 +360,22 @@
   "source_url": "https://screenwriting.io/wp-content/uploads/100_FAQ_About_Screenwriting.v1.2.pdf"
  },
  {
+  "term": "Soft sticks",
+  "definition": "Closing the slate gently, so as not to startle an actor.",
+  "section": "set",
+  "source_url": "https://www.studiobinder.com/videos/film-slate-etiquette/"
+ },
+ {
   "term": "Spec script",
   "definition": "A script written with nobody paying for it yet.",
   "section": "script",
   "source_url": "https://gointothestory.blcklst.com/the-definitive-spec-script-sales-list-1991-2012-1999-dc55587c5be7/"
+ },
+ {
+  "term": "Storyboard",
+  "definition": "The film drawn shot by shot before it is made.",
+  "section": "prep",
+  "source_url": "https://en.wikipedia.org/wiki/Storyboard"
  },
  {
   "term": "Stripboard",
@@ -246,16 +384,40 @@
   "source_url": "https://www.dfirentals.com/news/what-does-a-first-ad-do-on-a-film-set"
  },
  {
+  "term": "Temp love",
+  "definition": "Growing attached to the borrowed music in an early cut.",
+  "section": "sound",
+  "source_url": "https://www.masterclass.com/articles/what-is-temp-music-in-film"
+ },
+ {
   "term": "Turnaround",
   "definition": "The rest owed between one day and the next.",
   "section": "set",
   "source_url": "https://storiara.com/blog/scheduling-night-shoots"
  },
  {
+  "term": "Turnaround (of a project)",
+  "definition": "A studio letting another one buy a film it has given up on.",
+  "section": "greenlight",
+  "source_url": "https://en.wikipedia.org/wiki/Turnaround_(filmmaking)"
+ },
+ {
+  "term": "Vinegar syndrome",
+  "definition": "The decay of safety film, which smells the way it sounds.",
+  "section": "after",
+  "source_url": "https://www.loc.gov/programs/national-film-preservation-board/preservation-research/film-preservation-study/overview/"
+ },
+ {
   "term": "Virtual print fee",
   "definition": "A payment from the studio for a print it did not have to send.",
   "section": "prints",
   "source_url": "http://www.ucira.ucsb.edu/movie-studios-are-forcing-hollywood-to-abandon-35mm-film-but-the-consequences-of-going-digital-are-vast-and-troubling/"
+ },
+ {
+  "term": "Wet-down",
+  "definition": "Hosing a street so that it shines on camera.",
+  "section": "set",
+  "source_url": "https://nofilmschool.com/2018/02/does-your-scene-call-rain-heres-how-shoot-it"
  },
  {
   "term": "Wilhelm scream",

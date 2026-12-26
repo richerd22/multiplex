@@ -78,5 +78,50 @@
   "q": "Why do movie phone numbers start with 555?",
   "a": "So nobody real gets the calls. Only 555-0100 to 555-0199 are now reserved for fiction.",
   "section": "odd"
+ },
+ {
+  "q": "What is the difference between IMAX and Dolby Cinema?",
+  "a": "IMAX is mainly about size and shape. Dolby is about brightness and how dark the black is.",
+  "section": "formats"
+ },
+ {
+  "q": "What is the difference between ScreenX and 4DX?",
+  "a": "ScreenX puts some scenes on the side walls too. 4DX moves your seat and adds wind, water and smells.",
+  "section": "formats"
+ },
+ {
+  "q": "Do movie theaters report ticket sales every day?",
+  "a": "Yes. About 99 percent of US and Canadian screens feed one count.",
+  "section": "nightly"
+ },
+ {
+  "q": "Why do box office numbers change on Monday?",
+  "a": "Sunday's figure includes a forecast of Sunday. Monday's is the real count.",
+  "section": "nightly"
+ },
+ {
+  "q": "Why does my small-town theater only show one movie?",
+  "a": "It may have only one screen, under a deal that lets it play nothing else for weeks.",
+  "section": "independent"
+ },
+ {
+  "q": "How many silent films are lost?",
+  "a": "About 70 percent of American silent features.",
+  "section": "after"
+ },
+ {
+  "q": "Why are so many movies filmed in Georgia?",
+  "a": "The state gives back 20 to 30 percent of what a production spends there, as a tax credit it can sell.",
+  "section": "greenlight"
+ },
+ {
+  "q": "Why are streets always wet in movies at night?",
+  "a": "Crews hose them down, because wet asphalt reflects light and dry asphalt goes black.",
+  "section": "set"
+ },
+ {
+  "q": "Did they use milk for the rain in Singin' in the Rain?",
+  "a": "No. The rain showed up because it was lit from behind.",
+  "section": "set"
  }
 ]

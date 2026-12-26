@@ -45,7 +45,7 @@ Clearances. A theater could ask to be the only one in its zone with a given film
 | Wide releases from the studios | 119 | 67 in 2023[^mov-heretic] |
 | How long you'd wait for it at home | Months | About five weeks, on average[^mov-redorb] |
 
-The old way was cheaper and rowdier. A theater needed bodies: a full house at $5.81 paid the studio, and a full house bought popcorn. The recliner reverses that. It takes out a lot of the seats and asks the people in the rest to pay for a bigger screen, a real dinner and a $50 bucket.
+The old way was cheaper and rowdier. A theater needed bodies: a full house at $5.81 paid the studio, and a full house bought popcorn. The recliner reverses that. When AMC began putting them in, the average room lost 62 percent of its seats, and attendance at those theaters went up by 80 percent.[^mov-qzrecl] It takes out most of the chairs and asks the people in the rest to pay for a bigger screen, a real dinner and a $50 bucket.
 
 It works on the good weekends. The trouble is Tuesday.
 

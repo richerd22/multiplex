@@ -1,6 +1,6 @@
 {
  "title": "The Multiplex: how movies get written, shot, shipped and shown",
- "description": "An independent, cited guide to how movies work: scripts and credits, film sets, novelizations and comics, 35mm and IMAX prints, digital servers and keys, where ticket money goes, and AMC A-List.",
+ "description": "An independent, cited guide to how movies work: scripts, film sets, novelizations, 35mm and IMAX prints, Dolby, ScreenX and 4DX, nightly box office, small theaters, where ticket money goes, and AMC A-List.",
  "paths": [
   {
    "who": "Has a subscription",
@@ -8,9 +8,9 @@
    "blurb": "Where the ticket money goes, and why you're allowed to do this.",
    "slugs": [
     "alist",
-    "money",
-    "megaplex",
-    "odd"
+    "formats",
+    "nightly",
+    "money"
    ]
   },
   {
@@ -18,9 +18,9 @@
    "title": "The set",
    "blurb": "How a script turns into a schedule and a very long day.",
    "slugs": [
+    "greenlight",
     "prep",
     "set",
-    "sound",
     "changes"
    ]
   },
@@ -41,7 +41,8 @@
    "slugs": [
     "prints",
     "large",
-    "digital"
+    "digital",
+    "independent"
    ]
   }
  ],
@@ -63,12 +64,12 @@
    "a": "As encrypted files, by satellite, broadband or hard drive. A separate key unlocks each one for a given screen and set of dates."
   },
   {
-   "q": "How much of a movie ticket goes to the studio?",
-   "a": "About half. One guide gives a range of 48 to 63 percent, depending on how big the film is."
+   "q": "What is the difference between IMAX and Dolby Cinema?",
+   "a": "IMAX is mainly about size and shape. Dolby is about brightness and how dark the black is."
   },
   {
-   "q": "When did movie ticket sales peak?",
-   "a": "In 2002, at about 1.57 billion in the US and Canada. In 2025 it was about 769 million."
+   "q": "Do movie theaters report ticket sales every day?",
+   "a": "Yes. About 99 percent of US and Canadian screens feed one count."
   }
  ]
 }

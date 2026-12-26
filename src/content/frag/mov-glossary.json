@@ -274,5 +274,167 @@
   "definition": "A check of every name in a script against real people and places.",
   "section": "odd",
   "source_url": "https://www.creativescreenwriting.com/cswcms/?p=15711"
+ },
+ {
+  "term": "Above the line",
+  "definition": "The writer, director, producers and stars, as a part of the budget.",
+  "section": "greenlight",
+  "source_url": "https://www.ep.com/blog/budgeting-basics-how-to-create-a-film-budget/"
+ },
+ {
+  "term": "Contingency",
+  "definition": "Money set aside for whatever goes wrong, usually 10 percent.",
+  "section": "greenlight",
+  "source_url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=68369&section=2.4"
+ },
+ {
+  "term": "Completion bond",
+  "definition": "A guarantee to investors that the film will be delivered.",
+  "section": "greenlight",
+  "source_url": "https://vitrina.ai/?p=156401"
+ },
+ {
+  "term": "Actuals",
+  "definition": "The real weekend figures, published on Monday.",
+  "section": "nightly",
+  "source_url": "https://www.boxofficemojo.com/article/ed2105148420"
+ },
+ {
+  "term": "Previews",
+  "definition": "Shows before opening day that are counted as part of it.",
+  "section": "nightly",
+  "source_url": "https://the-numbers.com/box-office-records/domestic/all-movies/previews/any?hl=en"
+ },
+ {
+  "term": "CinemaScore",
+  "definition": "A grade from people who saw the film on its first night.",
+  "section": "nightly",
+  "source_url": "https://www.cinemascore.com/?p=11"
+ },
+ {
+  "term": "Booker",
+  "definition": "The person who gets films for a theater and bargains over the terms.",
+  "section": "independent",
+  "source_url": "https://entertainment.howstuffworks.com/booking-agent2.htm"
+ },
+ {
+  "term": "Clean run",
+  "definition": "A deal in which a screen may show one film and nothing else.",
+  "section": "independent",
+  "source_url": "https://this.org/2024/12/21/movie-monopoly/"
+ },
+ {
+  "term": "Flat",
+  "definition": "A film shaped 1.85 to 1.",
+  "section": "formats",
+  "source_url": "https://1440wrok.com/consumer-guide-to-theater-projection/"
+ },
+ {
+  "term": "Scope",
+  "definition": "A wider film, 2.39 to 1.",
+  "section": "formats",
+  "source_url": "https://1440wrok.com/consumer-guide-to-theater-projection/"
+ },
+ {
+  "term": "Masking",
+  "definition": "Black curtains that cover the unused part of a screen.",
+  "section": "formats",
+  "source_url": "https://1440wrok.com/consumer-guide-to-theater-projection/"
+ },
+ {
+  "term": "Nit",
+  "definition": "A measure of screen brightness. A standard movie is about 48.",
+  "section": "formats",
+  "source_url": "https://www.optica-opn.org/home/articles/volume_29/may_2018/features/cutting-edge_cinema/"
+ },
+ {
+  "term": "Event cinema",
+  "definition": "Opera, concerts, sport and other live things shown in movie theaters.",
+  "section": "events",
+  "source_url": "https://en.wikipedia.org/wiki/Metropolitan_Opera_Live_in_HD"
+ },
+ {
+  "term": "Nitrate",
+  "definition": "Early film stock. Beautiful, and highly flammable.",
+  "section": "after",
+  "source_url": "https://en.wikipedia.org/wiki/Lost_film"
+ },
+ {
+  "term": "Vinegar syndrome",
+  "definition": "The decay of safety film, which smells the way it sounds.",
+  "section": "after",
+  "source_url": "https://www.loc.gov/programs/national-film-preservation-board/preservation-research/film-preservation-study/overview/"
+ },
+ {
+  "term": "MOS",
+  "definition": "A shot filmed without sound. Nobody agrees on what it stands for.",
+  "section": "set",
+  "source_url": "https://en.wikipedia.org/wiki/MOS_(filmmaking)"
+ },
+ {
+  "term": "Master shot",
+  "definition": "A shot that shows the whole scene, filmed first.",
+  "section": "set",
+  "source_url": "https://lmu.pressbooks.pub/filmmaking/chapter/continuity/"
+ },
+ {
+  "term": "Soft sticks",
+  "definition": "Closing the slate gently, so as not to startle an actor.",
+  "section": "set",
+  "source_url": "https://www.studiobinder.com/videos/film-slate-etiquette/"
+ },
+ {
+  "term": "Sides",
+  "definition": "A few pages of script for an audition.",
+  "section": "prep",
+  "source_url": "https://www.masterclass.com/articles/how-to-cast-a-film"
+ },
+ {
+  "term": "Chemistry read",
+  "definition": "An audition for two actors together.",
+  "section": "prep",
+  "source_url": "https://blog.celtx.com/casting-director-job/"
+ },
+ {
+  "term": "Storyboard",
+  "definition": "The film drawn shot by shot before it is made.",
+  "section": "prep",
+  "source_url": "https://en.wikipedia.org/wiki/Storyboard"
+ },
+ {
+  "term": "Focus puller",
+  "definition": "The person who keeps the actor sharp during a take.",
+  "section": "set",
+  "source_url": "https://www.masterclass.com/articles/who-is-the-first-assistant-camera-who-is-the-second-assistant-camera-what-do-camera-assistants-do"
+ },
+ {
+  "term": "Wet-down",
+  "definition": "Hosing a street so that it shines on camera.",
+  "section": "set",
+  "source_url": "https://nofilmschool.com/2018/02/does-your-scene-call-rain-heres-how-shoot-it"
+ },
+ {
+  "term": "Day for night",
+  "definition": "Shooting in daylight and making it look like night.",
+  "section": "set",
+  "source_url": "https://en.wikipedia.org/wiki/Day_for_night"
+ },
+ {
+  "term": "Temp love",
+  "definition": "Growing attached to the borrowed music in an early cut.",
+  "section": "sound",
+  "source_url": "https://www.masterclass.com/articles/what-is-temp-music-in-film"
+ },
+ {
+  "term": "Turnaround (of a project)",
+  "definition": "A studio letting another one buy a film it has given up on.",
+  "section": "greenlight",
+  "source_url": "https://en.wikipedia.org/wiki/Turnaround_(filmmaking)"
+ },
+ {
+  "term": "Four-walling",
+  "definition": "Renting a theater for a flat fee and keeping the ticket money.",
+  "section": "independent",
+  "source_url": "https://en.wikipedia.org/wiki/Four-wall_distribution"
  }
 ]

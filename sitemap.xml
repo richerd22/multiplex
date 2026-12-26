@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://multiplex.cold.fyi/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://multiplex.cold.fyi/all/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://multiplex.cold.fyi/screens/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://multiplex.cold.fyi/versions/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://multiplex.cold.fyi/numbers/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://multiplex.cold.fyi/glossary/</loc><lastmod>2026-12-26</lastmod></url>
@@ -9,6 +10,7 @@
 <url><loc>https://multiplex.cold.fyi/corrections/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://multiplex.cold.fyi/script/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://multiplex.cold.fyi/credit/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://multiplex.cold.fyi/greenlight/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://multiplex.cold.fyi/prep/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://multiplex.cold.fyi/set/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://multiplex.cold.fyi/changes/</loc><lastmod>2026-12-26</lastmod></url>
@@ -17,10 +19,15 @@
 <url><loc>https://multiplex.cold.fyi/books/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://multiplex.cold.fyi/prints/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://multiplex.cold.fyi/large/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://multiplex.cold.fyi/formats/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://multiplex.cold.fyi/digital/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://multiplex.cold.fyi/nightly/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://multiplex.cold.fyi/money/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://multiplex.cold.fyi/independent/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://multiplex.cold.fyi/megaplex/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://multiplex.cold.fyi/events/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://multiplex.cold.fyi/alist/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://multiplex.cold.fyi/after/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://multiplex.cold.fyi/odd/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://multiplex.cold.fyi/about/</loc></url>
 </urlset>

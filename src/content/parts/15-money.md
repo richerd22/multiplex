@@ -21,6 +21,14 @@ Because it is the part they keep. Here is what one average visit was worth to tw
 
 That is before wages, rent and electricity. Food cost AMC about 18 cents for every dollar it sold.[^mov-fgmoney] In the first half of 2026, food and drink were 35 percent of the company's revenue.[^mov-ts2]
 
+### Why popcorn, and not something else?
+
+Because it survived the Depression. Early theaters wanted nothing to do with it. They were imitating real theaters, with real carpets, and didn't want it ground into them.[^mov-smithpop] Some asked people to check their popcorn at the door with their coats.[^mov-fcpop]
+
+Then the money ran out. A bag cost 5 or 10 cents, and people could still manage that. Theaters that sold it tended to survive, and the ones that held out often didn't.[^mov-nfspop] A saleswoman in Kansas City who talked her way into the lobbies built a business on it.[^mov-nprpop] By 1945 more than half of all the popcorn eaten in America was eaten at the movies.[^mov-nfspop]
+
+The taste is a trick you can buy. It is usually coconut oil and a very fine yellow salt called Flavacol.[^mov-mfpop] The butter is mostly soybean oil. It has an anti-foaming agent in it, and it is there partly because real butter makes the popcorn soggy.[^mov-mfsnack]
+
 ### What is it with the popcorn buckets?
 
 They need no seat. AMC estimated about $100 million from collectible buckets in 2026, close to double 2023. The ones for *The Odyssey* sold for $50 and $70.[^mov-bucket] A $70 horse brings in more than three average customers.

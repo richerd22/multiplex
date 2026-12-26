@@ -33,6 +33,12 @@ A recording from 1951. In the western *Distant Drums* a soldier wading through a
 
 Ben Burtt found it as a film student, put it in *Star Wars* and went on using it. Other sound editors picked up the joke, and the National Science and Media Museum counts more than 400 films with it in.[^mov-backwil] The voice is almost certainly Sheb Wooley, an actor in *Distant Drums* who later had a hit with a song about a purple people eater. His widow recalled him talking about doing sessions like that one.[^mov-k20wil]
 
+### Why does so much film music sound like other film music?
+
+Blame the temp. Editors cut to music, and since the real score hasn't been written yet, they borrow one, usually from another film.[^mov-mctemp] The director then hears it 200 times. By the time a composer arrives, everybody has fallen for the placeholder, a condition known as temp love, and the composer is asked for something just like it, only different.[^mov-gramtemp]
+
+The famous victim is Alex North. He wrote and recorded a whole score for *2001: A Space Odyssey*. Then he went to a screening and heard the classical records Stanley Kubrick had been cutting to. There was not a note of his own.[^mov-yahtemp]
+
 ### Why are the trailers so loud?
 
 They used to be louder. By 2001 the trailers were running well above the features, by one projectionist's account 7 to 10 decibels above, and an industry committee voted to lower the ceiling from 86 to 85.[^mov-fttasa]
